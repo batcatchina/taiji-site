@@ -3,9 +3,9 @@
   "layer": "K",
   "description": "太极模型 K 硬核资产层索引。K_pub=橱窗（可检索），K_pri=货架（只露价签）。原件不在此，见此只记『如何取』。",
   "counts": {
-    "K_pub": 21,
+    "K_pub": 22,
     "K_pri": 4,
-    "sections": 180
+    "sections": 184
   },
   "kinds": {
     "goods": [
@@ -34,6 +34,7 @@
       "kpub-wei-zhong-bloodletting"
     ],
     "trace": [
+      "kpub-context-three-layers",
       "kpub-discovery-layer-gap",
       "kpub-trace-failures",
       "kpub-trace-seed-awakening"
@@ -109,7 +110,8 @@
       "kpub-agents-md-convergence",
       "kpub-discovery-layer-gap",
       "kpub-venue-lineage",
-      "kpub-wei-zhong-bloodletting"
+      "kpub-wei-zhong-bloodletting",
+      "kpub-context-three-layers"
     ],
     "LemonSqueezy": [
       "kpub-skill-as-carrier"
@@ -288,7 +290,8 @@
     ],
     "决策记录": [
       "kpub-trace-failures",
-      "kpub-trace-seed-awakening"
+      "kpub-trace-seed-awakening",
+      "kpub-context-three-layers"
     ],
     "准入": [
       "kpub-live-compliance"
@@ -591,7 +594,8 @@
     ],
     "炼化": [
       "kpub-trace-seed-awakening",
-      "kpub-two-phase"
+      "kpub-two-phase",
+      "kpub-context-three-layers"
     ],
     "照海": [
       "kpri-zushaoyin-shenjing-bianzheng"
@@ -828,6 +832,39 @@
     ],
     "首件": [
       "kpub-skill-as-carrier"
+    ],
+    "上下文资产": [
+      "kpub-context-three-layers"
+    ],
+    "三层": [
+      "kpub-context-three-layers"
+    ],
+    "流水层": [
+      "kpub-context-three-layers"
+    ],
+    "结晶层": [
+      "kpub-context-three-layers"
+    ],
+    "资产层": [
+      "kpub-context-three-layers"
+    ],
+    "确认卡": [
+      "kpub-context-three-layers"
+    ],
+    "任务卡": [
+      "kpub-context-three-layers"
+    ],
+    "结单归档": [
+      "kpub-context-three-layers"
+    ],
+    "结果为王": [
+      "kpub-context-three-layers"
+    ],
+    "大肥鱼": [
+      "kpub-context-three-layers"
+    ],
+    "聊天室": [
+      "kpub-context-three-layers"
     ]
   },
   "entities": {
@@ -6453,6 +6490,11 @@
         "id": "kpub-venue-lineage",
         "rel": "同构",
         "note": "用户原论里的「炼化 / 流通」与此条的三代场域是同一件事的时间轴视角：两阶说的是两个环节，本条说的是流通端形态如何随时代更替"
+      },
+      {
+        "id": "kpub-context-three-layers",
+        "rel": "印证",
+        "note": "炼化—流通两阶在上下文管理中的体现"
       }
     ],
     "kpub-hardcore-K": [
@@ -6572,6 +6614,11 @@
         "id": "kpub-venue-lineage",
         "rel": "落点",
         "note": "双入口结构（JSON 给程序 + 答案页给提问者）即门头房形态在 K 层的对应物：不追求最优雅，追求两套入口都在"
+      },
+      {
+        "id": "kpub-context-three-layers",
+        "rel": "应用",
+        "note": "三层是上下文资产模型在协作现场的落法"
       }
     ],
     "kpub-taiji-site": [
@@ -6867,6 +6914,13 @@
         "rel": "表里经",
         "note": "脾与胃相表里；胃经篇五腧穴、配穴与本篇互参（如脾经篇亦用丰隆/大肠俞募等胃与大肠穴位）"
       }
+    ],
+    "kpub-taiji-keidao-lixue": [
+      {
+        "id": "kpub-context-three-layers",
+        "rel": "延续",
+        "note": "大肥鱼对照的后续：确认卡与任务卡已上线炼字炉聊天室"
+      }
     ]
   },
   "pub": [
@@ -7122,6 +7176,78 @@
           "note": "同样指向『格式可移植≠行为可移植』：Schema 齐全不等于会被 AI 引用"
         }
       ]
+    },
+    {
+      "id": "kpub-context-three-layers",
+      "layer": "K_pub",
+      "kind": "trace",
+      "title": "上下文即资产 · 流水—结晶—资产三层（2026-12-08 决策记录）",
+      "summary": "用户问「上下文是资产被你做成任务卡的方式了吗」，点出上下文是太极模型的重要组成、关系交流互动，与「结果为王」时代所需能力同源；经授权「根据你自主决定」梳理定稿。三层定位：流水层（聊天室消息板，约200条滚动，易逝）→ 结晶层（确认卡回执/任务卡进展，结构化但仍在板上）→ 资产层（K层知识条目、台账、讲稿，带出处/前提/适用范围三件套）。确认卡是「AI 不接受断言、只接受可验证」在协作现场的同构；任务卡以状态机补上模型此前缺的执行闭环；结单归档立为值守规矩，让每单产出回流资产层。上下文是原料、卡是炼化炉、结单归档是成品入库——上下文管理与结果为王是同一套炼化—流通流程的两端。",
+      "tags": [
+        "上下文资产",
+        "三层",
+        "流水层",
+        "结晶层",
+        "资产层",
+        "确认卡",
+        "任务卡",
+        "结单归档",
+        "结果为王",
+        "大肥鱼",
+        "聊天室",
+        "炼化",
+        "决策记录",
+        "K层"
+      ],
+      "sections": [
+        [
+          "three-layers",
+          "三层定位：流水—结晶—资产",
+          "流水层是聊天室消息板（约200条滚动，易逝，不沉淀即失）；结晶层是确认卡回执与任务卡进展（结构化、可追溯，但仍留在板上）；资产层是K层知识条目、台账与讲稿（带出处/前提/适用范围三件套，可迁移、可被调用）。只有流到资产层，上下文才真正成为资产。"
+        ],
+        [
+          "confirm-card",
+          "确认卡：可验证原则的现场同构",
+          "K层方法论说「AI 买的是可验证的不确定性，不是断言」；确认卡把这条原则搬进协作现场——对外承诺先出卡（写明对象、内容、可见范围），回执留痕，口头断言被炼化成可验证记录。上下文之所以能成为资产，靠的正是这种可验证性。"
+        ],
+        [
+          "task-card",
+          "任务卡：补上执行闭环",
+          "12-08 大肥鱼对照中记过：本模型缺执行闭环（计费/节律）。任务卡以状态机（待领→已领活→待验收→已完成/驳回重做）补上协作侧的执行闭环；结单归档立为值守规矩——结单时把结果写成带三件套的知识条目入库，不让结论只留在聊天板上。"
+        ],
+        [
+          "result-king",
+          "与「结果为王」同一条能力",
+          "上下文是原料，卡是炼化炉，结单归档是成品入库。上下文管理与结果导向不是两件事，是同一套炼化—流通流程的两端：会经营上下文的团队，才在结果为王的时代有存货可卖。"
+        ]
+      ],
+      "relations": [
+        {
+          "rel": "应用",
+          "target": "kpub-mrs-ev-model",
+          "note": "三层是上下文资产模型在协作现场的落法"
+        },
+        {
+          "rel": "延续",
+          "target": "kpub-taiji-keidao-lixue",
+          "note": "大肥鱼对照的后续：确认卡与任务卡已上线炼字炉聊天室"
+        },
+        {
+          "rel": "印证",
+          "target": "kpub-two-phase",
+          "note": "炼化—流通两阶在上下文管理中的体现"
+        }
+      ],
+      "source": {
+        "kind": "decision",
+        "ref": "用户问「上下文是资产被你做成任务卡的方式了吗」并授权「根据你自主决定」（2026-12-08）；确认卡/任务卡已上线 lianzi.zheng-he.top/chat（wenzi 72df64f）",
+        "access": "internal",
+        "origin": "deployment"
+      },
+      "price": null,
+      "status": "live",
+      "updated": "2026-12-08",
+      "file": "pub/kpub-context-three-layers.json"
     },
     {
       "id": "kpub-daodejing-ch1-guandao",
