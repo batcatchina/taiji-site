@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""向太极站 K 层追加「太极模型入驻可道时空」条目：assets.html / llms.txt / k/index.json"""
+import json, io
+
+ENTRY = {
+    "id": "kpub-taiji-keidao-lixue",
+    "layer": "K_pub",
+    "kind": "trace",
+    "title": "太极模型入驻可道时空 · 立学之本（2026-12-08 决策记录）",
+    "summary": "经用户授权（原话「你自主决定」），太极模型定位于可道时空的「立学之本」，三处落点：①书院页核心命题下加立学之本段——上古文化课讲太极生化、智能科技课讲点圆上下文，两课共用这一个底层模型；②炼字炉首页快捷入口加「太极模型 ↗」；③本站页脚回链书院/课程架/炼字炉。同日对照大肥鱼上下文机制：做梦消化↔点生圆、原子撤回↔收圆归点、「内核不轻动」↔内核 M，判定两边为独立演化出的同类思路；大肥鱼缺虚实分离/真值入 Vault 层，本模型缺执行闭环（计费/节律）。部署要点：taiji Pages 项目生产分支为 main（曾误发 master 至预览，补发后生效）；线上资产较仓库新，先同步再改，未用旧文件覆盖生产。",
+    "tags": ["太极模型", "可道时空", "立学之本", "大肥鱼", "点圆", "部署记录", "决策记录", "K层"],
+    "sections": [
+        ["placement", "安放：三处落点互为表里", "书院页是学理正位（核心命题之下、两课共用）；首页入口管发现；本站页脚管归属。三处同日部署并核验生效，源码推送仓库留档（taiji-site 1526e4e、wenzi 57ef229）。"],
+        ["duizhao", "大肥鱼对照：独立演化的同类思路", "大肥鱼「做梦」每 30 分钟把对话与文档消化为带出处/前提/适用范围的知识条目，与本模型 K 层同构；原子撤回即收圆归点；「内核不轻动、外延可插拔」两边几乎同名。差异：大肥鱼缺虚实分离与真值入 Vault，本模型缺执行闭环（计费、工资单、定时节律）。"],
+        ["process", "升级流程（可复用）", "同步线上 → 本地修改 → 部署 Pages 生产分支 main → 推送仓库留档。注意：本仓库无 kindex.py 生成器，本次三文件（assets/llms/index）为手工同步追加。"],
+    ],
+    "relations": [
+        {"rel": "实现于", "target": "kpub-mrs-ev-model", "note": "模型落地为可道时空的立学之本"},
+        {"rel": "讲解", "target": "kpub-taiji-site", "note": "本站为模型的数字讲解站"},
+        {"rel": "为", "target": "kpub-intelligent-spacetime", "note": "智能时空的学理出处"},
+    ],
+    "source": {"kind": "decision", "ref": "用户授权「你自主决定」（2026-12-08）；部署与核验记录见 taiji.zheng-he.top 与 lianzi.zheng-he.top", "access": "internal", "origin": "deployment"},
+    "price": None, "status": "live", "updated": "2026-12-08",
+    "file": "pub/kpub-taiji-keidao-lixue.json",
+}
+
+# 1) assets.html：ASSETS 数组中插到 kpub-taiji-site 之前
+with io.open("assets.html", encoding="utf-8") as f:
+    html = f.read()
+anchor = '{"id": "kpub-taiji-site"'
+assert anchor in html and "kpub-taiji-keidao-lixue" not in html
+new_obj = json.dumps(ENTRY, ensure_ascii=False)
+html = html.replace(anchor, new_obj + ", " + anchor, 1)
+with io.open("assets.html", "w", encoding="utf-8") as f:
+    f.write(html)
+
+# 2) llms.txt：插到「太极模型数字讲解站」条目之前
+with io.open("llms.txt", encoding="utf-8") as f:
+    lines = f.read().split("\n")
+anchor_line = "- **太极模型数字讲解站（20 页带配音）**"
+idx = next(i for i, l in enumerate(lines) if l.startswith(anchor_line))
+block = []
+block.append("- **%s** — %s" % (ENTRY["title"], ENTRY["summary"]))
+block.append("  标签：" + ", ".join(ENTRY["tags"]))
+for slug, name, body in ENTRY["sections"]:
+    block.append("  - §%s %s：%s" % (slug, name, body))
+block.append("  被引用：kpub-intelligent-spacetime(为), kpub-mrs-ev-model(实现), kpub-taiji-site(讲解)")
+lines[idx:idx] = block
+with io.open("llms.txt", "w", encoding="utf-8") as f:
+    f.write("\n".join(lines))
+
+# 3) k/index.json：pub 列表追加 + 计数更新
+with io.open("k/index.json", encoding="utf-8") as f:
+    data = json.load(f)
+
+def bump(obj):
+    n = 0
+    if isinstance(obj, dict):
+        if "K_pub" in obj and isinstance(obj["K_pub"], int):
+            obj["K_pub"] += 1; n += 1
+        if "sections" in obj and isinstance(obj["sections"], int):
+            obj["sections"] += len(ENTRY["sections"]); n += 1
+        for v in obj.values():
+            n += bump(v)
+    elif isinstance(obj, list):
+        for v in obj:
+            n += bump(v)
+    return n
+
+bump(data)
+
+def add_pub(obj):
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k in ("pub", "K_pub", "public") and isinstance(v, list) and v and isinstance(v[0], dict) and "id" in v[0]:
+                if not any(e.get("id") == ENTRY["id"] for e in v):
+                    v.append(dict(ENTRY))
+                    return True
+            if add_pub(v):
+                return True
+    elif isinstance(obj, list):
+        for v in obj:
+            if add_pub(v):
+                return True
+    return False
+
+added = add_pub(data)
+with io.open("k/index.json", "w", encoding="utf-8") as f:
+    json.dump(data, f, ensure_ascii=False, indent=2)
+print("index.json pub appended:", added)
+print("done")
