@@ -115,21 +115,13 @@ li strong{color:var(--tx)}
 /* 控件 */
 .ctrl{position:fixed;bottom:18px;right:18px;display:flex;gap:9px;z-index:50}
 .btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(22,32,60,.9);
-  color:var(--tx);font-size:17px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(8px);
-  text-decoration:none}
+  color:var(--tx);font-size:17px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(8px)}
 .btn:active{border-color:var(--acc);color:var(--acc)}
 .pg{position:fixed;bottom:20px;left:18px;color:var(--mut);font-size:12px;z-index:50}
 .bar{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--acc),var(--acc2));
   transition:width .3s ease;z-index:60}
 .tip{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);color:#5f7a9e;font-size:12px;z-index:40}
 
-.crumb{position:fixed;top:16px;right:22px;z-index:55;font-size:13px;color:var(--mut);
-  letter-spacing:.02em;display:flex;align-items:center;gap:8px;pointer-events:auto}
-.crumb a{color:var(--mut);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.16);
-  padding-bottom:1px;transition:color .2s,border-color .2s}
-.crumb a:hover{color:var(--acc);border-color:var(--acc)}
-.crumb .sep{color:#4a5f80}
-.crumb .cur{color:var(--acc);font-weight:600}
 .ovw{position:fixed;inset:0;background:rgba(6,10,22,.97);z-index:100;display:none;
   padding:56px 40px;overflow:auto;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;align-content:start}
 .ovw.on{display:grid}
@@ -200,13 +192,11 @@ padding:9px 18px;border-radius:999px;font-size:14px;transition:.18s;border:none;
 <body>
 
 <div class="bar" id="bar"></div>
-<div class="crumb"><a href="../">&#8962; 首页</a><span class="sep">/</span><span class="cur">配套课件</span></div>
 <div class="deck" id="deck">
 
 <!-- 1 -->
 <section class="slide active">
   <div class="kicker">人工智能实践应用</div>
-  <a class="dl-btn" href="../" style="align-self:flex-start;margin-bottom:14px">← 返回太极首页</a>
   <h1>从<span class="grad">会用 AI</span> 到 <span class="grad">会造 Agent</span></h1>
   <div class="sub">搞懂 AI 怎么工作 —— 然后亲手搭一个 Agent，让它替你去做你想做的事。</div>
   <div class="flow">
@@ -652,9 +642,8 @@ padding:9px 18px;border-radius:999px;font-size:14px;transition:.18s;border:none;
 </div>
 
 <div class="pg" id="pg">01 / 20</div>
-<div class="tip">← → 翻页 ｜ F 全屏 ｜ O 总览 ｜ ⌂ 返回首页 ｜ Ctrl+P 导出 PDF ｜ 🎧 20 页数字讲解已全部上线</div>
+<div class="tip">← → 翻页 ｜ F 全屏 ｜ O 总览 ｜ Ctrl+P 导出 PDF ｜ 🎧 20 页数字讲解已全部上线</div>
 <div class="ctrl">
-  <a class="btn" id="home" title="返回首页" href="../">⌂</a>
   <button class="btn" id="ov" title="总览">▦</button>
   <button class="btn" id="pr" title="上一页">‹</button>
   <button class="btn" id="nx" title="下一页">›</button>

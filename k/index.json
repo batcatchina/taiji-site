@@ -3,15 +3,19 @@
   "layer": "K",
   "description": "太极模型 K 硬核资产层索引。K_pub=橱窗（可检索），K_pri=货架（只露价签）。原件不在此，见此只记『如何取』。",
   "counts": {
-    "K_pub": 19,
-    "K_pri": 0,
-    "sections": 145
+    "K_pub": 20,
+    "K_pri": 4,
+    "sections": 177
   },
   "kinds": {
     "goods": [
       "kpub-outdoor-sketch-board-template"
     ],
     "knowledge": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng",
       "kpub-agents-md-convergence",
       "kpub-daodejing-ch1-guandao",
       "kpub-daodejing-ch2-guandao",
@@ -20,6 +24,7 @@
       "kpub-daodejing-ch5-guandao",
       "kpub-daodejing-yinzi-guandao",
       "kpub-hardcore-K",
+      "kpub-intelligent-spacetime",
       "kpub-live-compliance",
       "kpub-mrs-ev-model",
       "kpub-skill-as-carrier",
@@ -97,6 +102,10 @@
       "kpub-trace-failures"
     ],
     "K层": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng",
       "kpub-agents-md-convergence",
       "kpub-discovery-layer-gap",
       "kpub-venue-lineage",
@@ -114,6 +123,9 @@
     ],
     "MRS-EV": [
       "kpub-mrs-ev-model"
+    ],
+    "OCR初稿": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "OpenAI Codex": [
       "kpub-agents-md-convergence"
@@ -154,8 +166,14 @@
     "valid_until": [
       "kpub-hardcore-K"
     ],
+    "一分二": [
+      "kpub-intelligent-spacetime"
+    ],
     "三位一体": [
       "kpub-trace-seed-awakening"
+    ],
+    "三阴交": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "上下文工程": [
       "kpub-mrs-ev-model"
@@ -169,7 +187,14 @@
     "两阶": [
       "kpub-venue-lineage"
     ],
+    "中冲": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "中医": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng",
       "kpub-daodejing-ch1-guandao",
       "kpub-wei-zhong-bloodletting"
     ],
@@ -188,6 +213,15 @@
     "五层模板": [
       "kpub-hardcore-K"
     ],
+    "五腧穴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "五行": [
+      "kpub-intelligent-spacetime"
+    ],
     "仁": [
       "kpub-daodejing-ch5-guandao"
     ],
@@ -199,6 +233,9 @@
     ],
     "传统文化": [
       "kpub-daodejing-yinzi-guandao"
+    ],
+    "俞募配穴": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "信任": [
       "kpub-trace-failures"
@@ -218,8 +255,14 @@
     "入口战": [
       "kpub-agents-md-convergence"
     ],
+    "八脉交会": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "公众号": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "公孙": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "关尹子": [
       "kpub-daodejing-ch3-guandao"
@@ -236,6 +279,9 @@
     ],
     "内乐": [
       "kpub-daodejing-ch5-guandao"
+    ],
+    "内关": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
     ],
     "内核": [
       "kpub-mrs-ev-model"
@@ -265,6 +311,12 @@
     "医道生活": [
       "kpub-wei-zhong-bloodletting"
     ],
+    "十二经脉": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "反思": [
       "kpub-trace-failures"
     ],
@@ -278,6 +330,12 @@
     "口型同步": [
       "kpub-taiji-site"
     ],
+    "口眼喎斜": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "古典巨灵": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
     "古礼制": [
       "kpub-daodejing-ch4-guandao"
     ],
@@ -286,6 +344,10 @@
     ],
     "可引用断言": [
       "kpub-venue-lineage"
+    ],
+    "可成交知识资产": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "可证伪": [
       "kpub-outdoor-sketch-board-template"
@@ -303,6 +365,9 @@
     ],
     "合规": [
       "kpub-live-compliance"
+    ],
+    "呕吐": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "命名学": [
       "kpub-daodejing-ch1-guandao"
@@ -341,8 +406,14 @@
     "天道圣人": [
       "kpub-daodejing-ch2-guandao"
     ],
+    "太极": [
+      "kpub-intelligent-spacetime"
+    ],
     "太极模型": [
       "kpub-mrs-ev-model"
+    ],
+    "太溪": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "委中穴": [
       "kpub-wei-zhong-bloodletting"
@@ -373,6 +444,12 @@
     "履约层": [
       "kpub-outdoor-sketch-board-template"
     ],
+    "巨灵针灸": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "帛书": [
       "kpub-daodejing-ch4-guandao"
     ],
@@ -392,6 +469,9 @@
       "kpub-live-compliance",
       "kpub-venue-lineage"
     ],
+    "心痛": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "快手": [
       "kpub-live-compliance"
     ],
@@ -403,6 +483,9 @@
     ],
     "户外写生": [
       "kpub-outdoor-sketch-board-template"
+    ],
+    "手厥阴心包经": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
     ],
     "投资哲学": [
       "kpub-daodejing-ch2-guandao"
@@ -443,11 +526,20 @@
     "时效": [
       "kpub-hardcore-K"
     ],
+    "时空": [
+      "kpub-intelligent-spacetime"
+    ],
     "易学": [
       "kpub-daodejing-ch4-guandao"
     ],
     "智能体": [
       "kpub-mrs-ev-model"
+    ],
+    "智能时空": [
+      "kpub-intelligent-spacetime"
+    ],
+    "曲泽": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
     ],
     "最小启动包": [
       "kpub-outdoor-sketch-board-template"
@@ -460,6 +552,9 @@
     ],
     "标准收敛": [
       "kpub-agents-md-convergence"
+    ],
+    "模型普适性": [
+      "kpub-intelligent-spacetime"
     ],
     "模板": [
       "kpub-outdoor-sketch-board-template"
@@ -479,7 +574,11 @@
       "kpub-venue-lineage"
     ],
     "流通端": [
-      "kpub-hardcore-K"
+      "kpub-hardcore-K",
+      "kpub-intelligent-spacetime"
+    ],
+    "涌泉": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "湿热": [
       "kpub-wei-zhong-bloodletting"
@@ -494,11 +593,17 @@
       "kpub-trace-seed-awakening",
       "kpub-two-phase"
     ],
+    "照海": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "版本学": [
       "kpub-daodejing-yinzi-guandao"
     ],
     "瓶颈": [
       "kpub-two-phase"
+    ],
+    "生产端": [
+      "kpub-intelligent-spacetime"
     ],
     "生态位": [
       "kpub-agents-md-convergence"
@@ -523,11 +628,17 @@
       "kpub-trace-seed-awakening",
       "kpub-venue-lineage"
     ],
+    "知识库本体": [
+      "kpub-intelligent-spacetime"
+    ],
     "知识管理": [
       "kpub-mrs-ev-model"
     ],
     "确定性": [
       "kpub-outdoor-sketch-board-template"
+    ],
+    "神志失常": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
     ],
     "祭祀": [
       "kpub-daodejing-ch5-guandao"
@@ -573,6 +684,12 @@
     ],
     "肺主皮毛": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "肾虚": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "胃脘痛": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "胞中": [
       "kpub-daodejing-ch5-guandao"
@@ -632,11 +749,26 @@
     "资质": [
       "kpub-live-compliance"
     ],
+    "足太阴脾经": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "足少阴肾经": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "足阳明胃经": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "跨工具": [
       "kpub-agents-md-convergence"
     ],
     "载体选型": [
       "kpub-skill-as-carrier"
+    ],
+    "辨证论治": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "边界": [
       "kpub-hardcore-K"
@@ -675,9 +807,18 @@
     "量子理论": [
       "kpub-daodejing-ch1-guandao"
     ],
+    "针灸": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "阴阳": [
       "kpub-daodejing-ch1-guandao",
       "kpub-daodejing-ch2-guandao"
+    ],
+    "阴陵泉": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "集市": [
       "kpub-venue-lineage"
@@ -960,6 +1101,13 @@
     "三位一体": [
       "kpub-trace-seed-awakening"
     ],
+    "三阴交": [
+      "kpri-zushaoyin-shenjing-bianzheng",
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "上巨虚": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "上贤": [
       "kpub-daodejing-ch3-guandao"
     ],
@@ -969,11 +1117,39 @@
     "东方朔": [
       "kpub-daodejing-ch1-guandao"
     ],
+    "中冲": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "中极": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "中注": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "中脘": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "五行之门": [
+      "kpub-intelligent-spacetime"
+    ],
     "亡为": [
       "kpub-daodejing-ch3-guandao"
     ],
+    "交信": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "京门": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "人迎": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "仓颉": [
       "kpub-daodejing-yinzi-guandao"
+    ],
+    "伏兔": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "伏羲": [
       "kpub-daodejing-yinzi-guandao"
@@ -984,6 +1160,9 @@
     "使民亡知亡欲": [
       "kpub-daodejing-ch3-guandao"
     ],
+    "俞府": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "信息时代": [
       "kpub-two-phase",
       "kpub-venue-lineage"
@@ -993,6 +1172,14 @@
     ],
     "元神": [
       "kpub-daodejing-ch4-guandao"
+    ],
+    "公孙": [
+      "kpri-zutaiyin-pijing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "关元": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "关尹子": [
       "kpub-daodejing-ch1-guandao",
@@ -1008,11 +1195,24 @@
       "kpub-daodejing-ch3-guandao",
       "kpub-daodejing-ch4-guandao"
     ],
+    "内关": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "内庭": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "农业时代": [
       "kpub-two-phase"
     ],
     "冲": [
       "kpub-daodejing-ch4-guandao"
+    ],
+    "冲脉": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "冲阳": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "分合节律": [
       "kpub-trace-failures"
@@ -1020,11 +1220,24 @@
     "刘备": [
       "kpub-daodejing-ch5-guandao"
     ],
+    "劳宫": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "募兵制": [
       "kpub-daodejing-ch3-guandao"
     ],
     "医道生活（微信公众号）": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "厉兑": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "古典巨灵": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "合谷": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "告子": [
       "kpub-daodejing-ch5-guandao"
@@ -1041,8 +1254,14 @@
     "和光同尘": [
       "kpub-daodejing-ch4-guandao"
     ],
+    "商丘": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
     "商场": [
       "kpub-venue-lineage"
+    ],
+    "商曲": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "商汤": [
       "kpub-daodejing-ch5-guandao"
@@ -1051,11 +1270,17 @@
       "kpub-daodejing-ch1-guandao",
       "kpub-daodejing-yinzi-guandao"
     ],
+    "四满": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "国家广播电视总局": [
       "kpub-live-compliance"
     ],
     "圣人": [
       "kpub-daodejing-ch2-guandao"
+    ],
+    "复溜": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "复购": [
       "kpub-outdoor-sketch-board-template"
@@ -1063,8 +1288,53 @@
     "夏桀": [
       "kpub-daodejing-ch5-guandao"
     ],
+    "外关": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "大划分": [
+      "kpub-intelligent-spacetime"
+    ],
+    "大包": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "大敦": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "大赫": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "大都": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "大钟": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "大陵": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "天枢": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "天池": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "天泉": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "太冲": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "太极": [
+      "kpub-intelligent-spacetime"
+    ],
     "太极模型": [
       "kpub-mrs-ev-model"
+    ],
+    "太溪": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "太白": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "委中穴": [
       "kpub-wei-zhong-bloodletting"
@@ -1113,12 +1383,18 @@
     "工业时代": [
       "kpub-two-phase"
     ],
+    "巨灵针灸": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
     "市场监管总局": [
       "kpub-live-compliance"
     ],
     "帛书版": [
       "kpub-daodejing-ch3-guandao",
       "kpub-daodejing-ch4-guandao"
+    ],
+    "幽门": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "庄子": [
       "kpub-daodejing-yinzi-guandao"
@@ -1137,6 +1413,9 @@
     ],
     "彖辞": [
       "kpub-daodejing-ch4-guandao"
+    ],
+    "彧中": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "征兵制": [
       "kpub-daodejing-ch3-guandao"
@@ -1158,6 +1437,12 @@
     ],
     "户外素描折叠画板": [
       "kpub-outdoor-sketch-board-template"
+    ],
+    "手厥阴心包经": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "承浆": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "抖音": [
       "kpub-live-compliance"
@@ -1181,8 +1466,24 @@
     "无源之水": [
       "kpub-trace-seed-awakening"
     ],
+    "智能时空": [
+      "kpub-intelligent-spacetime"
+    ],
+    "曲池": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "曲泉": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "曲泽": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "曹操": [
       "kpub-daodejing-ch5-guandao"
+    ],
+    "期门": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "未成年人保护法 第七十六条": [
       "kpub-live-compliance"
@@ -1190,8 +1491,17 @@
     "李世民": [
       "kpub-daodejing-ch1-guandao"
     ],
+    "梁门": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "横骨": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "欧阳修": [
       "kpub-daodejing-ch1-guandao"
+    ],
+    "步廊": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "殷纣王": [
       "kpub-daodejing-ch5-guandao"
@@ -1201,6 +1511,15 @@
     ],
     "毛泽东": [
       "kpub-daodejing-ch1-guandao"
+    ],
+    "气冲": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "气穴": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "水泉": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "汉唐中医": [
       "kpub-wei-zhong-bloodletting"
@@ -1215,6 +1534,12 @@
       "kpub-trace-seed-awakening",
       "kpub-two-phase"
     ],
+    "流通端": [
+      "kpub-intelligent-spacetime"
+    ],
+    "涌泉": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "渊": [
       "kpub-daodejing-ch4-guandao"
     ],
@@ -1223,6 +1548,12 @@
     ],
     "湿疹": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "溏瘕泄": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "灵墟": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "炎帝": [
       "kpub-daodejing-yinzi-guandao"
@@ -1233,6 +1564,12 @@
     "炼化": [
       "kpub-trace-seed-awakening",
       "kpub-two-phase"
+    ],
+    "然谷": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "照海": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "牛顿": [
       "kpub-daodejing-ch1-guandao"
@@ -1245,6 +1582,9 @@
     ],
     "瓶颈轮换": [
       "kpub-two-phase"
+    ],
+    "生产端": [
+      "kpub-intelligent-spacetime"
     ],
     "用": [
       "kpub-daodejing-ch4-guandao"
@@ -1261,6 +1601,9 @@
     "知识库": [
       "kpub-trace-seed-awakening"
     ],
+    "石关": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "硬核 vs 内核": [
       "kpub-trace-failures"
     ],
@@ -1273,11 +1616,17 @@
     "神农氏": [
       "kpub-daodejing-yinzi-guandao"
     ],
+    "神封": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "神秀": [
       "kpub-daodejing-ch1-guandao"
     ],
     "神经性皮炎": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "神藏": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "禹": [
       "kpub-daodejing-yinzi-guandao"
@@ -1285,14 +1634,23 @@
     "种子": [
       "kpub-trace-seed-awakening"
     ],
+    "章门": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "第三章": [
       "kpub-daodejing-ch3-guandao"
     ],
     "第四章": [
       "kpub-daodejing-ch4-guandao"
     ],
+    "筑宾": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "线上": [
       "kpub-venue-lineage"
+    ],
+    "缺盆": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "网络直播营销管理办法（试行）": [
       "kpub-live-compliance"
@@ -1305,8 +1663,18 @@
       "kpub-daodejing-ch5-guandao",
       "kpub-daodejing-yinzi-guandao"
     ],
+    "肓俞": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "肺": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "肾俞": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "胃俞": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "胎光": [
       "kpub-daodejing-ch4-guandao"
@@ -1317,8 +1685,20 @@
     "脾": [
       "kpub-wei-zhong-bloodletting"
     ],
+    "脾俞": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "腹通谷": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "膀胱俞": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "膀胱经": [
       "kpub-wei-zhong-bloodletting"
+    ],
+    "舌本": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "舜": [
       "kpub-daodejing-yinzi-guandao"
@@ -1347,6 +1727,9 @@
     "视频号医疗健康行业公约": [
       "kpub-live-compliance"
     ],
+    "解溪": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "象帝": [
       "kpub-daodejing-ch4-guandao"
     ],
@@ -1356,11 +1739,29 @@
     "贵难得之货": [
       "kpub-daodejing-ch3-guandao"
     ],
+    "足三里": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "足太阳膀胱经": [
       "kpub-wei-zhong-bloodletting"
     ],
+    "足太阴脾经": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
+    "足少阴肾经": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "足阳明胃经": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "跌阳脉": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
     "边界四栏 boundaries": [
       "kpub-venue-lineage"
+    ],
+    "迎香": [
+      "kpri-zuyangming-weijing-bianzheng"
     ],
     "通行版": [
       "kpub-daodejing-ch3-guandao",
@@ -1376,6 +1777,9 @@
     "邵雍": [
       "kpub-daodejing-ch1-guandao"
     ],
+    "郄门": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
     "郭德纲": [
       "kpub-daodejing-yinzi-guandao"
     ],
@@ -1388,14 +1792,36 @@
     "银屑病": [
       "kpub-wei-zhong-bloodletting"
     ],
+    "长强": [
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
     "门头房": [
       "kpub-venue-lineage"
+    ],
+    "间使": [
+      "kpri-shoujueyin-xinbaojing-bianzheng"
+    ],
+    "阴谷": [
+      "kpri-shoujueyin-xinbaojing-bianzheng",
+      "kpri-zushaoyin-shenjing-bianzheng"
+    ],
+    "阴都": [
+      "kpri-zushaoyin-shenjing-bianzheng"
     ],
     "阴阳和合": [
       "kpub-daodejing-ch4-guandao"
     ],
+    "阴陵泉": [
+      "kpri-zutaiyin-pijing-bianzheng"
+    ],
     "阶段 vs 相位": [
       "kpub-trace-failures"
+    ],
+    "陷谷": [
+      "kpri-zuyangming-weijing-bianzheng"
+    ],
+    "隐白": [
+      "kpri-zutaiyin-pijing-bianzheng"
     ],
     "集市": [
       "kpub-venue-lineage"
@@ -1458,6 +1884,9 @@
     "2025-12-18": [
       "kpub-skill-as-carrier#biaozhun-yijiu"
     ],
+    "27穴": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
     "32 KiB": [
       "kpub-agents-md-convergence#agentsmd-guifan"
     ],
@@ -1484,6 +1913,9 @@
     ],
     "88 个": [
       "kpub-agents-md-convergence#agentsmd-guifan"
+    ],
+    "9穴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
     ],
     "@AGENTS.md": [
       "kpub-agents-md-convergence#agentsmd-fengxian"
@@ -1640,6 +2072,11 @@
     ],
     "Model Context Protocol": [
       "kpub-agents-md-convergence#agentsmd-sanceng"
+    ],
+    "OCR待核": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan",
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa",
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
     ],
     "PerplexityBot": [
       "kpub-discovery-layer-gap#lujianshu-shiji"
@@ -1886,6 +2323,12 @@
     "三观": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyong"
     ],
+    "三阴交": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
+    "三阴交关元": [
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa"
+    ],
     "上下文地图": [
       "kpub-discovery-layer-gap#shui-du-jia-chi"
     ],
@@ -1909,6 +2352,9 @@
     ],
     "上贤": [
       "kpub-daodejing-ch3-guandao#c1"
+    ],
+    "上踹内": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "不为": [
       "kpub-daodejing-ch3-guandao#c5"
@@ -1991,11 +2437,20 @@
     "两千余年传本": [
       "kpub-daodejing-yinzi-guandao#yinzi-chaoliu"
     ],
+    "两筋之间": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
+    ],
     "两者同出": [
       "kpub-daodejing-ch1-guandao#ch1-yimingt"
     ],
     "中位 $7.99": [
       "kpub-skill-as-carrier#dingjia-dai"
+    ],
+    "中冲": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "中冲井": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
     ],
     "中分阴阳": [
       "kpub-daodejing-ch5-guandao#ch5-xianfo-chunyang"
@@ -2012,6 +2467,9 @@
     "中心": [
       "kpub-daodejing-ch5-guandao#ch5-shouyuzhong"
     ],
+    "中极": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
     "中枢神经兴奋": [
       "kpub-daodejing-ch5-guandao#ch5-neile-waile"
     ],
@@ -2026,6 +2484,9 @@
     ],
     "中间态": [
       "kpub-venue-lineage#mentoufang"
+    ],
+    "丰隆": [
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa"
     ],
     "临床数据": [
       "kpub-wei-zhong-bloodletting#zhuanshu-lian"
@@ -2050,6 +2511,12 @@
     ],
     "主治医师": [
       "kpub-live-compliance#yiliao-menkan"
+    ],
+    "主肾所生病": [
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing"
+    ],
+    "主脉所生病": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing"
     ],
     "主要特征": [
       "kpub-daodejing-ch1-guandao#ch1-wu-you"
@@ -2099,8 +2566,15 @@
     "互利互惠": [
       "kpub-daodejing-ch5-guandao#ch5-ren"
     ],
+    "五俞合从": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
+    ],
     "五层": [
       "kpub-hardcore-K#k-goods-2026-10"
+    ],
+    "五种水病": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa",
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
     ],
     "五老峰": [
       "kpub-daodejing-yinzi-guandao#yinzi-yaoshunyu"
@@ -2110,6 +2584,13 @@
     ],
     "五行中": [
       "kpub-daodejing-ch5-guandao#ch5-xianfo-chunyang"
+    ],
+    "井荥输原经合": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "井荥输经合": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing",
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
     ],
     "亙": [
       "kpub-daodejing-ch1-guandao#ch1-hengchang"
@@ -2134,6 +2615,15 @@
     ],
     "亡知亡欲": [
       "kpub-daodejing-ch3-guandao#c5"
+    ],
+    "交会穴": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
+    "交信": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
+    "交出厥阴之前": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "交响乐": [
       "kpub-daodejing-ch2-guandao#ch2-liudui"
@@ -2165,6 +2655,9 @@
     "人的仪器": [
       "kpub-daodejing-yinzi-guandao#yinzi-dao-xuan"
     ],
+    "人迎": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "人首蛇身": [
       "kpub-daodejing-ch1-guandao#ch1-youwukuncheng"
     ],
@@ -2179,6 +2672,9 @@
     ],
     "从其俗": [
       "kpub-daodejing-ch3-guandao#c4"
+    ],
+    "从肺出络心": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
     ],
     "仓颉造字": [
       "kpub-daodejing-yinzi-guandao#yinzi-cangjie"
@@ -2240,6 +2736,9 @@
     ],
     "任脉": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
+    ],
+    "伏兔": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
     ],
     "伏羲": [
       "kpub-daodejing-yinzi-guandao#yinzi-sanyi"
@@ -2305,6 +2804,12 @@
     "俞出": [
       "kpub-daodejing-ch5-guandao#ch5-shuqiong"
     ],
+    "俞募配穴": [
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi",
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa",
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi",
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
+    ],
     "信任为零": [
       "kpub-venue-lineage#tuixin-yizhao"
     ],
@@ -2347,6 +2852,9 @@
     "健康科普类直播": [
       "kpub-live-compliance#yiliao-menkan"
     ],
+    "健脾祛浊": [
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa"
+    ],
     "元神": [
       "kpub-daodejing-ch4-guandao#s4"
     ],
@@ -2384,8 +2892,24 @@
     "全球通言": [
       "kpub-daodejing-yinzi-guandao#yinzi-chuanyin"
     ],
+    "八脉交会": [
+      "kpri-zuyangming-weijing-bianzheng#outu-sixing",
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi"
+    ],
+    "八脉交会照海": [
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi"
+    ],
     "公共词汇": [
       "kpub-agents-md-convergence#agentsmd-guilv"
+    ],
+    "公孙": [
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
+    ],
+    "公孙内关": [
+      "kpri-zuyangming-weijing-bianzheng#outu-sixing"
+    ],
+    "公孙通冲脉": [
+      "kpri-zutaiyin-pijing-bianzheng#peixue-fa"
     ],
     "公立三甲": [
       "kpub-live-compliance#yiliao-menkan"
@@ -2395,6 +2919,9 @@
     ],
     "关令尹喜": [
       "kpub-daodejing-yinzi-guandao#yinzi-xi-wenshi"
+    ],
+    "关元": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
     ],
     "关口": [
       "kpub-daodejing-yinzi-guandao#yinzi-zhidao-rongyi"
@@ -2459,6 +2986,18 @@
     "内乐": [
       "kpub-daodejing-ch5-guandao#ch5-neile-waile"
     ],
+    "内关": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
+    ],
+    "内关主心痛": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "内关外关": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi"
+    ],
+    "内关络": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
+    ],
     "内变": [
       "kpub-daodejing-ch1-guandao#ch1-daoxingbenyou"
     ],
@@ -2473,6 +3012,18 @@
     ],
     "内容管理系统": [
       "kpub-discovery-layer-gap#women-de-que-que"
+    ],
+    "内庭": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
+    ],
+    "内庭点刺": [
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi"
+    ],
+    "内踝": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
+    ],
+    "内踝前廉": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "再建天地": [
       "kpub-daodejing-ch5-guandao#ch5-daojing"
@@ -2492,6 +3043,9 @@
     "冲脉": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
     ],
+    "冲阳": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
+    ],
     "准入文件": [
       "kpub-discovery-layer-gap#jiancecha-luokuo"
     ],
@@ -2504,6 +3058,9 @@
     ],
     "出口": [
       "kpub-trace-seed-awakening#a2"
+    ],
+    "出属心包络": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
     ],
     "出汗": [
       "kpub-wei-zhong-bloodletting#huayang-wutiao"
@@ -2554,6 +3111,12 @@
     "利润": [
       "kpub-daodejing-ch2-guandao#ch2-touzi"
     ],
+    "别走太阳": [
+      "kpri-zushaoyin-shenjing-bianzheng#luomai-dazhong"
+    ],
+    "别走阳明": [
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
+    ],
     "刺血": [
       "kpub-wei-zhong-bloodletting#caozuo-xulie"
     ],
@@ -2577,6 +3140,12 @@
     ],
     "动而愈出": [
       "kpub-daodejing-ch5-guandao#ch5-sanbanben"
+    ],
+    "劳宫": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "劳宫荥": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
     ],
     "募兵制": [
       "kpub-daodejing-ch3-guandao#c4"
@@ -2629,14 +3198,27 @@
     "卵胞": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
     ],
+    "历络三焦": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
+    ],
+    "厉兑": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
+    ],
     "厚此薄彼": [
       "kpub-daodejing-ch2-guandao#ch2-liangzhongshengren"
+    ],
+    "原合配穴": [
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi",
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi"
     ],
     "原始出处": [
       "kpub-wei-zhong-bloodletting#zhuanshu-lian"
     ],
     "原料": [
       "kpub-venue-lineage#zhanlü-zhongliang"
+    ],
+    "去腕二寸": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
     ],
     "双份维护": [
       "kpub-agents-md-convergence#agentsmd-fengxian"
@@ -2663,6 +3245,13 @@
     "发现层重心": [
       "kpub-discovery-layer-gap#ding-lun"
     ],
+    "取之两筋间": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
+    ],
+    "取之所别": [
+      "kpri-zushaoyin-shenjing-bianzheng#luomai-dazhong",
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
+    ],
     "受众只能靠人攒": [
       "kpub-skill-as-carrier#dui-kpri-de-yi"
     ],
@@ -2674,6 +3263,9 @@
     ],
     "口口相传": [
       "kpub-daodejing-yinzi-guandao#yinzi-chuanyin"
+    ],
+    "口眼喎斜": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "另一套法则": [
       "kpub-daodejing-ch5-guandao#ch5-tiandi-buren"
@@ -2775,6 +3367,9 @@
     "告子": [
       "kpub-daodejing-ch5-guandao#ch5-ren"
     ],
+    "呕吐": [
+      "kpri-zuyangming-weijing-bianzheng#outu-sixing"
+    ],
     "周公": [
       "kpub-daodejing-ch3-guandao#c4"
     ],
@@ -2811,6 +3406,9 @@
     "和其光": [
       "kpub-daodejing-ch4-guandao#s4"
     ],
+    "咽痛失音": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "品牌担保": [
       "kpub-venue-lineage#tuixin-yizhao"
     ],
@@ -2819,6 +3417,9 @@
     ],
     "唯识宗": [
       "kpub-daodejing-ch1-guandao#ch1-xuanzang"
+    ],
+    "商丘": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
     ],
     "商品信息分享": [
       "kpub-live-compliance#daihuo-jiemo"
@@ -2841,6 +3442,9 @@
     "善哉": [
       "kpub-daodejing-ch1-guandao#ch1-mingkeming"
     ],
+    "善噫": [
+      "kpri-zutaiyin-pijing-bianzheng#shidong-bing"
+    ],
     "善恶一体论": [
       "kpub-daodejing-ch5-guandao#ch5-naojiugong"
     ],
@@ -2853,11 +3457,17 @@
     "喜的家族": [
       "kpub-daodejing-yinzi-guandao#yinzi-chaoliu"
     ],
+    "喜笑不休": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing"
+    ],
     "器实曰用": [
       "kpub-daodejing-ch4-guandao#s1"
     ],
     "噪声而非信号": [
       "kpub-discovery-layer-gap#lujianshu-shiji"
+    ],
+    "四白": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "回填": [
       "kpub-trace-seed-awakening#a3"
@@ -2896,8 +3506,14 @@
     "图腾": [
       "kpub-daodejing-yinzi-guandao#yinzi-cangjie"
     ],
+    "土不及": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
+    ],
     "土地": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
+    ],
+    "土太过": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
     ],
     "圣人": [
       "kpub-daodejing-ch2-guandao#ch2-liangzhongshengren"
@@ -2919,6 +3535,9 @@
     ],
     "在职证明 30 日": [
       "kpub-live-compliance#yiliao-menkan"
+    ],
+    "地仓": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "地段": [
       "kpub-venue-lineage#fanzhong-jie"
@@ -2953,6 +3572,9 @@
     "复核节奏": [
       "kpub-hardcore-K#k-goods-2026-10"
     ],
+    "复溜": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
     "夏桀": [
       "kpub-daodejing-ch5-guandao#ch5-zhou-xing-tuoshan"
     ],
@@ -2978,6 +3600,9 @@
     "大义凛然": [
       "kpub-daodejing-ch5-guandao#ch5-zhou-xing-tuoshan"
     ],
+    "大包": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
+    ],
     "大巫": [
       "kpub-daodejing-yinzi-guandao#yinzi-jueditiantong"
     ],
@@ -2987,6 +3612,12 @@
     "大禹": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiuding"
     ],
+    "大趾之端": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
+    ],
+    "大迎": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "大道": [
       "kpub-daodejing-ch1-guandao#ch1-damingzi"
     ],
@@ -2995,6 +3626,23 @@
     ],
     "大道既隐": [
       "kpub-daodejing-yinzi-guandao#yinzi-yaoshunyu"
+    ],
+    "大都": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
+    ],
+    "大钟": [
+      "kpri-zushaoyin-shenjing-bianzheng#luomai-dazhong",
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
+    "大陵": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi",
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "大陵清郁热": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "大陵输原": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
     ],
     "大雁塔": [
       "kpub-daodejing-ch1-guandao#ch1-xuanzang"
@@ -3035,6 +3683,15 @@
     "天子改皇帝": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiuding"
     ],
+    "天枢上巨虚": [
+      "kpri-zuyangming-weijing-bianzheng#outu-sixing"
+    ],
+    "天池": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
+    ],
+    "天泉": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
+    ],
     "天索易": [
       "kpub-daodejing-yinzi-guandao#yinzi-sanyi"
     ],
@@ -3060,7 +3717,20 @@
       "kpub-daodejing-ch5-guandao#ch5-naojiugong"
     ],
     "太溪": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing",
       "kpub-daodejing-ch5-guandao#ch5-zhongyi-zhenjiu"
+    ],
+    "太溪复溜": [
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi"
+    ],
+    "太溪输原": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
+    "太白": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
+    ],
+    "头痛巅疾": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
     ],
     "夸大养生功效": [
       "kpub-live-compliance#chubi-jixian"
@@ -3105,6 +3775,9 @@
     "委中": [
       "kpub-wei-zhong-bloodletting#caozuo-xulie"
     ],
+    "委中刺络": [
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi"
+    ],
     "委中穴": [
       "kpub-wei-zhong-bloodletting#weizhong-xue-baixue"
     ],
@@ -3126,6 +3799,9 @@
     ],
     "孔门名高实秕糠": [
       "kpub-daodejing-ch1-guandao#ch1-xuanzang"
+    ],
+    "孕妇禁忌": [
+      "kpri-zuyangming-weijing-bianzheng#peixue-zhuyi"
     ],
     "字": [
       "kpub-daodejing-ch1-guandao#ch1-damingzi"
@@ -3179,6 +3855,12 @@
     "实其腹": [
       "kpub-daodejing-ch3-guandao#c4"
     ],
+    "实则心痛": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
+    ],
+    "实则闭癃": [
+      "kpri-zushaoyin-shenjing-bianzheng#luomai-dazhong"
+    ],
     "实名认证": [
       "kpub-live-compliance#nianling-menkan"
     ],
@@ -3194,8 +3876,22 @@
     "容易": [
       "kpub-daodejing-yinzi-guandao#yinzi-zhidao-rongyi"
     ],
+    "寒则筋急热则筋缓": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
+    ],
     "寒号鸟": [
       "kpub-daodejing-yinzi-guandao#yinzi-chuanyin"
+    ],
+    "寒湿": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
+    ],
+    "寒疝": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "寸口人迎": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing",
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing",
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
     ],
     "对照组": [
       "kpub-wei-zhong-bloodletting#jizhi-shuofa"
@@ -3235,6 +3931,12 @@
     ],
     "居": [
       "kpub-daodejing-ch2-guandao#ch2-ju-wuwei"
+    ],
+    "属胃络脾": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
+    "属脾络胃": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "履约层": [
       "kpub-hardcore-K#k-goods-2026-10"
@@ -3284,6 +3986,9 @@
     "帝": [
       "kpub-daodejing-ch4-guandao#s8",
       "kpub-daodejing-yinzi-guandao#yinzi-jiuding"
+    ],
+    "带下": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
     ],
     "带货直播": [
       "kpub-live-compliance#nianling-menkan"
@@ -3386,11 +4091,20 @@
     "徒寻师三年": [
       "kpub-daodejing-ch1-guandao#ch1-wuwo"
     ],
+    "得后与气则快然如衰": [
+      "kpri-zutaiyin-pijing-bianzheng#shidong-bing"
+    ],
     "得阳则生": [
       "kpub-daodejing-ch1-guandao#ch1-youwukuncheng"
     ],
     "得阴则藏": [
       "kpub-daodejing-ch1-guandao#ch1-youwukuncheng"
+    ],
+    "循小指次指": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
+    ],
+    "循胫骨后": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "德治": [
       "kpub-daodejing-yinzi-guandao#yinzi-banben"
@@ -3401,8 +4115,14 @@
     "徼": [
       "kpub-daodejing-ch1-guandao#ch1-sanbanben"
     ],
+    "心中憺憺大动": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing"
+    ],
     "心乱": [
       "kpub-daodejing-ch3-guandao#c3"
+    ],
+    "心包络病候": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
     ],
     "心安": [
       "kpub-daodejing-ch5-guandao#ch5-neile-waile"
@@ -3412,6 +4132,15 @@
     ],
     "心死": [
       "kpub-daodejing-ch1-guandao#ch1-wuwo"
+    ],
+    "心痛": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "心痛配穴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi"
+    ],
+    "心脾两虚": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
     ],
     "心证": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiaofa"
@@ -3431,6 +4160,9 @@
     ],
     "思想的革命": [
       "kpub-daodejing-ch5-guandao#ch5-zhou-xing-tuoshan"
+    ],
+    "恐惧": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
     ],
     "恒": [
       "kpub-daodejing-ch1-guandao#ch1-hengchang",
@@ -3498,6 +4230,13 @@
     "房地产": [
       "kpub-venue-lineage#yiban-yu-sandao"
     ],
+    "所生病": [
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie",
+      "kpri-zuyangming-weijing-bianzheng#shidong-suoshengbing"
+    ],
+    "手厥阴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
+    ],
     "才高八斗": [
       "kpub-daodejing-yinzi-guandao#yinzi-cangjie"
     ],
@@ -3509,6 +4248,9 @@
     ],
     "执天行": [
       "kpub-daodejing-yinzi-guandao#yinzi-daomai"
+    ],
+    "承浆": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
     ],
     "承载物": [
       "kpub-daodejing-yinzi-guandao#yinzi-daomai"
@@ -3545,6 +4287,9 @@
     ],
     "指标清单": [
       "kpub-discovery-layer-gap#ding-lun"
+    ],
+    "挟舌本": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
     ],
     "捕鱼篓": [
       "kpub-daodejing-ch5-guandao#ch5-zhou-zuo"
@@ -3703,6 +4448,12 @@
     "星书斗文": [
       "kpub-daodejing-yinzi-guandao#yinzi-chuanyin"
     ],
+    "是动则病": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing",
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing",
+      "kpri-zutaiyin-pijing-bianzheng#shidong-bing",
+      "kpri-zuyangming-weijing-bianzheng#shidong-suoshengbing"
+    ],
     "显而易见": [
       "kpub-daodejing-ch1-guandao#ch1-xuanmen"
     ],
@@ -3722,6 +4473,13 @@
     "曒": [
       "kpub-daodejing-ch1-guandao#ch1-miao-jiao"
     ],
+    "曲泽": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi",
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "曲泽合": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
+    ],
     "最后一个方向": [
       "kpub-skill-as-carrier#dui-kpri-de-yi"
     ],
@@ -3733,6 +4491,9 @@
     ],
     "月亮": [
       "kpub-daodejing-ch1-guandao#ch1-hengchang"
+    ],
+    "月经不调": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
     ],
     "有": [
       "kpub-daodejing-ch1-guandao#ch1-wu-you"
@@ -3830,6 +4591,9 @@
     "核实": [
       "kpub-trace-failures#t5"
     ],
+    "核骨": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
+    ],
     "根除": [
       "kpub-live-compliance#chubi-jixian"
     ],
@@ -3906,14 +4670,29 @@
     "民心不乱": [
       "kpub-daodejing-ch3-guandao#c3"
     ],
+    "气冲": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "气味": [
       "kpub-daodejing-ch5-guandao#ch5-shouyuzhong"
     ],
     "气机郁滞": [
       "kpub-wei-zhong-bloodletting#huayang-wutiao"
     ],
+    "气盛气虚": [
+      "kpri-zuyangming-weijing-bianzheng#shidong-suoshengbing"
+    ],
     "气血": [
       "kpub-wei-zhong-bloodletting#jizhi-shuofa"
+    ],
+    "水泉": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
+    "水肿": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "水闭": [
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
     ],
     "求同存异": [
       "kpub-daodejing-ch3-guandao#c4"
@@ -3966,6 +4745,9 @@
     "治疗疾病效果": [
       "kpub-live-compliance#chubi-jixian"
     ],
+    "泄泻肠澼": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "法于阴阳": [
       "kpub-daodejing-yinzi-guandao#yinzi-zhidao-rongyi"
     ],
@@ -4000,15 +4782,48 @@
     "浩浩怀山襄陵": [
       "kpub-daodejing-yinzi-guandao#yinzi-yaoshunyu"
     ],
+    "消谷善饥": [
+      "kpri-zuyangming-weijing-bianzheng#shidong-suoshengbing"
+    ],
+    "涌泉": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
+    "涌泉井": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
+    ],
+    "淋证": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "淋证配穴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi"
+    ],
     "清水浊水": [
       "kpub-daodejing-ch5-guandao#ch5-shouyuzhong"
+    ],
+    "清泻肝胃": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
+    ],
+    "清泻阳明": [
+      "kpri-zuyangming-weijing-bianzheng#outu-sixing"
     ],
     "渊": [
       "kpub-daodejing-ch4-guandao#s1"
     ],
+    "渊腋下三寸": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
+    ],
     "渐进式披露": [
       "kpub-agents-md-convergence#agentsmd-guifan",
       "kpub-skill-as-carrier#biaozhun-yijiu"
+    ],
+    "温病条辨": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
+    ],
+    "温阳散寒": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
+    ],
+    "温阳灸": [
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi"
     ],
     "湛": [
       "kpub-daodejing-ch4-guandao#s6"
@@ -4021,6 +4836,9 @@
     ],
     "湿疹": [
       "kpub-wei-zhong-bloodletting#jiejing-baohu-dai"
+    ],
+    "溏瘕泄": [
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
     ],
     "满": [
       "kpub-daodejing-ch1-guandao#ch1-wuwo"
@@ -4056,11 +4874,22 @@
     "炼化端种子": [
       "kpub-trace-seed-awakening#a2"
     ],
+    "烦心心痛掌中热": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing"
+    ],
+    "热证配穴": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi"
+    ],
     "焦海": [
       "kpub-daodejing-ch1-guandao#ch1-zhengnian"
     ],
     "然谷": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing",
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing",
       "kpub-daodejing-ch5-guandao#ch5-zhongyi-zhenjiu"
+    ],
+    "照海": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
     ],
     "熟脸": [
       "kpub-venue-lineage#tuixin-yizhao"
@@ -4195,6 +5024,10 @@
     "病机": [
       "kpub-wei-zhong-bloodletting#bingji-zhu-wei-zai-xue"
     ],
+    "痿厥": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa",
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing"
+    ],
     "瘀血": [
       "kpub-wei-zhong-bloodletting#caozuo-xulie"
     ],
@@ -4234,6 +5067,15 @@
     ],
     "盗": [
       "kpub-daodejing-ch3-guandao#c2"
+    ],
+    "盛则泻虚则补": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#shidong-suoshengbing",
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing"
+    ],
+    "盛泻虚补": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#peixue-zhuyi",
+      "kpri-zushaoyin-shenjing-bianzheng#peixue-zhuyi",
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
     ],
     "直接抽取播报": [
       "kpub-discovery-layer-gap#jiao-xun-luo-di"
@@ -4319,6 +5161,9 @@
     "神器": [
       "kpub-daodejing-ch5-guandao#ch5-naojiugong"
     ],
+    "神志失常": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "神禹": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiuding"
     ],
@@ -4390,6 +5235,9 @@
     "筋膜": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyi-zhenjiu"
     ],
+    "筑宾": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
     "答案型页面": [
       "kpub-discovery-layer-gap#san-chu-luo-di"
     ],
@@ -4401,6 +5249,9 @@
     ],
     "精胞": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
+    ],
+    "系于心包络": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
     ],
     "系统性": [
       "kpub-wei-zhong-bloodletting#jiejing-baohu-dai"
@@ -4436,6 +5287,9 @@
     "经络腧穴学": [
       "kpub-wei-zhong-bloodletting#weizhong-xue-baixue"
     ],
+    "经脉所过": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "经验主义害死人": [
       "kpub-daodejing-ch2-guandao#ch2-wangcai"
     ],
@@ -4453,6 +5307,9 @@
     ],
     "结绳记事": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiesheng"
+    ],
+    "络脉": [
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
     ],
     "绝地天通": [
       "kpub-daodejing-yinzi-guandao#yinzi-jueditiantong"
@@ -4493,6 +5350,9 @@
     "缝隙漏洞": [
       "kpub-daodejing-ch5-guandao#ch5-xuerbuhu"
     ],
+    "缺盆": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "缺陷": [
       "kpub-daodejing-ch1-guandao#ch1-guye"
     ],
@@ -4510,6 +5370,9 @@
     ],
     "羽人国": [
       "kpub-daodejing-yinzi-guandao#yinzi-cangjie"
+    ],
+    "翳风": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "老子": [
       "kpub-daodejing-yinzi-guandao#yinzi-laozitaibu"
@@ -4538,8 +5401,32 @@
     "聚集 $39-49": [
       "kpub-skill-as-carrier#dingjia-dai"
     ],
+    "肝胃不和": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
+    ],
+    "肠澼": [
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing"
+    ],
+    "股膝内肿厥": [
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
+    ],
     "肺主皮毛": [
       "kpub-wei-zhong-bloodletting#bingji-zhu-wei-zai-xue"
+    ],
+    "肾气不纳": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "肾虚脑髓失养": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "肾阳虚": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "肾阴虚": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
+    "胃脘痛": [
+      "kpri-zuyangming-weijing-bianzheng#weiwantong-sixing"
     ],
     "胎": [
       "kpub-daodejing-ch1-guandao#ch1-miao-jiao"
@@ -4559,11 +5446,20 @@
     "脑宫": [
       "kpub-daodejing-ch5-guandao#ch5-naojiugong"
     ],
+    "脾不统血": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
+    ],
     "脾生湿": [
       "kpub-wei-zhong-bloodletting#bingji-zhu-wei-zai-xue"
     ],
+    "脾虚": [
+      "kpri-zutaiyin-pijing-bianzheng#bianzheng-gailan"
+    ],
     "脾阳": [
       "kpub-wei-zhong-bloodletting#huayang-wutiao"
+    ],
+    "腘内廉": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
     ],
     "腘窝": [
       "kpub-wei-zhong-bloodletting#weizhong-xue-baixue"
@@ -4579,6 +5475,9 @@
     ],
     "臣": [
       "kpub-daodejing-ch3-guandao#c1"
+    ],
+    "臣使之官": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
     ],
     "自修": [
       "kpub-daodejing-ch5-guandao#ch5-chuling-zihua"
@@ -4616,6 +5515,9 @@
     "致中和": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyong"
     ],
+    "舌本强": [
+      "kpri-zutaiyin-pijing-bianzheng#shidong-bing"
+    ],
     "舜": [
       "kpub-daodejing-ch4-guandao#s8"
     ],
@@ -4644,12 +5546,21 @@
     "虚其心弱其志": [
       "kpub-daodejing-ch3-guandao#c6"
     ],
+    "虚则为头强": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#luomai-neiguan"
+    ],
+    "虚则腰痛": [
+      "kpri-zushaoyin-shenjing-bianzheng#luomai-dazhong"
+    ],
     "虚而不屈": [
       "kpub-daodejing-ch5-guandao#ch5-sanbanben"
     ],
     "虚而不淈": [
       "kpub-daodejing-ch5-guandao#ch5-sanbanben",
       "kpub-daodejing-ch5-guandao#ch5-xuerbuhu"
+    ],
+    "虚证寒证热证": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
     ],
     "虚静": [
       "kpub-daodejing-ch5-guandao#ch5-kai-vs-bi"
@@ -4684,6 +5595,9 @@
     ],
     "行为标准": [
       "kpub-daodejing-ch2-guandao#ch2-meishan"
+    ],
+    "行太阴少阴之间": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
     ],
     "衎乐": [
       "kpub-daodejing-ch5-guandao#ch5-neile-waile"
@@ -4742,6 +5656,9 @@
     "解放思想": [
       "kpub-daodejing-ch5-guandao#ch5-zhou-xing-tuoshan"
     ],
+    "解溪": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
+    ],
     "言": [
       "kpub-daodejing-ch2-guandao#ch2-buyanzhijiao"
     ],
@@ -4773,6 +5690,9 @@
     ],
     "说不尽": [
       "kpub-daodejing-ch1-guandao#ch1-daokedao"
+    ],
+    "诸邪在心皆在心之包络": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
     ],
     "谓": [
       "kpub-daodejing-ch1-guandao#ch1-yimingt"
@@ -4811,6 +5731,9 @@
     "货架形态": [
       "kpub-venue-lineage#dui-kbufavorable"
     ],
+    "贯脊属肾络膀胱": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
+    ],
     "贵": [
       "kpub-daodejing-ch3-guandao#c2"
     ],
@@ -4829,14 +5752,26 @@
     "走火": [
       "kpub-daodejing-ch1-guandao#ch1-zhengnian"
     ],
+    "起于胸中": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#jingluo-xunxing"
+    ],
     "越来越弱": [
       "kpub-venue-lineage#yiban-yu-sandao"
+    ],
+    "足三里": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
     ],
     "足太阳膀胱经": [
       "kpub-wei-zhong-bloodletting#weizhong-xue-baixue"
     ],
+    "足少阴": [
+      "kpri-zushaoyin-shenjing-bianzheng#jingluo-xunxing"
+    ],
     "足跟": [
       "kpub-wei-zhong-bloodletting#caozuo-xulie"
+    ],
+    "跌阳脉": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
     ],
     "跨体系误用": [
       "kpub-wei-zhong-bloodletting#jiejing-baohu-dai"
@@ -4849,6 +5784,9 @@
     ],
     "身体不动": [
       "kpub-daodejing-ch2-guandao#ch2-ju-wuwei"
+    ],
+    "身体皆重": [
+      "kpri-zutaiyin-pijing-bianzheng#shidong-bing"
     ],
     "转述失真": [
       "kpub-wei-zhong-bloodletting#zhuanshu-lian"
@@ -4883,11 +5821,17 @@
     "过期": [
       "kpub-hardcore-K#k-goods-2026-10"
     ],
+    "迎香": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "运行时生成": [
       "kpub-discovery-layer-gap#san-chu-luo-di"
     ],
     "连山易": [
       "kpub-daodejing-yinzi-guandao#yinzi-sanyi"
+    ],
+    "连舌本散舌下": [
+      "kpri-zutaiyin-pijing-bianzheng#jingluo-xunxing"
     ],
     "送 vs 换": [
       "kpub-trace-failures#t2"
@@ -4981,6 +5925,9 @@
     "道经": [
       "kpub-daodejing-yinzi-guandao#yinzi-banben"
     ],
+    "遗精带下": [
+      "kpri-zushaoyin-shenjing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "遥测": [
       "kpub-agents-md-convergence#agentsmd-xianzhi"
     ],
@@ -4998,6 +5945,9 @@
     ],
     "郄穴": [
       "kpub-wei-zhong-bloodletting#weizhong-xue-baixue"
+    ],
+    "郄门郄": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
     ],
     "郗": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyi-zhenjiu"
@@ -5034,6 +5984,9 @@
     ],
     "金银铜铁泥": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiaofa"
+    ],
+    "针深壮数": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
     ],
     "针灸": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyi-zhenjiu",
@@ -5094,6 +6047,15 @@
     "问诊": [
       "kpub-live-compliance#pinfa-xingbiao"
     ],
+    "间使": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#wushuxue-xing"
+    ],
+    "间使经": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#benjing-xue"
+    ],
+    "间使通淋": [
+      "kpri-shoujueyin-xinbaojing-bianzheng#bianzheng-zhiliaofa"
+    ],
     "防伪标识": [
       "kpub-daodejing-ch1-guandao#ch1-xuanmen"
     ],
@@ -5108,6 +6070,12 @@
     ],
     "阴术": [
       "kpub-daodejing-ch3-guandao#c0"
+    ],
+    "阴谷": [
+      "kpri-zushaoyin-shenjing-bianzheng#wushuxue-xing"
+    ],
+    "阴谷合": [
+      "kpri-zushaoyin-shenjing-bianzheng#benjing-xue"
     ],
     "阴阳": [
       "kpub-daodejing-ch2-guandao#ch2-touzi",
@@ -5124,11 +6092,20 @@
       "kpub-daodejing-ch4-guandao#s4",
       "kpub-daodejing-ch5-guandao#ch5-xianfo-chunyang"
     ],
+    "阴陵泉": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
+    ],
     "阶层": [
       "kpub-daodejing-ch3-guandao#c1"
     ],
     "阶段": [
       "kpub-trace-failures#t1"
+    ],
+    "陷谷": [
+      "kpri-zuyangming-weijing-bianzheng#wushuxue-xing"
+    ],
+    "隐白": [
+      "kpri-zutaiyin-pijing-bianzheng#wushuxue"
     ],
     "难得": [
       "kpub-daodejing-ch3-guandao#c2"
@@ -5151,6 +6128,9 @@
     "雷泽": [
       "kpub-daodejing-yinzi-guandao#yinzi-sanyi"
     ],
+    "霍乱": [
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
+    ],
     "霸王硬上弓": [
       "kpub-daodejing-yinzi-guandao#yinzi-jiaofa"
     ],
@@ -5171,6 +6151,9 @@
     ],
     "非平均": [
       "kpub-daodejing-ch5-guandao#ch5-zhongyong"
+    ],
+    "面瘫": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "韩愈": [
       "kpub-daodejing-yinzi-guandao#yinzi-daomai"
@@ -5198,6 +6181,9 @@
     ],
     "领地": [
       "kpub-daodejing-ch5-guandao#ch5-shouyuzhong"
+    ],
+    "颊车": [
+      "kpri-zuyangming-weijing-bianzheng#kouyan-waixie"
     ],
     "频率": [
       "kpub-daodejing-ch2-guandao#ch2-liudui"
@@ -5236,6 +6222,15 @@
     "骄乐": [
       "kpub-daodejing-ch5-guandao#ch5-neile-waile"
     ],
+    "骨厥": [
+      "kpri-zushaoyin-shenjing-bianzheng#shidong-suoshengbing"
+    ],
+    "骭厥": [
+      "kpri-zuyangming-weijing-bianzheng#shidong-suoshengbing"
+    ],
+    "髀关": [
+      "kpri-zuyangming-weijing-bianzheng#jingluo-xunxing"
+    ],
     "高下相盈": [
       "kpub-daodejing-ch2-guandao#ch2-liudui"
     ],
@@ -5252,11 +6247,17 @@
     "黄帝内经": [
       "kpub-daodejing-yinzi-guandao#yinzi-jueditiantong"
     ],
+    "黄疸": [
+      "kpri-zutaiyin-pijing-bianzheng#suoshengbing-buxie"
+    ],
     "黑丝线": [
       "kpub-daodejing-ch1-guandao#ch1-xuanmen"
     ],
     "黑白交际线": [
       "kpub-daodejing-ch5-guandao#ch5-baozhong"
+    ],
+    "鼓胀": [
+      "kpri-zutaiyin-pijing-bianzheng#luoma-gongsong"
     ],
     "龟甲": [
       "kpub-daodejing-ch4-guandao#s8"
@@ -5267,85 +6268,91 @@
       "declared": true,
       "state": "有效",
       "valid_until": "2027-01-01",
-      "days_left": 86
+      "days_left": 77
     },
     "kpub-daodejing-ch1-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-daodejing-ch2-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-daodejing-ch3-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-daodejing-ch4-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-daodejing-ch5-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-daodejing-yinzi-guandao": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-04",
-      "days_left": 362
+      "days_left": 353
     },
     "kpub-discovery-layer-gap": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-04-01",
-      "days_left": 176
+      "days_left": 167
     },
     "kpub-hardcore-K": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-04-04",
-      "days_left": 179
+      "days_left": 170
+    },
+    "kpub-intelligent-spacetime": {
+      "declared": true,
+      "state": "有效",
+      "valid_until": "2027-04-12",
+      "days_left": 178
     },
     "kpub-live-compliance": {
       "declared": true,
       "state": "有效",
       "valid_until": "2026-12-01",
-      "days_left": 55
+      "days_left": 46
     },
     "kpub-mrs-ev-model": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-04-04",
-      "days_left": 179
+      "days_left": 170
     },
     "kpub-outdoor-sketch-board-template": {
       "declared": true,
       "state": "有效",
       "valid_until": "2028-01-01",
-      "days_left": 451
+      "days_left": 442
     },
     "kpub-skill-as-carrier": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-04-01",
-      "days_left": 176
+      "days_left": 167
     },
     "kpub-taiji-site": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-01-01",
-      "days_left": 86
+      "days_left": 77
     },
     "kpub-trace-failures": {
       "declared": true,
@@ -5361,20 +6368,506 @@
       "declared": true,
       "state": "有效",
       "valid_until": "2027-04-04",
-      "days_left": 179
+      "days_left": 170
     },
     "kpub-venue-lineage": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-01",
-      "days_left": 359
+      "days_left": 350
     },
     "kpub-wei-zhong-bloodletting": {
       "declared": true,
       "state": "有效",
       "valid_until": "2027-10-01",
-      "days_left": 359
+      "days_left": 350
+    },
+    "kpri-shoujueyin-xinbaojing-bianzheng": {
+      "declared": true,
+      "state": "有效",
+      "valid_until": "2027-10-09",
+      "days_left": 358
+    },
+    "kpri-zushaoyin-shenjing-bianzheng": {
+      "declared": true,
+      "state": "有效",
+      "valid_until": "2027-10-09",
+      "days_left": 358
+    },
+    "kpri-zutaiyin-pijing-bianzheng": {
+      "declared": true,
+      "state": "有效",
+      "valid_until": "2027-10-09",
+      "days_left": 358
+    },
+    "kpri-zuyangming-weijing-bianzheng": {
+      "declared": true,
+      "state": "有效",
+      "valid_until": "2027-10-09",
+      "days_left": 358
     }
+  },
+  "reverse_relations": {
+    "kpub-two-phase": [
+      {
+        "id": "kpub-agents-md-convergence",
+        "rel": "印证",
+        "note": "格式之争→收敛，是『瓶颈轮换 = 收租权转移』在工具生态上的实例"
+      },
+      {
+        "id": "kpub-discovery-layer-gap",
+        "rel": "落点",
+        "note": "炼化端做得越足，发现端不通就越是「无源之水的另一种形态」—— 内容在，管道堵"
+      },
+      {
+        "id": "kpub-hardcore-K",
+        "rel": "补充",
+        "note": ""
+      },
+      {
+        "id": "kpub-intelligent-spacetime",
+        "rel": "为",
+        "note": ""
+      },
+      {
+        "id": "kpub-mrs-ev-model",
+        "rel": "包含",
+        "note": ""
+      },
+      {
+        "id": "kpub-outdoor-sketch-board-template",
+        "rel": "印证",
+        "note": "五层就是两阶在商业上的展开：1-2 层是炼化，3-4 层是流通，5 层是飞轮"
+      },
+      {
+        "id": "kpub-taiji-site",
+        "rel": "讲解",
+        "note": ""
+      },
+      {
+        "id": "kpub-trace-seed-awakening",
+        "rel": "印证",
+        "note": ""
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "同构",
+        "note": "用户原论里的「炼化 / 流通」与此条的三代场域是同一件事的时间轴视角：两阶说的是两个环节，本条说的是流通端形态如何随时代更替"
+      }
+    ],
+    "kpub-hardcore-K": [
+      {
+        "id": "kpub-agents-md-convergence",
+        "rel": "印证",
+        "note": "不接入标准 = 不被 AI 发现 = 不存在；这是 K 层『被调用即存在』的负向验证"
+      },
+      {
+        "id": "kpub-discovery-layer-gap",
+        "rel": "印证",
+        "note": "「不可被发现 = 不存在」这一条在自家站上被验证了 —— 只是失效方向是「以为被发现了，其实没有」"
+      },
+      {
+        "id": "kpub-intelligent-spacetime",
+        "rel": "为",
+        "note": ""
+      },
+      {
+        "id": "kpub-live-compliance",
+        "rel": "印证",
+        "note": "「可被调用」不等于「可被传播」—— K 层资产的形态选择必须同时考虑平台规则，这是本条新加的一维"
+      },
+      {
+        "id": "kpub-mrs-ev-model",
+        "rel": "包含",
+        "note": ""
+      },
+      {
+        "id": "kpub-outdoor-sketch-board-template",
+        "rel": "落地于",
+        "note": "K 层的『货』相首个实例；K_pub/K_pri 之外，补上 kind=goods 这一形态"
+      },
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "印证",
+        "note": "「被调用即存在」在 skill 上有更精确的机制：description 字段是唯一的触发依据，装了不触发等于不存在。这正是 K 层铁律的工程实现"
+      },
+      {
+        "id": "kpub-trace-failures",
+        "rel": "印证",
+        "note": ""
+      },
+      {
+        "id": "kpub-trace-seed-awakening",
+        "rel": "修正",
+        "note": ""
+      },
+      {
+        "id": "kpub-two-phase",
+        "rel": "为",
+        "note": ""
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "印证",
+        "note": "「被调用即存在」是 K 层的铁律；本条给出它的反面：不被调用不只是「没被发现」，还可能是「形态本身不便于被整段引用」"
+      },
+      {
+        "id": "kpub-wei-zhong-bloodletting",
+        "rel": "印证",
+        "note": "中医养生类问题 AI 最容易两种失手：一律拒答，或凭空编造。带边界的结构化记录 = 既能检索到、又不误导 —— 这正是 K 层「被调用即存在」的意义"
+      }
+    ],
+    "kpub-mrs-ev-model": [
+      {
+        "id": "kpub-agents-md-convergence",
+        "rel": "同构",
+        "note": "业界三层协作栈 AGENTS.md+MCP+Skills 与本模型 ●(M|R|S) 是同一套三分法"
+      },
+      {
+        "id": "kpub-daodejing-ch3-guandao",
+        "rel": "印证",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch4-guandao",
+        "rel": "印证",
+        "note": ""
+      },
+      {
+        "id": "kpub-hardcore-K",
+        "rel": "属于",
+        "note": ""
+      },
+      {
+        "id": "kpub-intelligent-spacetime",
+        "rel": "属于",
+        "note": ""
+      },
+      {
+        "id": "kpub-outdoor-sketch-board-template",
+        "rel": "依赖",
+        "note": "本模板的 boundaries / valid_until 机制来自模型内核的可证伪性原则"
+      },
+      {
+        "id": "kpub-taiji-site",
+        "rel": "实现",
+        "note": ""
+      },
+      {
+        "id": "kpub-trace-failures",
+        "rel": "属于",
+        "note": ""
+      },
+      {
+        "id": "kpub-trace-seed-awakening",
+        "rel": "属于",
+        "note": ""
+      },
+      {
+        "id": "kpub-two-phase",
+        "rel": "属于",
+        "note": ""
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "落点",
+        "note": "双入口结构（JSON 给程序 + 答案页给提问者）即门头房形态在 K 层的对应物：不追求最优雅，追求两套入口都在"
+      }
+    ],
+    "kpub-taiji-site": [
+      {
+        "id": "kpub-agents-md-convergence",
+        "rel": "落点",
+        "note": "已用 gen_agents_md.py 将三件套编译为 AGENTS.md 产物落地"
+      },
+      {
+        "id": "kpub-mrs-ev-model",
+        "rel": "实现",
+        "note": ""
+      }
+    ],
+    "kpub-daodejing-yinzi-guandao": [
+      {
+        "id": "kpub-daodejing-ch1-guandao",
+        "rel": "follows",
+        "note": ""
+      },
+      {
+        "id": "kpub-wei-zhong-bloodletting",
+        "rel": "同源",
+        "note": "同属『传统诠释体系的知识资产』：两者都要求先接受一套内部约定（阴阳/气血 vs 道脉源流），才能读懂其论述。这是知识的入场券，也是它的边界"
+      }
+    ],
+    "kpub-daodejing-ch2-guandao": [
+      {
+        "id": "kpub-daodejing-ch1-guandao",
+        "rel": "precedes",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch3-guandao",
+        "rel": "承前",
+        "note": "第二章'作而弗始/为而弗志/成而弗居'在第三章有进一步阐释"
+      }
+    ],
+    "kpub-daodejing-ch3-guandao": [
+      {
+        "id": "kpub-daodejing-ch1-guandao",
+        "rel": "cross_ref",
+        "note": "'不尚贤''不贵难得之货'与本章'无欲/有欲'互训"
+      },
+      {
+        "id": "kpub-daodejing-ch2-guandao",
+        "rel": "precedes",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch2-guandao",
+        "rel": "elaborates",
+        "note": "本章'作而弗始/为而弗志/成而弗居'在第三章有进一步阐释"
+      },
+      {
+        "id": "kpub-daodejing-ch4-guandao",
+        "rel": "承前",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch5-guandao",
+        "rel": "cross_ref",
+        "note": "论'圣人之治'与本章'圣人不仁'互补"
+      },
+      {
+        "id": "kpub-daodejing-yinzi-guandao",
+        "rel": "elaborates",
+        "note": ""
+      }
+    ],
+    "kpub-daodejing-ch4-guandao": [
+      {
+        "id": "kpub-daodejing-ch1-guandao",
+        "rel": "cross_ref",
+        "note": "'道冲而用之'与本章'谷也（阴阳交合端口）'同一字源思路"
+      },
+      {
+        "id": "kpub-daodejing-ch3-guandao",
+        "rel": "同系列",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch3-guandao",
+        "rel": "启后",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch5-guandao",
+        "rel": "follows",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch5-guandao",
+        "rel": "cross_ref",
+        "note": "'兽于中'之中通'冲'，第四章'道冲而用之或不盈'同一字源"
+      },
+      {
+        "id": "kpub-daodejing-yinzi-guandao",
+        "rel": "elaborates",
+        "note": ""
+      }
+    ],
+    "kpub-daodejing-ch1-guandao": [
+      {
+        "id": "kpub-daodejing-ch2-guandao",
+        "rel": "follows",
+        "note": ""
+      },
+      {
+        "id": "kpub-daodejing-ch2-guandao",
+        "rel": "cross_ref",
+        "note": "'恒'字取满月/完备之义，第一章已详解"
+      },
+      {
+        "id": "kpub-daodejing-ch4-guandao",
+        "rel": "回应",
+        "note": "'道冲而用之'与第一章'谷也（阴阳交合端口）'同一字源思路"
+      },
+      {
+        "id": "kpub-daodejing-ch5-guandao",
+        "rel": "cross_ref",
+        "note": "䖵为阴阳和合之物、泥丸藏元气，与第一章'有物䖵成'呼应"
+      },
+      {
+        "id": "kpub-daodejing-yinzi-guandao",
+        "rel": "precedes",
+        "note": ""
+      }
+    ],
+    "kpub-daodejing-ch5-guandao": [
+      {
+        "id": "kpub-daodejing-ch3-guandao",
+        "rel": "同源",
+        "note": "论'圣人之治'与第五章'圣人不仁'互补"
+      },
+      {
+        "id": "kpub-daodejing-ch4-guandao",
+        "rel": "启后",
+        "note": "'道冲而用之'之'冲'与第五章'兽于中'之中同源"
+      }
+    ],
+    "kpub-wei-zhong-bloodletting": [
+      {
+        "id": "kpub-discovery-layer-gap",
+        "rel": "印证",
+        "note": "给健康内容补边界时顺手查出口，才撞见这个缺口 —— 补内容与补发现层是同一件事的两面"
+      },
+      {
+        "id": "kpub-live-compliance",
+        "rel": "印证",
+        "note": "反证：若把该资产内容搬进直播间，命中「绝对化用语」（所有皮肤病）与「高危易模仿的医疗内容详细步骤」两条禁令 —— 内容已入库但不可直播化"
+      },
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "同构",
+        "note": "「装进 Claude Code 就能自动带边界条款」和「答案型页面把边界写进 FAQ 答案文本里」是同一个机制的两个实现：边界信息必须在工具真正读取的那一层，不能只放在人类会看但机器不会读的地方"
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "反证",
+        "note": "委中放血那条是『直播间型』的对照样本：有具体断言、有反面边界、有『牛皮癣≠银屑病』这类可整段引用的句子 —— 形态上恰好符合本条建议，而户外画板模板是纯货架形态。两者处置结果可作对比观察"
+      },
+      {
+        "id": "kpri-zuyangming-weijing-bianzheng",
+        "rel": "印证",
+        "note": "本篇注意事项「实热加曲池、委中刺络」与委中放血资产互证；委中那条是公开橱窗里的单一有创操作，本篇为货架上的体系化辨证"
+      }
+    ],
+    "kpub-agents-md-convergence": [
+      {
+        "id": "kpub-discovery-layer-gap",
+        "rel": "同构",
+        "note": "同一条规律的两次显现：格式之争的终局是「谁的名字成了公共词汇」；而 llms.txt 的结局可能是「谁压根不读它」。标准不是靠发布赢的，是靠被消费赢的"
+      },
+      {
+        "id": "kpub-outdoor-sketch-board-template",
+        "rel": "印证",
+        "note": "同样指向『格式可移植≠行为可移植』：Schema 齐全不等于会被 AI 引用"
+      }
+    ],
+    "kpub-discovery-layer-gap": [
+      {
+        "id": "kpub-hardcore-K",
+        "rel": "负向验证",
+        "note": "『不可被发现 = 不存在』的失效方向：不是没做内容，是做了内容但没做管道"
+      },
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "印证",
+        "note": "v1.7.0 做完 robots + JSON-LD 仍拿不到被引用数据；本条给出可能的原因之一：我们做的是给爬虫读的站点，而 skill 是给代理**装上**的 —— 后者不依赖爬虫是否来过"
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "印证",
+        "note": "「货架本身不是入口，被问到才会被调用」与 v1.7.0 的结论同源：llms.txt 只是让代理找得到入口，答不出具体问题就还是零"
+      },
+      {
+        "id": "kpub-wei-zhong-bloodletting",
+        "rel": "落点",
+        "note": "本条的答案型页面（/answers/wei-zhong-bloodletting.html）是发现层落地的第一个实例 —— 补内容的同时补管道"
+      }
+    ],
+    "kpub-venue-lineage": [
+      {
+        "id": "kpub-live-compliance",
+        "rel": "落点",
+        "note": "本条是「K_pri 首件选直播间形态」这条建议的可行性核实 —— 结论：形态可行，但赛道选择受合规约束，不能选健康"
+      },
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "收口",
+        "note": "那条推导出「K_pri 首件应做直播间型而非商品详情页型」，但没说什么是直播间。本条给出答案：直播间型在 2026 的最小实现就是一个 SKILL.md —— 它被代理自动加载、被自动触发，不需要观众席"
+      }
+    ],
+    "kpub-outdoor-sketch-board-template": [
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "反证",
+        "note": "该资产是纯货架形态（结构完美、可编程、无载体）。SKILL.md 形态的对照物是一个 SKILL.md —— 差别不在字段多少，在能否被代理整段取用"
+      },
+      {
+        "id": "kpub-venue-lineage",
+        "rel": "反证",
+        "note": "该资产是纯货架形态（字段齐全、可编程），当前处境是「结构完美但没人问它」—— 本条据此推出 K_pri 首件应做直播间形态"
+      }
+    ],
+    "kpub-trace-failures": [
+      {
+        "id": "kpub-skill-as-carrier",
+        "rel": "落点",
+        "note": "「七次翻车」恰好满足 skill 定价三条测试里的第二条：买家不能靠问 AI 生成，因为这些错他还没犯过。这就是 K_pri 首件标的的**存在证明**"
+      }
+    ],
+    "kpri-zushaoyin-shenjing-bianzheng": [
+      {
+        "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+        "rel": "同货架",
+        "note": "十二经脉 K_pri 系列第二件，与肾经辨证体例完全一致（循行→络脉→本经穴→是动/所生病→五腧穴→辨证→配穴）"
+      }
+    ],
+    "kprv-qixue-biaoba-notes": [
+      {
+        "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+        "rel": "同源",
+        "note": "同属「古典巨灵经脉辩证」门派；心包络为臣使之官代心行事，与气血标靶笔记同门派经验体系"
+      },
+      {
+        "id": "kpri-zushaoyin-shenjing-bianzheng",
+        "rel": "同源",
+        "note": "同属「古典巨灵经脉辩证」门派；气血标靶笔记以肾为先天之本、太阴阳明为轴，本篇提供肾经单经细化底座"
+      },
+      {
+        "id": "kpri-zutaiyin-pijing-bianzheng",
+        "rel": "同源",
+        "note": "页眉「古典巨灵经脉辩证」与气血标靶笔记同属巨灵针灸师承；该笔记的「太阴阳明大循环」即本经与胃经之轴。阴虚配穴（三阴交、阴陵泉）亦与「阴血虚基本盘」重合"
+      },
+      {
+        "id": "kpri-zuyangming-weijing-bianzheng",
+        "rel": "同源",
+        "note": "同属私有中医临床资料。气血标靶笔记的「太阴阳明大循环」正以脾、胃二经为轴，本篇为其提供单经细化的辨证底座"
+      }
+    ],
+    "kpri-zutaiyin-pijing-bianzheng": [
+      {
+        "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+        "rel": "同系列",
+        "note": "同门派十二经脉辨证系列，辨证体例一致"
+      },
+      {
+        "id": "kpri-zushaoyin-shenjing-bianzheng",
+        "rel": "同系列",
+        "note": "脾肾先后天互资，肾虚辨证与脾经互参"
+      },
+      {
+        "id": "kpri-zuyangming-weijing-bianzheng",
+        "rel": "表里经",
+        "note": "脾与胃相表里，足太阴/足阳明互为表里经，证治互参（如胃阴虚与脾阴虚配穴互见）"
+      }
+    ],
+    "kpri-zuyangming-weijing-bianzheng": [
+      {
+        "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+        "rel": "同系列",
+        "note": "同门派十二经脉辨证系列，辨证体例一致"
+      },
+      {
+        "id": "kpri-zushaoyin-shenjing-bianzheng",
+        "rel": "同系列",
+        "note": "足三阳/三阴系列，辨证体例一致（循行→是动/所生病→五腧穴→辨证→配穴）"
+      },
+      {
+        "id": "kpri-zutaiyin-pijing-bianzheng",
+        "rel": "表里经",
+        "note": "脾与胃相表里；胃经篇五腧穴、配穴与本篇互参（如脾经篇亦用丰隆/大肠俞募等胃与大肠穴位）"
+      }
+    ]
   },
   "pub": [
     {
@@ -5616,7 +7109,19 @@
           "版本事实可自查：Claude Code release notes（anthropics/claude-code 仓库 mods/agents-md）",
           "标准归属可自查：agents.md 官网与 Linux 基金会 Agentic AI Foundation 公告"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-discovery-layer-gap",
+          "rel": "同构",
+          "note": "同一条规律的两次显现：格式之争的终局是「谁的名字成了公共词汇」；而 llms.txt 的结局可能是「谁压根不读它」。标准不是靠发布赢的，是靠被消费赢的"
+        },
+        {
+          "id": "kpub-outdoor-sketch-board-template",
+          "rel": "印证",
+          "note": "同样指向『格式可移植≠行为可移植』：Schema 齐全不等于会被 AI 引用"
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-ch1-guandao",
@@ -5994,9 +7499,9 @@
       ],
       "source": {
         "kind": "local",
-        "ref": "道德经1-5.docx / 第一章（帛书、关道、通行三版对读 + 逐句串讲）",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
         "access": "private_upload",
-        "origin": "docx"
+        "origin": "pdf"
       },
       "updated": "2026-02-14",
       "status": "live",
@@ -6019,7 +7524,34 @@
           "字源争议可自查：对比《说文解字》「恒」「可」「玄」条目与小篆字形",
           "版本句式可自查：帛书甲本『玄之又玄，众妙之门』vs 关道版『玄之有玄，众眇之门』"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch2-guandao",
+          "rel": "follows",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch2-guandao",
+          "rel": "cross_ref",
+          "note": "'恒'字取满月/完备之义，第一章已详解"
+        },
+        {
+          "id": "kpub-daodejing-ch4-guandao",
+          "rel": "回应",
+          "note": "'道冲而用之'与第一章'谷也（阴阳交合端口）'同一字源思路"
+        },
+        {
+          "id": "kpub-daodejing-ch5-guandao",
+          "rel": "cross_ref",
+          "note": "䖵为阴阳和合之物、泥丸藏元气，与第一章'有物䖵成'呼应"
+        },
+        {
+          "id": "kpub-daodejing-yinzi-guandao",
+          "rel": "precedes",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-ch2-guandao",
@@ -6251,9 +7783,9 @@
       ],
       "source": {
         "kind": "local",
-        "ref": "道德经1-5.docx / 第二章（帛书、关道、通行三版对读 + 逐句串讲）",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
         "access": "private_upload",
-        "origin": "docx"
+        "origin": "pdf"
       },
       "updated": "2026-02-14",
       "status": "live",
@@ -6276,7 +7808,19 @@
           "章节版本可自查：帛书本『成功而弗居也』vs 通行本『功成而弗居也』vs 关道版『成而弗居』",
           "『有道无术，尚可为之；有术无道，止于术矣』为关道引语，非《道德经》原文"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch1-guandao",
+          "rel": "precedes",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch3-guandao",
+          "rel": "承前",
+          "note": "第二章'作而弗始/为而弗志/成而弗居'在第三章有进一步阐释"
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-ch3-guandao",
@@ -6488,9 +8032,10 @@
         }
       ],
       "source": {
-        "kind": "cloud",
-        "ref": "用户上传：道德经第三章关道版.docx（会话附件，沙箱只读路径 /root/uploads/）",
-        "access": "云端只读引用，不落原件；结构化摘录即本记录。全文另见附件原文件，按需只读。"
+        "kind": "local",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
+        "access": "private_upload",
+        "origin": "pdf"
       },
       "updated": "2026-10-04",
       "status": "live",
@@ -6510,7 +8055,39 @@
         "verify": [
           "章节版本可自查：帛书本『使民无知无欲』vs 通行本『使民心不乱』"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch1-guandao",
+          "rel": "cross_ref",
+          "note": "'不尚贤''不贵难得之货'与本章'无欲/有欲'互训"
+        },
+        {
+          "id": "kpub-daodejing-ch2-guandao",
+          "rel": "precedes",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch2-guandao",
+          "rel": "elaborates",
+          "note": "本章'作而弗始/为而弗志/成而弗居'在第三章有进一步阐释"
+        },
+        {
+          "id": "kpub-daodejing-ch4-guandao",
+          "rel": "承前",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch5-guandao",
+          "rel": "cross_ref",
+          "note": "论'圣人之治'与本章'圣人不仁'互补"
+        },
+        {
+          "id": "kpub-daodejing-yinzi-guandao",
+          "rel": "elaborates",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-ch4-guandao",
@@ -6710,9 +8287,10 @@
         }
       ],
       "source": {
-        "kind": "cloud",
-        "ref": "用户上传：道德经第四章关道版.docx（会话附件，沙箱只读路径 /root/uploads/）",
-        "access": "云端只读引用，不落原件；结构化摘录即本记录。全文另见附件原文件，按需只读。"
+        "kind": "local",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
+        "access": "private_upload",
+        "origin": "pdf"
       },
       "updated": "2026-10-02",
       "status": "live",
@@ -6733,7 +8311,39 @@
           "章节版本可自查：帛书本『道冲而用之或不盈』"
         ]
       },
-      "kind": "knowledge"
+      "kind": "knowledge",
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch1-guandao",
+          "rel": "cross_ref",
+          "note": "'道冲而用之'与本章'谷也（阴阳交合端口）'同一字源思路"
+        },
+        {
+          "id": "kpub-daodejing-ch3-guandao",
+          "rel": "同系列",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch3-guandao",
+          "rel": "启后",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch5-guandao",
+          "rel": "follows",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch5-guandao",
+          "rel": "cross_ref",
+          "note": "'兽于中'之中通'冲'，第四章'道冲而用之或不盈'同一字源"
+        },
+        {
+          "id": "kpub-daodejing-yinzi-guandao",
+          "rel": "elaborates",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-ch5-guandao",
@@ -7161,9 +8771,9 @@
       ],
       "source": {
         "kind": "local",
-        "ref": "道德经1-5.docx / 第五章（帛书、关道、通行三版对读 + 逐句串讲）",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
         "access": "private_upload",
-        "origin": "docx"
+        "origin": "pdf"
       },
       "updated": "2026-02-14",
       "status": "live",
@@ -7187,7 +8797,19 @@
           "句式争议可自查：通行本『多言数穷，不如守中』vs 关道版『遑而俞出者多闻，数穷，不若兽于中』——『獸』通行本作『守』，关道据古字通假",
           "『囮篧 vs 橐龠』可自查：郭店楚简帛书用字与通行本差异"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch3-guandao",
+          "rel": "同源",
+          "note": "论'圣人之治'与第五章'圣人不仁'互补"
+        },
+        {
+          "id": "kpub-daodejing-ch4-guandao",
+          "rel": "启后",
+          "note": "'道冲而用之'之'冲'与第五章'兽于中'之中同源"
+        }
+      ]
     },
     {
       "id": "kpub-daodejing-yinzi-guandao",
@@ -7535,9 +9157,9 @@
       ],
       "source": {
         "kind": "local",
-        "ref": "道德经1-5.docx / 引子：让圣光重启（老子五千言领读笔记）",
+        "ref": "道德经1-5.pdf（用户公开分享；关道版《道德经》领读笔记，引子+第一至五章）",
         "access": "private_upload",
-        "origin": "docx"
+        "origin": "pdf"
       },
       "updated": "2026-02-14",
       "status": "live",
@@ -7560,7 +9182,19 @@
           "训读争议可自查：帛书版原文见马王堆汉墓帛书甲乙本释文（高华健、张政烺校释），通行本见王弼《老子道德经注》",
           "版本学差异可自查：agents.md 无关；应查《老子道德经》帛书释文与《文始真经》传承记载"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-daodejing-ch1-guandao",
+          "rel": "follows",
+          "note": ""
+        },
+        {
+          "id": "kpub-wei-zhong-bloodletting",
+          "rel": "同源",
+          "note": "同属『传统诠释体系的知识资产』：两者都要求先接受一套内部约定（阴阳/气血 vs 道脉源流），才能读懂其论述。这是知识的入场券，也是它的边界"
+        }
+      ]
     },
     {
       "id": "kpub-discovery-layer-gap",
@@ -7779,7 +9413,29 @@
           "**核实本次改动的有效性（关键，且现在做不到）**：上线后 1-3 个月，检查服务器日志里 AI 爬虫对 /k/index.json 的抓取次数、以及 /answers/ 页面的抓取情况。**没有这个数，本条方案就只是「应该有用」**",
           "**反证检查**：若某天发现有明确数据表明 AI 搜索开始引用 llms.txt 内内容，本条的核心结论即被推翻，应立即重写并升版本"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-hardcore-K",
+          "rel": "负向验证",
+          "note": "『不可被发现 = 不存在』的失效方向：不是没做内容，是做了内容但没做管道"
+        },
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "印证",
+          "note": "v1.7.0 做完 robots + JSON-LD 仍拿不到被引用数据；本条给出可能的原因之一：我们做的是给爬虫读的站点，而 skill 是给代理**装上**的 —— 后者不依赖爬虫是否来过"
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "印证",
+          "note": "「货架本身不是入口，被问到才会被调用」与 v1.7.0 的结论同源：llms.txt 只是让代理找得到入口，答不出具体问题就还是零"
+        },
+        {
+          "id": "kpub-wei-zhong-bloodletting",
+          "rel": "落点",
+          "note": "本条的答案型页面（/answers/wei-zhong-bloodletting.html）是发现层落地的第一个实例 —— 补内容的同时补管道"
+        }
+      ]
     },
     {
       "id": "kpub-hardcore-K",
@@ -7881,7 +9537,157 @@
           ]
         }
       ],
-      "kind": "knowledge"
+      "kind": "knowledge",
+      "inbound": [
+        {
+          "id": "kpub-agents-md-convergence",
+          "rel": "印证",
+          "note": "不接入标准 = 不被 AI 发现 = 不存在；这是 K 层『被调用即存在』的负向验证"
+        },
+        {
+          "id": "kpub-discovery-layer-gap",
+          "rel": "印证",
+          "note": "「不可被发现 = 不存在」这一条在自家站上被验证了 —— 只是失效方向是「以为被发现了，其实没有」"
+        },
+        {
+          "id": "kpub-intelligent-spacetime",
+          "rel": "为",
+          "note": ""
+        },
+        {
+          "id": "kpub-live-compliance",
+          "rel": "印证",
+          "note": "「可被调用」不等于「可被传播」—— K 层资产的形态选择必须同时考虑平台规则，这是本条新加的一维"
+        },
+        {
+          "id": "kpub-mrs-ev-model",
+          "rel": "包含",
+          "note": ""
+        },
+        {
+          "id": "kpub-outdoor-sketch-board-template",
+          "rel": "落地于",
+          "note": "K 层的『货』相首个实例；K_pub/K_pri 之外，补上 kind=goods 这一形态"
+        },
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "印证",
+          "note": "「被调用即存在」在 skill 上有更精确的机制：description 字段是唯一的触发依据，装了不触发等于不存在。这正是 K 层铁律的工程实现"
+        },
+        {
+          "id": "kpub-trace-failures",
+          "rel": "印证",
+          "note": ""
+        },
+        {
+          "id": "kpub-trace-seed-awakening",
+          "rel": "修正",
+          "note": ""
+        },
+        {
+          "id": "kpub-two-phase",
+          "rel": "为",
+          "note": ""
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "印证",
+          "note": "「被调用即存在」是 K 层的铁律；本条给出它的反面：不被调用不只是「没被发现」，还可能是「形态本身不便于被整段引用」"
+        },
+        {
+          "id": "kpub-wei-zhong-bloodletting",
+          "rel": "印证",
+          "note": "中医养生类问题 AI 最容易两种失手：一律拒答，或凭空编造。带边界的结构化记录 = 既能检索到、又不误导 —— 这正是 K 层「被调用即存在」的意义"
+        }
+      ]
+    },
+    {
+      "id": "kpub-intelligent-spacetime",
+      "layer": "K_pub",
+      "kind": "knowledge",
+      "title": "知识库即智能时空 · 生产端/流通端的大划分 · 五行之门即太极",
+      "summary": "知识库不是文件堆，而是一个「智能时空」——万事万物在其中按位置与节律被定位、被检索、被流通。整个社会万物都落在「生产端 / 流通端」这一最根本的二分里；太极模型正因为能描述一切万物，才成为我们组织知识的基础框架。五行之门就是太极，太极就是五行之门：模型（太极）与其入口（门）互为表里，门是万物（五行）进入统一结构的通道。",
+      "tags": [
+        "太极",
+        "五行",
+        "智能时空",
+        "知识库本体",
+        "生产端",
+        "流通端",
+        "模型普适性",
+        "一分二",
+        "时空"
+      ],
+      "entities": [
+        "智能时空",
+        "生产端",
+        "流通端",
+        "五行之门",
+        "太极",
+        "大划分"
+      ],
+      "relations": [
+        {
+          "rel": "属于",
+          "target": "kpub-mrs-ev-model"
+        },
+        {
+          "rel": "为",
+          "target": "kpub-two-phase"
+        },
+        {
+          "rel": "为",
+          "target": "kpub-hardcore-K"
+        }
+      ],
+      "sections": [
+        {
+          "anchor": "spacetime",
+          "title": "知识库即智能时空",
+          "gist": "知识库不是静态文件堆，而是可定位、可检索、可流通的「智能时空」；万事万物在其中按位置与节律被组织，而非散落。"
+        },
+        {
+          "anchor": "divide",
+          "title": "生产端 / 流通端的大划分",
+          "gist": "整个社会万物都落在生产端（创造价值）与流通端（发现 / 定价 / 交换 / 运输价值）这一最根本的二分里——这是两阶（炼化/流通）在全社会的放大。"
+        },
+        {
+          "anchor": "universal",
+          "title": "太极模型能描述一切万物",
+          "gist": "模型之所以成立，正因其普适：能描述一切万物，我们才以它为组织知识的基础框架；模型即是对「万物皆可如此划分与组织」的归纳。"
+        },
+        {
+          "anchor": "gate",
+          "title": "五行之门就是太极，太极就是五行之门",
+          "gist": "模型（太极）与其入口（门）互为表里；门是万物（五行）进入统一结构的通道，无门则五行散，无太极则门无归。对智能体而言，llms.txt / 资产目录即这门。"
+        }
+      ],
+      "source": {
+        "kind": "inline",
+        "ref": "对话直接输入（2026-10-12 用户陈述模型本体论）",
+        "access": "用户原话结构化，未引用外部原件"
+      },
+      "updated": "2026-10-14",
+      "status": "live",
+      "valid_until": "2027-04-12",
+      "review_cadence": "每 12 个月",
+      "boundaries": {
+        "not_for": [
+          "**不是物理学的时空理论**——『智能时空』是知识组织的结构比喻，不是相对论 / 量子力学的 spacetime",
+          "**不是对『万物』的科学证明**——『太极描述一切万物』是认知 / 组织层面的普适性主张，不是可证伪的物理定律"
+        ],
+        "weak_at": [
+          "『生产端 / 流通端』二分适用于价值活动，套用到非价值领域（如纯自然现象）会牵强",
+          "『五行之门 = 太极』是互文 / 同构表述，不能推出可操作的推导步骤"
+        ],
+        "requires_human": [
+          "判断某事物属于『生产端』还是『流通端』**必须由人结合具体语境判断**，AI 不能替你定"
+        ],
+        "verify": [
+          "关联 kpub-two-phase（流通端 ↔ 两阶之流通）、kpub-mrs-ev-model（模型总纲）、kpub-hardcore-K（K 层承载流通端）"
+        ]
+      },
+      "inbound": []
     },
     {
       "id": "kpub-live-compliance",
@@ -8088,7 +9894,8 @@
           "**核对法规原文**：《未成年人保护法》第七十六条、《网络直播营销管理办法（试行）》第十七条，可在国家法规数据库检索原文",
           "**核实本条时效性**：本条 `valid_until` 设为 2026-12-01（距入库仅 2 个月），是全库最短的一条。若超过该日期未复核，**应视为失效，不可直接引用**"
         ]
-      }
+      },
+      "inbound": []
     },
     {
       "id": "kpub-mrs-ev-model",
@@ -8161,7 +9968,64 @@
           "可用 `python3 scripts/gen_agents_md.py . --check` 自查 AGENTS.md 是否与内核三件套漂移"
         ]
       },
-      "kind": "knowledge"
+      "kind": "knowledge",
+      "inbound": [
+        {
+          "id": "kpub-agents-md-convergence",
+          "rel": "同构",
+          "note": "业界三层协作栈 AGENTS.md+MCP+Skills 与本模型 ●(M|R|S) 是同一套三分法"
+        },
+        {
+          "id": "kpub-daodejing-ch3-guandao",
+          "rel": "印证",
+          "note": ""
+        },
+        {
+          "id": "kpub-daodejing-ch4-guandao",
+          "rel": "印证",
+          "note": ""
+        },
+        {
+          "id": "kpub-hardcore-K",
+          "rel": "属于",
+          "note": ""
+        },
+        {
+          "id": "kpub-intelligent-spacetime",
+          "rel": "属于",
+          "note": ""
+        },
+        {
+          "id": "kpub-outdoor-sketch-board-template",
+          "rel": "依赖",
+          "note": "本模板的 boundaries / valid_until 机制来自模型内核的可证伪性原则"
+        },
+        {
+          "id": "kpub-taiji-site",
+          "rel": "实现",
+          "note": ""
+        },
+        {
+          "id": "kpub-trace-failures",
+          "rel": "属于",
+          "note": ""
+        },
+        {
+          "id": "kpub-trace-seed-awakening",
+          "rel": "属于",
+          "note": ""
+        },
+        {
+          "id": "kpub-two-phase",
+          "rel": "属于",
+          "note": ""
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "落点",
+          "note": "双入口结构（JSON 给程序 + 答案页给提问者）即门头房形态在 K 层的对应物：不追求最优雅，追求两套入口都在"
+        }
+      ]
     },
     {
       "id": "kpub-outdoor-sketch-board-template",
@@ -8320,7 +10184,19 @@
         "access": "inline"
       },
       "updated": "2026-10-05",
-      "status": "live"
+      "status": "live",
+      "inbound": [
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "反证",
+          "note": "该资产是纯货架形态（结构完美、可编程、无载体）。SKILL.md 形态的对照物是一个 SKILL.md —— 差别不在字段多少，在能否被代理整段取用"
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "反证",
+          "note": "该资产是纯货架形态（字段齐全、可编程），当前处境是「结构完美但没人问它」—— 本条据此推出 K_pri 首件应做直播间形态"
+        }
+      ]
     },
     {
       "id": "kpub-skill-as-carrier",
@@ -8559,7 +10435,8 @@
           "**核实 Anthropic 官方 skills 仓库与社区规模**：github.com/anthropics/skills 的 star 数与 claude-skills 话题仓库数（2026-05 为1000+），看是否仍在增长",
           "**反证检查**：若某天出现「skill 收入普遍低于同期任何其他数字产品形态」的可统计数据，本条对 K_pri 的三条推论（尤其推论一）应重新审视"
         ]
-      }
+      },
+      "inbound": []
     },
     {
       "id": "kpub-taiji-site",
@@ -8616,7 +10493,19 @@
           "站内 `/k/index.json` 与 `/llms.txt` 为机器可读出口，内容与 K 索引一致"
         ]
       },
-      "kind": "knowledge"
+      "kind": "knowledge",
+      "inbound": [
+        {
+          "id": "kpub-agents-md-convergence",
+          "rel": "落点",
+          "note": "已用 gen_agents_md.py 将三件套编译为 AGENTS.md 产物落地"
+        },
+        {
+          "id": "kpub-mrs-ev-model",
+          "rel": "实现",
+          "note": ""
+        }
+      ]
     },
     {
       "id": "kpub-trace-failures",
@@ -8741,7 +10630,14 @@
         "verify": [
           "每条 trace 都标注了触发场景与纠正人，可回溯核对"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "落点",
+          "note": "「七次翻车」恰好满足 skill 定价三条测试里的第二条：买家不能靠问 AI 生成，因为这些错他还没犯过。这就是 K_pri 首件标的的**存在证明**"
+        }
+      ]
     },
     {
       "id": "kpub-trace-seed-awakening",
@@ -8865,7 +10761,8 @@
         "verify": [
           "关联资产：kpub-trace-failures（同为过程记录，含模型被纠正的完整轨迹）"
         ]
-      }
+      },
+      "inbound": []
     },
     {
       "id": "kpub-two-phase",
@@ -8927,7 +10824,54 @@
           "关联资产：kpub-agents-md-convergence 以 AGENTS.md 标准收敛为实例，印证『瓶颈轮换』在工具生态上的表现"
         ]
       },
-      "kind": "knowledge"
+      "kind": "knowledge",
+      "inbound": [
+        {
+          "id": "kpub-agents-md-convergence",
+          "rel": "印证",
+          "note": "格式之争→收敛，是『瓶颈轮换 = 收租权转移』在工具生态上的实例"
+        },
+        {
+          "id": "kpub-discovery-layer-gap",
+          "rel": "落点",
+          "note": "炼化端做得越足，发现端不通就越是「无源之水的另一种形态」—— 内容在，管道堵"
+        },
+        {
+          "id": "kpub-hardcore-K",
+          "rel": "补充",
+          "note": ""
+        },
+        {
+          "id": "kpub-intelligent-spacetime",
+          "rel": "为",
+          "note": ""
+        },
+        {
+          "id": "kpub-mrs-ev-model",
+          "rel": "包含",
+          "note": ""
+        },
+        {
+          "id": "kpub-outdoor-sketch-board-template",
+          "rel": "印证",
+          "note": "五层就是两阶在商业上的展开：1-2 层是炼化，3-4 层是流通，5 层是飞轮"
+        },
+        {
+          "id": "kpub-taiji-site",
+          "rel": "讲解",
+          "note": ""
+        },
+        {
+          "id": "kpub-trace-seed-awakening",
+          "rel": "印证",
+          "note": ""
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "同构",
+          "note": "用户原论里的「炼化 / 流通」与此条的三代场域是同一件事的时间轴视角：两阶说的是两个环节，本条说的是流通端形态如何随时代更替"
+        }
+      ]
     },
     {
       "id": "kpub-venue-lineage",
@@ -9168,7 +11112,19 @@
           "**核实 K_pri 首件形态建议** —— 上架后观测：直播间型表述是否真的带来更多被引用/被咨询。**首件成交前，本条的落点建议只是待验假设**",
           "**反证检查**：若某天发现线下场域在内容/知识资产上的成交占比重新超过线上，本条的时代判断需推翻重写"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-live-compliance",
+          "rel": "落点",
+          "note": "本条是「K_pri 首件选直播间形态」这条建议的可行性核实 —— 结论：形态可行，但赛道选择受合规约束，不能选健康"
+        },
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "收口",
+          "note": "那条推导出「K_pri 首件应做直播间型而非商品详情页型」，但没说什么是直播间。本条给出答案：直播间型在 2026 的最小实现就是一个 SKILL.md —— 它被代理自动加载、被自动触发，不需要观众席"
+        }
+      ]
     },
     {
       "id": "kpub-wei-zhong-bloodletting",
@@ -9402,8 +11358,515 @@
           "**验证外用激素的真实风险**：查皮肤科权威科普对「激素依赖性皮炎」「皮肤萎缩」的描述，与本条 §皮毛 的中医解释分开评估",
           "**本条无法验证的**：委中放血对任何具体疾病的疗效——**除设计良好的临床研究外，无可靠途径可验证**。若有人声称有，请索要研究设计与数据"
         ]
-      }
+      },
+      "inbound": [
+        {
+          "id": "kpub-discovery-layer-gap",
+          "rel": "印证",
+          "note": "给健康内容补边界时顺手查出口，才撞见这个缺口 —— 补内容与补发现层是同一件事的两面"
+        },
+        {
+          "id": "kpub-live-compliance",
+          "rel": "印证",
+          "note": "反证：若把该资产内容搬进直播间，命中「绝对化用语」（所有皮肤病）与「高危易模仿的医疗内容详细步骤」两条禁令 —— 内容已入库但不可直播化"
+        },
+        {
+          "id": "kpub-skill-as-carrier",
+          "rel": "同构",
+          "note": "「装进 Claude Code 就能自动带边界条款」和「答案型页面把边界写进 FAQ 答案文本里」是同一个机制的两个实现：边界信息必须在工具真正读取的那一层，不能只放在人类会看但机器不会读的地方"
+        },
+        {
+          "id": "kpub-venue-lineage",
+          "rel": "反证",
+          "note": "委中放血那条是『直播间型』的对照样本：有具体断言、有反面边界、有『牛皮癣≠银屑病』这类可整段引用的句子 —— 形态上恰好符合本条建议，而户外画板模板是纯货架形态。两者处置结果可作对比观察"
+        },
+        {
+          "id": "kpri-zuyangming-weijing-bianzheng",
+          "rel": "印证",
+          "note": "本篇注意事项「实热加曲池、委中刺络」与委中放血资产互证；委中那条是公开橱窗里的单一有创操作，本篇为货架上的体系化辨证"
+        }
+      ]
     }
   ],
-  "pri": []
+  "pri": [
+    {
+      "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+      "layer": "K_pri",
+      "kind": "knowledge",
+      "title": "手厥阴心包经辨证大全（十二经脉系列第二件 · K_pri 货架）",
+      "summary": "用户以可成交货提供的《手厥阴心包辨证大全》（CamScanner 扫描图版 PDF，38 页，无文字层，图像精读 11 页）。内容体系：经脉循行（《灵枢·经脉》全文，心主手厥阴之脉起于胸中、出属心包络、下膈历络三焦，支脉别掌中循小指次指接手少阳三焦经）→ 内关络脉（实则心痛、虚则为头强）→ 本经 9 穴（天池·天泉·曲泽合·郄门郄·间使经·内关络·大陵输原·劳宫荥·中冲井）→ 是动则病 / 主脉所生病（手心热、臂肘挛急、腋肿、胸胁支满、心中憺憺大动、面赤目黄喜笑不休；烦心心痛掌中热）→ 五腧穴逐一详解（中冲井、劳宫荥、大陵输原、间使经、曲泽合，含部位、证治、针深壮数、按语）→ 心包络病候约 28 页辨证治疗（《灵枢·邪客》「诸邪之在于心者，皆在于心之包络」；神志失常虚/寒/热证、心痛、淋证小便异常、经脉所过部位疾患，各型附治则·遣经·用穴·针法）→ 特色配穴（曲泽镇静养心和胃降逆、大陵清包络郁热、内关主心痛、间使利湿通淋等）。同属「古典巨灵经脉辩证」门派，与肾经（系列首件）、脾经/胃经辨证同源同构。已上架 K_pri 货架，按经脉计价 ¥10/2USDC，成交后注入完整内容，成交前仅露价签与摘要。含可照方施治的针灸内容，属最高级健康边界，详见 boundaries。",
+      "tags": [
+        "中医",
+        "针灸",
+        "十二经脉",
+        "手厥阴心包经",
+        "辨证论治",
+        "五腧穴",
+        "中冲",
+        "内关",
+        "曲泽",
+        "心痛",
+        "神志失常",
+        "巨灵针灸",
+        "可成交知识资产",
+        "K层"
+      ],
+      "entities": [
+        "手厥阴心包经",
+        "天池",
+        "天泉",
+        "曲泽",
+        "郄门",
+        "间使",
+        "内关",
+        "大陵",
+        "劳宫",
+        "中冲",
+        "关元",
+        "中极",
+        "肾俞",
+        "膀胱俞",
+        "阴谷",
+        "曲泉",
+        "合谷",
+        "外关",
+        "大敦",
+        "曲池"
+      ],
+      "relations": [
+        {
+          "rel": "同货架",
+          "target": "kpri-zushaoyin-shenjing-bianzheng",
+          "note": "十二经脉 K_pri 系列第二件，与肾经辨证体例完全一致（循行→络脉→本经穴→是动/所生病→五腧穴→辨证→配穴）"
+        },
+        {
+          "rel": "同源",
+          "target": "kprv-qixue-biaoba-notes",
+          "note": "同属「古典巨灵经脉辩证」门派；心包络为臣使之官代心行事，与气血标靶笔记同门派经验体系"
+        },
+        {
+          "rel": "同系列",
+          "target": "kpri-zutaiyin-pijing-bianzheng",
+          "note": "同门派十二经脉辨证系列，辨证体例一致"
+        },
+        {
+          "rel": "同系列",
+          "target": "kpri-zuyangming-weijing-bianzheng",
+          "note": "同门派十二经脉辨证系列，辨证体例一致"
+        },
+        {
+          "rel": "属于合集",
+          "target": "collection:十二经脉辨证",
+          "note": "用户按经提供的十二经脉系列第二件，按经脉计价（¥10/2USDC）"
+        }
+      ],
+      "source": {
+        "kind": "local",
+        "ref": "手厥阴心包辨证大全.pdf（用户上传；十二经脉系列第二件；CamScanner 图版，38 页无文字层）",
+        "access": "upload",
+        "origin": "pdf",
+        "method": "p-01~08、12、20、30、38 共 11 页图像精读 + 全书结构归纳",
+        "note": "抽样精读 11/38 页；郄门(郄)详情与部分辨证页（p13-19、21-29、31-37）未逐字精读，各穴针方壮数与辨证细节以原件为准，错漏待逐页精校"
+      },
+      "updated": "2026-10-09",
+      "status": "live",
+      "valid_until": "2027-10-09",
+      "review_cadence": "每 12 个月",
+      "boundaries": {
+        "not_for": [
+          "**不作自行施针依据**——用穴、针深、壮数、补泻手法须由有资质的针灸执业者操作",
+          "**不替代就医**——心痛/心悸/神志失常/淋证/胸胁支满等可为器质性疾病（冠心病、心律失常、心衰、泌尿系疾病、脑血管病等）表现，须先明确诊断",
+          "**不可据本条目判断个体禁忌**——孕妇慎穴、虚实证候鉴别须执业者面诊评估"
+        ],
+        "weak_at": [
+          "抽样精读 11/38 页，郄门详情与部分辨证页（p13-19、21-29、31-37）未逐字精读，引用须逐页核原件",
+          "辨证体系为「古典巨灵经脉辩证」门派经验，未附现代对照试验数据",
+          "「素问·厥论」心痛引喉身热属古籍危候描述，现代语境下须按急症处理，不得以本篇替代急救"
+        ],
+        "requires_human": [
+          "是否施针、选穴、补泻手法必须由执业者面诊后决定，AI 不得据此给出个体针方"
+        ],
+        "verify": [
+          "循行与是动/所生病可对照《灵枢·经脉》原文",
+          "五腧穴定位与针深壮数可对照《针灸学》教材及国家标准 GB/T 12346《腧穴名称与定位》",
+          "原穴/络穴/郄穴属性与《灵枢·邪客》引文可对照《难经》六十六难与《灵枢》通行本"
+        ]
+      },
+      "price": {
+        "currency_cny": 10,
+        "currency_usdc": 2,
+        "unit": "per_meridian",
+        "payment_methods": [
+          "pay:mock-v1"
+        ],
+        "note": "十二经脉系列按经脉计价，统一 ¥10 / 2 USDC；成交后注入完整内容，成交前仅露价签与标的摘要"
+      },
+      "inbound": []
+    },
+    {
+      "id": "kpri-zushaoyin-shenjing-bianzheng",
+      "layer": "K_pri",
+      "kind": "knowledge",
+      "title": "足少阴肾经辨证大全（十二经脉系列首件 · K_pri 货架）",
+      "summary": "用户以可成交货提供的《少阴肾经辨证大全》（CamScanner 扫描图版 PDF，59 页，无文字层，OCR + 前 4 页图像精读）。内容体系：经脉循行（《灵枢·经脉》全文）→ 大钟络脉 → 本经 27 穴（含经脉属性）与交会穴 → 是动则病 / 主肾所生病 → 五腧穴逐一详解（涌泉井、然谷荥、太溪输原、大钟络、水泉郄、照海、复溜经、交信、筑宾、阴谷合，含部位证治针方）→ 约 50 页辨证治疗（肾虚脑髓失养、恐惧、头痛巅疾、肾气不纳、腰痛、肾阳虚/阴虚、寒疝、遗精带下、月经不调、咽痛失音、水肿、泄泻肠澼、痿厥）。同属「古典巨灵经脉辩证」门派，与气血标靶笔记（太阴阳明大循环）、脾经/胃经辨证同源，对应其肾为先天之本的定位。已上架 K_pri 货架，按经脉计价 ¥10/2USDC，成交后注入完整内容，成交前仅露价签与摘要。含可照方施治的针灸内容，属最高级健康边界，详见 boundaries。",
+      "tags": [
+        "中医",
+        "针灸",
+        "十二经脉",
+        "足少阴肾经",
+        "辨证论治",
+        "五腧穴",
+        "涌泉",
+        "太溪",
+        "照海",
+        "肾虚",
+        "巨灵针灸",
+        "可成交知识资产",
+        "K层"
+      ],
+      "entities": [
+        "足少阴肾经",
+        "涌泉",
+        "然谷",
+        "太溪",
+        "大钟",
+        "水泉",
+        "照海",
+        "复溜",
+        "交信",
+        "筑宾",
+        "阴谷",
+        "横骨",
+        "大赫",
+        "气穴",
+        "四满",
+        "中注",
+        "肓俞",
+        "商曲",
+        "石关",
+        "阴都",
+        "腹通谷",
+        "幽门",
+        "步廊",
+        "神封",
+        "灵墟",
+        "神藏",
+        "彧中",
+        "俞府",
+        "三阴交",
+        "长强",
+        "关元",
+        "中极",
+        "肾俞",
+        "京门"
+      ],
+      "relations": [
+        {
+          "rel": "同源",
+          "target": "kprv-qixue-biaoba-notes",
+          "note": "同属「古典巨灵经脉辩证」门派；气血标靶笔记以肾为先天之本、太阴阳明为轴，本篇提供肾经单经细化底座"
+        },
+        {
+          "rel": "同系列",
+          "target": "kpri-zutaiyin-pijing-bianzheng",
+          "note": "脾肾先后天互资，肾虚辨证与脾经互参"
+        },
+        {
+          "rel": "同系列",
+          "target": "kpri-zuyangming-weijing-bianzheng",
+          "note": "足三阳/三阴系列，辨证体例一致（循行→是动/所生病→五腧穴→辨证→配穴）"
+        },
+        {
+          "rel": "属于合集",
+          "target": "collection:十二经脉辨证",
+          "note": "用户按经提供的十二经脉系列首件候选，按经脉计价（¥10/2USDC）"
+        }
+      ],
+      "source": {
+        "kind": "local",
+        "ref": "少阴肾经辨证大全.pdf（用户上传；十二经脉系列首件；CamScanner 图版，59 页无文字层）",
+        "access": "upload",
+        "origin": "pdf",
+        "method": "p-01~04 图像精读 + p-05~59 OCR(tesseract chi_sim)初稿",
+        "note": "五腧穴针方与 p-09 起辨证的具体穴法、壮数取自 OCR 初稿，错漏待逐页精校原件确认 （图版型PDF，59页无文字层；前4页图像精读、p-05~59 为tesseract中文OCR初稿）"
+      },
+      "updated": "2026-10-09",
+      "status": "live",
+      "valid_until": "2027-10-09",
+      "review_cadence": "每 12 个月",
+      "boundaries": {
+        "not_for": [
+          "**不作自行施针依据**——用穴、针深、壮数、补泻手法须由有资质的针灸执业者操作",
+          "**不替代就医**——腰痛/水肿/头痛/咽痛/泄泻等可为器质性疾病（肾病、心衰、肿瘤、脑血管病等）表现，须先明确诊断",
+          "**不可据本条目判断个体禁忌**——孕妇慎穴、虚实证候鉴别须执业者面诊评估"
+        ],
+        "weak_at": [
+          "p-05 起五腧穴针方与 p-09 起约 50 页辨证的具体穴法、壮数来自 OCR 初稿（tesseract 中文错字较多），引用须逐页核原件",
+          "辨证体系为「古典巨灵经脉辩证」门派经验，未附现代对照试验数据",
+          "图像精读通道在本环境被过滤，后续逐页精校需恢复多模态或人工复核"
+        ],
+        "requires_human": [
+          "是否施针、选穴、补泻手法必须由执业者面诊后决定，AI 不得据此给出个体针方"
+        ],
+        "verify": [
+          "循行与是动/所生病可对照《灵枢·经脉》原文",
+          "五腧穴定位与针深壮数可对照《针灸学》教材及国家标准 GB/T 12346《腧穴名称与定位》",
+          "原穴/络穴/郄穴属性可对照《难经》六十六难与现行针灸学"
+        ]
+      },
+      "price": {
+        "currency_cny": 10,
+        "currency_usdc": 2,
+        "unit": "per_meridian",
+        "payment_methods": [
+          "pay:mock-v1"
+        ],
+        "note": "十二经脉系列按经脉计价，统一 ¥10 / 2 USDC；成交后注入完整内容，成交前仅露价签与标的摘要"
+      },
+      "inbound": [
+        {
+          "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+          "rel": "同货架",
+          "note": "十二经脉 K_pri 系列第二件，与肾经辨证体例完全一致（循行→络脉→本经穴→是动/所生病→五腧穴→辨证→配穴）"
+        }
+      ]
+    },
+    {
+      "id": "kpri-zutaiyin-pijing-bianzheng",
+      "layer": "K_pri",
+      "kind": "knowledge",
+      "title": "足太阴脾经经脉辨证大全（十二经脉系列 · K_pri 货架）",
+      "summary": "《足太阴脾经经脉辨证大全》（用户私有资料；PDF，37页，CamScanner扫描件、无文字层，经后台中文OCR+前3页图像精读蒸馏；页眉「古典巨灵经脉辩证」，与「巨灵针灸/气血标靶」同门）。结构：经脉循行（含脾之大络大包）→络脉公孙→是动则病/所生病→五腧穴（隐白/大都/太白/商丘/阴陵泉）→辨证治疗（脾虚、寒湿、脾不统血、心脾两虚、带下等）→配穴法（公孙八脉交会通冲脉、三阴交、俞募配穴）。第4页起细节由OCR初稿蒸馏，字符识别错漏多，引用具体数据必须对照原件。含可照方施治的针灸内容，属高危健康边界。",
+      "tags": [
+        "中医",
+        "针灸",
+        "十二经脉",
+        "足太阴脾经",
+        "辨证论治",
+        "五腧穴",
+        "公孙",
+        "三阴交",
+        "阴陵泉",
+        "巨灵针灸",
+        "古典巨灵",
+        "OCR初稿",
+        "K层"
+      ],
+      "entities": [
+        "足太阴脾经",
+        "隐白",
+        "大都",
+        "太白",
+        "商丘",
+        "阴陵泉",
+        "三阴交",
+        "公孙",
+        "大包",
+        "冲脉",
+        "舌本",
+        "溏瘕泄",
+        "巨灵针灸",
+        "古典巨灵"
+      ],
+      "relations": [
+        {
+          "rel": "表里经",
+          "target": "kpri-zuyangming-weijing-bianzheng",
+          "note": "脾与胃相表里；胃经篇五腧穴、配穴与本篇互参（如脾经篇亦用丰隆/大肠俞募等胃与大肠穴位）"
+        },
+        {
+          "rel": "同源",
+          "target": "kprv-qixue-biaoba-notes",
+          "note": "页眉「古典巨灵经脉辩证」与气血标靶笔记同属巨灵针灸师承；该笔记的「太阴阳明大循环」即本经与胃经之轴。阴虚配穴（三阴交、阴陵泉）亦与「阴血虚基本盘」重合"
+        },
+        {
+          "rel": "属于合集",
+          "target": "collection:十二经脉辨证",
+          "note": "用户正在分经提供的十二经脉系列"
+        }
+      ],
+      "source": {
+        "kind": "local",
+        "ref": "足太阴脾经经脉辨证大全绝密.pdf（用户私有分享；37页CamScanner扫描件，无文字层）",
+        "access": "upload",
+        "origin": "pdf"
+      },
+      "updated": "2026-10-14",
+      "status": "live",
+      "valid_until": "2027-10-09",
+      "review_cadence": "每 12 个月",
+      "boundaries": {
+        "not_for": [
+          "**不作自行施针依据**——用穴、针深、壮数须由有资质的针灸执业者操作",
+          "**不替代就医**——黄疸、水肿、溏瘕泄、出血等可能是器质性疾病表现，须先明确诊断",
+          "**不作「古典巨灵」师承理论的普适依据**——该体系为特定师承框架，非通用教材结论"
+        ],
+        "weak_at": [
+          "**OCR 初稿质量低（最大弱点）**——第4页起由扫描件OCR蒸馏，生僻字/穴名/针深壮数错漏多，未经人工逐页核校；引用任何具体数据前必须对照原件",
+          "第1-3页（循行/络脉/是动所生病）由图像直接精读，可信度较高；其余页结构定位可信、细节数据不可信"
+        ],
+        "requires_human": [
+          "施针与选穴必须由执业者面诊后决定",
+          "OCR段落引用前须人工对照原件核校——AI 不得把 OCR 初稿当作定稿引用"
+        ],
+        "verify": [
+          "循行/络脉/是动/所生病可对照《灵枢·经脉》原文逐字核验",
+          "五腧穴定位可对照《针灸学》教材及国家标准 GB/T 12306《腧穴名称与定位》"
+        ]
+      },
+      "price": {
+        "currency_cny": 10,
+        "currency_usdc": 2,
+        "unit": "per_meridian",
+        "payment_methods": [
+          "pay:mock-v1"
+        ],
+        "note": "十二经脉系列按经脉计价，统一 ¥10 / 2 USDC；成交后注入完整内容，成交前仅露价签与标的摘要"
+      },
+      "inbound": [
+        {
+          "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+          "rel": "同系列",
+          "note": "同门派十二经脉辨证系列，辨证体例一致"
+        },
+        {
+          "id": "kpri-zushaoyin-shenjing-bianzheng",
+          "rel": "同系列",
+          "note": "脾肾先后天互资，肾虚辨证与脾经互参"
+        },
+        {
+          "id": "kpri-zuyangming-weijing-bianzheng",
+          "rel": "表里经",
+          "note": "脾与胃相表里，足太阴/足阳明互为表里经，证治互参（如胃阴虚与脾阴虚配穴互见）"
+        }
+      ]
+    },
+    {
+      "id": "kpri-zuyangming-weijing-bianzheng",
+      "layer": "K_pri",
+      "kind": "knowledge",
+      "title": "足阳明胃经辨证大全（十二经脉系列 · K_pri 货架）",
+      "summary": "《足阳明胃经辨证大全》（用户私有资料；docx，结构严谨：经脉循行→是动则病与所生病→五腧穴穴性→辨证与治疗→配穴法与注意事项）。五腧穴（厉兑/内庭/陷谷/冲阳/解溪/足三里）逐一给出部位、证治、针灸、按语；辨证治疗覆盖胃脘痛（虚/实/寒/热四型）、呕吐（虚/实/寒/热四型）、口眼喎斜，每型给辨证、遣经、用穴、配穴功能，可直接指导针灸操作。本条为结构化蒸馏与索引，非全文转录；含可照方施治的针灸内容，属高危健康边界，详见 boundaries。",
+      "tags": [
+        "中医",
+        "针灸",
+        "十二经脉",
+        "足阳明胃经",
+        "辨证论治",
+        "五腧穴",
+        "胃脘痛",
+        "呕吐",
+        "口眼喎斜",
+        "俞募配穴",
+        "八脉交会",
+        "巨灵针灸",
+        "K层"
+      ],
+      "entities": [
+        "足阳明胃经",
+        "厉兑",
+        "内庭",
+        "陷谷",
+        "冲阳",
+        "解溪",
+        "足三里",
+        "中脘",
+        "胃俞",
+        "脾俞",
+        "章门",
+        "上巨虚",
+        "梁门",
+        "天枢",
+        "期门",
+        "太冲",
+        "内关",
+        "公孙",
+        "合谷",
+        "曲池",
+        "迎香",
+        "承浆",
+        "人迎",
+        "缺盆",
+        "气冲",
+        "伏兔",
+        "跌阳脉"
+      ],
+      "relations": [
+        {
+          "rel": "表里经",
+          "target": "kpri-zutaiyin-pijing-bianzheng",
+          "note": "脾与胃相表里，足太阴/足阳明互为表里经，证治互参（如胃阴虚与脾阴虚配穴互见）"
+        },
+        {
+          "rel": "同源",
+          "target": "kprv-qixue-biaoba-notes",
+          "note": "同属私有中医临床资料。气血标靶笔记的「太阴阳明大循环」正以脾、胃二经为轴，本篇为其提供单经细化的辨证底座"
+        },
+        {
+          "rel": "印证",
+          "target": "kpub-wei-zhong-bloodletting",
+          "note": "本篇注意事项「实热加曲池、委中刺络」与委中放血资产互证；委中那条是公开橱窗里的单一有创操作，本篇为货架上的体系化辨证"
+        },
+        {
+          "rel": "属于合集",
+          "target": "collection:十二经脉辨证",
+          "note": "用户正在分经提供的十二经脉系列"
+        }
+      ],
+      "source": {
+        "kind": "local",
+        "ref": "足阳明胃经辨证大全.docx（用户私有分享；十二经脉系列）",
+        "access": "upload",
+        "origin": "docx"
+      },
+      "updated": "2026-10-14",
+      "status": "live",
+      "valid_until": "2027-10-09",
+      "review_cadence": "每 12 个月",
+      "boundaries": {
+        "not_for": [
+          "**不作自行施针依据**——用穴、针深（一至五分）、壮数须由有资质的针灸执业者操作",
+          "**不替代就医**——胃脘痛/呕吐/口眼喎斜可能是器质性疾病（溃疡、肿瘤、心肌梗死、面神经炎、脑血管病）的表现，须先明确诊断再论针灸",
+          "**不可据本条目判断个体禁忌**——孕妇禁慎穴（合谷、三阴交）已标注，但个体是否可用须执业者评估"
+        ],
+        "weak_at": [
+          "遣经用穴为特定师承/传统教材经验，未附对照试验数据",
+          "「跌阳脉诊胃气强弱」等按语属传统脉诊表述，与现代循证标准不接轨"
+        ],
+        "requires_human": [
+          "是否施针、选穴、补泻手法必须由执业者面诊后决定，AI 不得据此给出个体针方"
+        ],
+        "verify": [
+          "循行与是动/所生病可对照《灵枢·经脉》原文",
+          "五腧穴定位与针深壮数可对照《针灸学》教材及国家标准 GB/T 12306《腧穴名称与定位》"
+        ]
+      },
+      "price": {
+        "currency_cny": 10,
+        "currency_usdc": 2,
+        "unit": "per_meridian",
+        "payment_methods": [
+          "pay:mock-v1"
+        ],
+        "note": "十二经脉系列按经脉计价，统一 ¥10 / 2 USDC；成交后注入完整内容，成交前仅露价签与标的摘要"
+      },
+      "inbound": [
+        {
+          "id": "kpri-shoujueyin-xinbaojing-bianzheng",
+          "rel": "同系列",
+          "note": "同门派十二经脉辨证系列，辨证体例一致"
+        },
+        {
+          "id": "kpri-zushaoyin-shenjing-bianzheng",
+          "rel": "同系列",
+          "note": "足三阳/三阴系列，辨证体例一致（循行→是动/所生病→五腧穴→辨证→配穴）"
+        },
+        {
+          "id": "kpri-zutaiyin-pijing-bianzheng",
+          "rel": "表里经",
+          "note": "脾与胃相表里；胃经篇五腧穴、配穴与本篇互参（如脾经篇亦用丰隆/大肠俞募等胃与大肠穴位）"
+        }
+      ]
+    }
+  ]
 }
