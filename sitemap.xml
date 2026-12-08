@@ -56,4 +56,16 @@
     <priority>0.85</priority>
   </url>
 
+  <!-- 人口周期模型：查询页 + AI 数据集 -->
+  <url>
+    <loc>https://taiji.zheng-he.top/pop/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://taiji.zheng-he.top/pop/api/cohort.json</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
 </urlset>
