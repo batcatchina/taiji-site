@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>升学竞争推演 · 人口周期模型</title>
 <meta name="description" content="输入孩子出生年份，看TA升学各节点的同届竞争分母：同届多少人、比2016峰值少多少。">
-<meta property="og:title" content="你家孩子高考那年，考场上有多少人？">
+<meta property="og:title" content="你家孩子高考那年，同届有多少人？">
 <meta property="og:description" content="拖一下滑杆选出生年份，马上看到同届人数与相对峰值的差距。">
 <meta property="og:url" content="https://taiji.zheng-he.top/pop/">
 <!--
@@ -160,7 +160,7 @@ footer a{color:var(--accent-2)}
 <body data-visualization-style="knowledge-technology">
 <div class="wrap">
   <div class="kicker">人口周期 · 升学竞争推演</div>
-  <h1>你家孩子高考那年，考场上有多少人？</h1>
+  <h1>你家孩子高考那年，同届有多少人？</h1>
 
   <div class="tool">
     <div class="tool-label">
@@ -210,7 +210,7 @@ footer a{color:var(--accent-2)}
 
   <section class="mod">
     <div class="mod-head"><span class="mod-no">01</span><span class="mod-title">这个数是怎么算出来的</span></div>
-    <p>竞争的分母在出生那年就定死了：同一年出生多少人，将来中考、高考、找工作时，同届就是多少人。模型只做三件事：</p>
+    <p>竞争的分母在出生那年就定死了：同一年出生多少人，将来中考、高考、找工作时，同届就是多少人。同届人数是<strong>基数</strong>——不是每个人都会走进考场，但所有人都是从这同一个基数里杀出来的，基数的大小年，就是竞争的大小年。模型只做三件事：</p>
     <ul class="steps">
       <li><span class="dot"></span><b>出生（实际值）</b><span>1949–2022 年用国家统计局历年公布数；1944–1948 为估算。</span></li>
       <li><span class="dot"></span><b>往后推（2023 年起）</b><span>按「27 年前出生的女性 × 生育率 1.0」逐年推算下一轮出生人口，虚线段就是推算结果。</span></li>
@@ -236,7 +236,7 @@ footer a{color:var(--accent-2)}
     <div class="trio">
       <div class="row"><b>出处</b><p>1949–2022 出生人口为国家统计局公布序列；死亡与 2023 年后数值为模型推算，推算口径全部公开。</p></div>
       <div class="row"><b>前提</b><p>2023 年起总和生育率按 1.0 推算；平均寿命 78 岁；初育年龄 27 岁。改任何一个参数，结论跟着变。</p></div>
-      <div class="row"><b>适用范围</b><p>本页给的是「竞争分母」——同届有多少人。它不含招生名额、政策与地域差异，<strong>不是录取概率预测</strong>。</p></div>
+      <div class="row"><b>适用范围</b><p>本页给的是「竞争分母」——同届有多少人。它不含招生名额、政策与地域差异，<strong>不是录取概率预测</strong>。高考实际报名人数受分流、复读影响会小于基数，本页只用基数看大趋势。</p></div>
     </div>
   </section>
 
