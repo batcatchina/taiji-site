@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>升学竞争推演 · 人口周期模型</title>
+<meta name="description" content="输入孩子出生年份，看TA升学各节点的同届竞争分母：同届多少人、比2016峰值少多少。">
+<meta property="og:title" content="你家孩子高考那年，考场上有多少人？">
+<meta property="og:description" content="拖一下滑杆选出生年份，马上看到同届人数与相对峰值的差距。">
+<meta property="og:url" content="https://taiji.zheng-he.top/pop/">
 <!--
 本页规范（knowledge-technology）：
 页面任务=机制拆解+查询工具：输入孩子出生年份，看TA升学各节点的同届竞争分母
@@ -75,6 +79,13 @@ input[type=range]{
   display:inline-block;background:var(--accent);color:#fff;border-radius:5px;
   padding:1px 9px;font-size:15px;margin-right:6px;vertical-align:1px;
 }
+.share-btn{
+  margin-top:12px;display:inline-flex;align-items:center;gap:6px;
+  border:1.5px solid var(--accent);color:var(--accent);background:var(--bg);
+  border-radius:999px;padding:8px 20px;font-size:15px;font-weight:700;cursor:pointer;
+}
+.share-btn:active{background:var(--accent);color:#fff}
+.share-tip{font-size:13px;color:var(--good);min-height:20px;margin-top:6px}
 .bar{margin-top:14px}
 .bar-track{
   position:relative;height:26px;border-radius:5px;background:var(--bg);
@@ -170,6 +181,11 @@ footer a{color:var(--accent-2)}
     <div class="hero">
       <div class="big"><span id="heroNum">1687</span><small>万人同届</small></div>
       <div class="verdict" id="verdict"></div>
+      <button class="share-btn" id="shareBtn" aria-label="分享这个年份的结果">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.6" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.4" x2="15.4" y2="17.5"/></svg>
+        分享给家人
+      </button>
+      <div class="share-tip" id="shareTip" role="status"></div>
     </div>
 
     <div class="bar">
@@ -324,6 +340,7 @@ function update(){
   document.getElementById('heroNum').textContent = cohort;
   const [tag, expl] = verdictOf(pct);
   const dir = pct<=0 ? '少' : '多';
+  lastResult = {y, cohort, pct, dir};
   document.getElementById('verdict').innerHTML =
     `<span class="tag">${tag}</span>${y} 年出生，<span style="color:var(--accent)">${y+18}</span> 年高考，同届比 2016 峰值${dir} <span style="color:var(--accent)">${Math.abs(pct)}%</span>${isProj?'（推算）':''}。${expl}。`;
   // bar
@@ -339,11 +356,56 @@ function update(){
   document.querySelectorAll('#quick button').forEach(b=>{
     b.classList.toggle('on', +b.dataset.y === y);
   });
+  // keep URL in sync so 复制的链接自带年份
+  try{
+    const u = new URL(location.href);
+    u.searchParams.set('y', y);
+    history.replaceState(null, '', u);
+  }catch(e){}
 }
+
+let lastResult = {y:2014, cohort:1687, pct:-6, dir:'少'};
+const shareTip = document.getElementById('shareTip');
+let tipTimer = null;
+function showTip(msg){
+  shareTip.textContent = msg;
+  clearTimeout(tipTimer);
+  tipTimer = setTimeout(()=>{ shareTip.textContent=''; }, 2600);
+}
+document.getElementById('shareBtn').addEventListener('click', async ()=>{
+  const {y, cohort, pct, dir} = lastResult;
+  const url = `https://taiji.zheng-he.top/pop/?y=${y}`;
+  const text = `我查了${y}年出生的孩子：高考那年同届约${cohort}万人，比2016峰值${dir}${Math.abs(pct)}%。你家那届呢？`;
+  if(navigator.share){
+    try{
+      await navigator.share({title:'人口周期 · 升学竞争推演', text, url});
+      return;
+    }catch(e){
+      if(e && e.name === 'AbortError') return; // 用户取消，不提示
+    }
+  }
+  // 不支持系统分享：复制带年份的链接
+  try{
+    await navigator.clipboard.writeText(text + ' ' + url);
+    showTip('链接已复制，发给家人就行');
+  }catch(e){
+    const ta = document.createElement('textarea');
+    ta.value = text + ' ' + url;
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showTip('链接已复制，发给家人就行'); }
+    catch(e2){ showTip('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+});
 
 buildChart();
 buildChart2();
 const slider = document.getElementById('yr');
+// 打开的链接带 ?y= 年份时，直接定位到那一年
+try{
+  const qy = parseInt(new URLSearchParams(location.search).get('y'), 10);
+  if(!isNaN(qy) && qy >= +slider.min && qy <= +slider.max) slider.value = qy;
+}catch(e){}
 slider.addEventListener('input', update);
 document.getElementById('dec').addEventListener('click',()=>{ slider.value = +slider.value - 1; update(); });
 document.getElementById('inc').addEventListener('click',()=>{ slider.value = +slider.value + 1; update(); });
