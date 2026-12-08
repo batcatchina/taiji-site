@@ -9,14 +9,14 @@
 页面任务=机制拆解+查询工具：输入孩子出生年份，看TA升学各节点的同届竞争分母
 阅读问题=我的孩子那届升学时，同届有多少人？比峰值少多少？
 视觉风格=统计年鉴坐标纸质感：米白纸底带极浅网格，墨蓝数据线，朱红只做标注
-视觉锚点=交互式出生人口曲线（SVG，标注孩子位置与三个关键峰谷）
+视觉锚点=大字结论 + 峰值对比条 + 交互式出生人口曲线（SVG，标注孩子位置与三个关键峰谷）
 配色推演=材料是统计报表与坐标纸：大底取纸面米白 #faf6ee，--soft 为同族略深一格 #f1ebdd；墨色 #22303f 承担正文与坐标；曲线用墨蓝 #2e5f8a（数据主色），朱红 #c2492e 只用于孩子标注点与关键数字，小面积分担扫读；不是任何品牌套复刻。
-本页版式=编号模块（机制/协议步骤）+ 步骤纵轴（升学节点）+ 页末限制句；理由：工具页先给结论再讲机制，编号模块承载三段推进。
+本页版式=工具卡（大字结论+对比条+时间线）+ 编号模块（机制/边界）+ 页末限制句；理由：先给一眼能懂的结论，再讲机制。
 栏目标=人口周期 · 升学竞争推演
 开场媒介=关系示意（SVG交互曲线）：证明「同届人数由出生年决定、且2022年后断崖」；图失败时正文数字仍独立可读
 图下主张=随选择年份动态生成的一句可检验结论（同届人数与峰值比较）
 本页附属=页末限制/来源句（挂在03段后）；AI调用说明（页末）
-首屏冒险=开场交互曲线：拖动年份，曲线上的标注点实时移动
+首屏冒险=开场交互曲线：拖动年份，大字结论与曲线标注点实时移动
 示意角色=抽象数据关系用矢量（出生/死亡曲线），无真图可拍；每图配图注说明证明什么
 -->
 <style>
@@ -42,35 +42,66 @@ h1{
   margin:6px 0 18px;letter-spacing:.01em;
 }
 .tool{
-  background:var(--soft);border:1px solid var(--line);border-radius:6px;
-  padding:16px 14px 10px;margin-top:4px;
+  background:var(--soft);border:1px solid var(--line);border-radius:8px;
+  padding:18px 16px 16px;margin-top:4px;
 }
 .tool-label{font-size:14px;color:var(--ink-soft);display:flex;justify-content:space-between;align-items:baseline}
 .tool-label b{color:var(--ink);font-size:17px}
-.tool-label .yr{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--accent);font-weight:700;font-size:20px}
-input[type=range]{
-  width:100%;height:44px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer;
+.tool-label .yr{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--accent);font-weight:700;font-size:22px}
+.slider-row{display:flex;align-items:center;gap:10px;margin-top:6px}
+.step-btn{
+  flex:0 0 46px;height:46px;border-radius:8px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:22px;font-weight:700;cursor:pointer;
+  font-family:ui-monospace,Menlo,Consolas,monospace;line-height:1;
 }
+.step-btn:active{background:var(--line)}
+input[type=range]{
+  flex:1;height:44px;min-width:0;accent-color:var(--accent);cursor:pointer;
+}
+.quick{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.quick button{
+  border:1px solid var(--line);background:var(--bg);border-radius:999px;
+  padding:7px 14px;font-size:14px;color:var(--ink);cursor:pointer;
+}
+.quick button:active,.quick button.on{border-color:var(--accent);color:var(--accent);font-weight:700}
+.hero{margin-top:16px;text-align:center;padding:14px 8px 6px}
+.hero .big{
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  font-size:64px;font-weight:800;color:var(--accent);line-height:1.05;
+}
+.hero .big small{font-size:22px;font-weight:600;color:var(--ink);margin-left:4px}
+.hero .verdict{font-size:17px;font-weight:600;margin-top:6px;line-height:1.6}
+.hero .verdict .tag{
+  display:inline-block;background:var(--accent);color:#fff;border-radius:5px;
+  padding:1px 9px;font-size:15px;margin-right:6px;vertical-align:1px;
+}
+.bar{margin-top:14px}
+.bar-track{
+  position:relative;height:26px;border-radius:5px;background:var(--bg);
+  border:1px solid var(--line);overflow:hidden;
+}
+.bar-fill{
+  position:absolute;left:0;top:0;bottom:0;background:var(--accent-2);
+  opacity:.85;border-radius:5px 0 0 5px;transition:width .15s;
+}
+.bar-peak{
+  position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);
+}
+.bar-cap{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-soft);margin-top:5px}
 figure{margin:14px 0 0}
 figure svg{width:100%;max-width:100%;height:auto;display:block}
 figcaption{
   font-size:13px;color:var(--ink-soft);margin-top:8px;line-height:1.6;
 }
-.claim{
-  font-size:17px;font-weight:600;line-height:1.7;
-  margin:12px 0 4px;
+.timeline{margin-top:16px;border:1px solid var(--line);border-radius:6px;background:var(--bg);padding:12px 14px 10px}
+.timeline .tl-title{font-size:13px;color:var(--ink-soft);margin-bottom:8px}
+.timeline .tl-row{display:flex;gap:8px;flex-wrap:wrap}
+.timeline .chip{
+  flex:1 1 30%;background:var(--soft);border-radius:6px;padding:8px 10px;text-align:center;
 }
-.claim .num{color:var(--accent)}
-.milestones{margin:14px 0 0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg)}
-.milestones table{width:100%;border-collapse:collapse;font-size:15px}
-.milestones th{
-  background:var(--soft);font-weight:600;text-align:left;
-  padding:9px 12px;font-size:13.5px;color:var(--ink-soft);
-}
-.milestones td{padding:9px 12px;border-top:1px solid var(--line)}
-.milestones td.v{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-weight:700;text-align:right;white-space:nowrap}
-.milestones td.v .down{color:var(--good)}
-.milestones td.v .up{color:var(--warn)}
+.timeline .chip b{display:block;font-size:15px}
+.timeline .chip span{font-size:13px;color:var(--ink-soft);font-family:ui-monospace,Menlo,Consolas,monospace}
+.timeline .tl-note{font-size:13px;color:var(--ink-soft);margin-top:8px}
 .mod{margin-top:52px}
 .mod-head{display:flex;align-items:baseline;gap:12px;margin-bottom:10px}
 .mod-no{
@@ -125,17 +156,39 @@ footer a{color:var(--accent-2)}
       <span>孩子出生年份</span>
       <span class="yr" id="yrLabel">2014</span>
     </div>
-    <input type="range" id="yr" min="2000" max="2040" step="1" value="2014" aria-label="选择孩子出生年份">
+    <div class="slider-row">
+      <button class="step-btn" id="dec" aria-label="减少一年">−</button>
+      <input type="range" id="yr" min="2000" max="2040" step="1" value="2014" aria-label="选择孩子出生年份">
+      <button class="step-btn" id="inc" aria-label="增加一年">＋</button>
+    </div>
+    <div class="quick" id="quick">
+      <button data-y="2016">2016 · 最后一个高峰</button>
+      <button data-y="2022">2022 · 断崖起点</button>
+      <button data-y="2026">2026 · 今年出生</button>
+    </div>
+
+    <div class="hero">
+      <div class="big"><span id="heroNum">1687</span><small>万人同届</small></div>
+      <div class="verdict" id="verdict"></div>
+    </div>
+
+    <div class="bar">
+      <div class="bar-track">
+        <div class="bar-fill" id="barFill"></div>
+        <div class="bar-peak" id="barPeak"></div>
+      </div>
+      <div class="bar-cap"><span id="barSel">2014 年出生 1687 万</span><span>2016 峰值 1786 万</span></div>
+    </div>
+
     <figure>
       <svg id="chart" viewBox="0 0 390 300" role="img" aria-label="1944至2050年出生人口曲线，标注所选年份位置"></svg>
       <figcaption>出生人口曲线（万人）。实线为统计局实际值，虚线为模型推算。红点是你选的年份，它决定孩子每一场大考的同届人数。</figcaption>
     </figure>
-    <p class="claim" id="claim"></p>
-    <div class="milestones">
-      <table>
-        <thead><tr><th>节点</th><th>年份</th><th style="text-align:right">同届人数（较2016峰值）</th></tr></thead>
-        <tbody id="mbody"></tbody>
-      </table>
+
+    <div class="timeline">
+      <div class="tl-title">这一届孩子走到各节点时，同届都是这批人</div>
+      <div class="tl-row" id="tlRow"></div>
+      <div class="tl-note">分母在出生那年就定死了——中考、高考、毕业，同届人数不变，变的只是名额。</div>
     </div>
   </div>
 
@@ -246,6 +299,13 @@ function buildChart2(){
   document.getElementById('chart2').innerHTML = s.join('');
 }
 
+function verdictOf(pct){
+  if(pct <= -30) return ['竞争小年','同届人数不到高峰期七成，每一场大考的分母都明显变小'];
+  if(pct <= -5)  return ['竞争偏小','比高峰期人少一截，但差距还没拉开'];
+  if(pct < 15)   return ['高峰平台','正处在出生高峰附近，同届人数多'];
+  return ['竞争大年','比 2016 峰值人还多，分母最大的一代'];
+}
+
 function update(){
   const y = +document.getElementById('yr').value;
   const cohort = birthsActual[y] ?? birthsProj[y];
@@ -260,23 +320,36 @@ function update(){
   val.setAttribute('x', Math.min(Math.max(cx, PL+26), PR-26));
   val.setAttribute('y', Math.max(cy-10, PT+10));
   val.textContent = cohort;
-  // claim
+  // hero
+  document.getElementById('heroNum').textContent = cohort;
+  const [tag, expl] = verdictOf(pct);
   const dir = pct<=0 ? '少' : '多';
-  document.getElementById('claim').innerHTML =
-    `<span class="num">${y}</span> 年出生的孩子，<span class="num">${y+18}</span> 年高考时同届约 <span class="num">${cohort}</span> 万人${isProj?'（推算）':''}，比 2016 年峰值${dir} <span class="num">${Math.abs(pct)}%</span>。`;
-  // milestones
-  const rows = [['中考', y+15],['高考', y+18],['本科毕业', y+22]];
-  document.getElementById('mbody').innerHTML = rows.map(([lab,yy])=>{
-    const p = Math.round((cohort/PEAK-1)*100);
-    const cls = p<=0?'down':'up';
-    return `<tr><td>${lab}</td><td>${yy} 年</td><td class="v">${cohort} 万 <span class="${cls}">(${p>0?'+':''}${p}%)</span></td></tr>`;
-  }).join('');
+  document.getElementById('verdict').innerHTML =
+    `<span class="tag">${tag}</span>${y} 年出生，<span style="color:var(--accent)">${y+18}</span> 年高考，同届比 2016 峰值${dir} <span style="color:var(--accent)">${Math.abs(pct)}%</span>${isProj?'（推算）':''}。${expl}。`;
+  // bar
+  const barMax = Math.max(PEAK, cohort);
+  document.getElementById('barFill').style.width = (cohort/barMax*100).toFixed(1) + '%';
+  document.getElementById('barPeak').style.left = (PEAK/barMax*100).toFixed(1) + '%';
+  document.getElementById('barSel').textContent = `${y} 年出生 ${cohort} 万`;
+  // timeline
+  const rows = [['出生',y],['中考',y+15],['高考',y+18],['本科毕业',y+22]];
+  document.getElementById('tlRow').innerHTML = rows.map(([lab,yy])=>
+    `<div class="chip"><b>${lab}</b><span>${yy} 年</span></div>`).join('');
+  // quick button highlight
+  document.querySelectorAll('#quick button').forEach(b=>{
+    b.classList.toggle('on', +b.dataset.y === y);
+  });
 }
 
 buildChart();
 buildChart2();
 const slider = document.getElementById('yr');
 slider.addEventListener('input', update);
+document.getElementById('dec').addEventListener('click',()=>{ slider.value = +slider.value - 1; update(); });
+document.getElementById('inc').addEventListener('click',()=>{ slider.value = +slider.value + 1; update(); });
+document.querySelectorAll('#quick button').forEach(b=>{
+  b.addEventListener('click',()=>{ slider.value = b.dataset.y; update(); });
+});
 update();
 </script>
 </body>
