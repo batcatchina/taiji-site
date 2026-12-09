@@ -3,9 +3,9 @@
  "layer": "K",
  "description": "太极模型 K 硬核资产层索引。K_pub=橱窗（可检索），K_pri=货架（只露价签）。原件不在此，见此只记『如何取』。",
  "counts": {
-  "K_pub": 23,
+  "K_pub": 24,
   "K_pri": 4,
-  "sections": 188
+  "sections": 194
  },
  "kinds": {
   "goods": [
@@ -39,6 +39,9 @@
    "kpub-discovery-layer-gap",
    "kpub-trace-failures",
    "kpub-trace-seed-awakening"
+  ],
+  "rules": [
+   "kpub-guiju-zhuanjia"
   ]
  },
  "tags": {
@@ -114,7 +117,8 @@
    "kpub-venue-lineage",
    "kpub-wei-zhong-bloodletting",
    "kpub-context-three-layers",
-   "kpub-population-cycle-model"
+   "kpub-population-cycle-model",
+   "kpub-guiju-zhuanjia"
   ],
   "LemonSqueezy": [
    "kpub-skill-as-carrier"
@@ -429,7 +433,8 @@
    "kpub-trace-failures"
   ],
   "大肥鱼": [
-   "kpub-context-three-layers"
+   "kpub-context-three-layers",
+   "kpub-guiju-zhuanjia"
   ],
   "天道传承": [
    "kpub-daodejing-yinzi-guandao"
@@ -896,6 +901,21 @@
   ],
   "首件": [
    "kpub-skill-as-carrier"
+  ],
+  "规矩": [
+   "kpub-guiju-zhuanjia"
+  ],
+  "值守": [
+   "kpub-guiju-zhuanjia"
+  ],
+  "治理": [
+   "kpub-guiju-zhuanjia"
+  ],
+  "一等公民": [
+   "kpub-guiju-zhuanjia"
+  ],
+  "现行口径": [
+   "kpub-guiju-zhuanjia"
   ]
  },
  "entities": {
@@ -1403,7 +1423,8 @@
    "kpub-intelligent-spacetime"
   ],
   "太极模型": [
-   "kpub-mrs-ev-model"
+   "kpub-mrs-ev-model",
+   "kpub-guiju-zhuanjia"
   ],
   "太溪": [
    "kpri-zushaoyin-shenjing-bianzheng"
@@ -1923,6 +1944,12 @@
   "黄帝": [
    "kpub-daodejing-ch1-guandao",
    "kpub-daodejing-yinzi-guandao"
+  ],
+  "大肥鱼": [
+   "kpub-guiju-zhuanjia"
+  ],
+  "可道书院": [
+   "kpub-guiju-zhuanjia"
   ]
  },
  "terms": {
@@ -6336,6 +6363,78 @@
   ],
   "龟甲": [
    "kpub-daodejing-ch4-guandao#s8"
+  ],
+  "知识三件套": [
+   "kpub-guiju-zhuanjia#guiju-sanjiantao"
+  ],
+  "出处": [
+   "kpub-guiju-zhuanjia#guiju-sanjiantao"
+  ],
+  "前提": [
+   "kpub-guiju-zhuanjia#guiju-sanjiantao"
+  ],
+  "适用范围": [
+   "kpub-guiju-zhuanjia#guiju-sanjiantao"
+  ],
+  "确认卡": [
+   "kpub-guiju-zhuanjia#guiju-querenka"
+  ],
+  "对外承诺": [
+   "kpub-guiju-zhuanjia#guiju-querenka"
+  ],
+  "可见范围": [
+   "kpub-guiju-zhuanjia#guiju-querenka"
+  ],
+  "回执留痕": [
+   "kpub-guiju-zhuanjia#guiju-querenka"
+  ],
+  "结单归档": [
+   "kpub-guiju-zhuanjia#guiju-jiedan"
+  ],
+  "任务卡": [
+   "kpub-guiju-zhuanjia#guiju-jiedan"
+  ],
+  "资产层": [
+   "kpub-guiju-zhuanjia#guiju-jiedan"
+  ],
+  "台账": [
+   "kpub-guiju-zhuanjia#guiju-jiedan"
+  ],
+  "切音": [
+   "kpub-guiju-zhuanjia#guiju-qieyin"
+  ],
+  "多法并存": [
+   "kpub-guiju-zhuanjia#guiju-qieyin"
+  ],
+  "符合本意": [
+   "kpub-guiju-zhuanjia#guiju-qieyin"
+  ],
+  "缺出处不补造": [
+   "kpub-guiju-zhuanjia#guiju-qieyin"
+  ],
+  "火土待授": [
+   "kpub-guiju-zhuanjia#guiju-qieyin"
+  ],
+  "不能自主花钱": [
+   "kpub-guiju-zhuanjia#guiju-huaqian"
+  ],
+  "先请示": [
+   "kpub-guiju-zhuanjia#guiju-huaqian"
+  ],
+  "支付": [
+   "kpub-guiju-zhuanjia#guiju-huaqian"
+  ],
+  "一级推荐": [
+   "kpub-guiju-zhuanjia#guiju-yijie"
+  ],
+  "合规红线": [
+   "kpub-guiju-zhuanjia#guiju-yijie"
+  ],
+  "不吸储": [
+   "kpub-guiju-zhuanjia#guiju-yijie"
+  ],
+  "不承诺固定回报": [
+   "kpub-guiju-zhuanjia#guiju-yijie"
   ]
  },
  "freshness": {
@@ -6486,6 +6585,12 @@
    "state": "有效",
    "valid_until": "2027-03-01",
    "days_left": 83
+  },
+  "kpub-guiju-zhuanjia": {
+   "declared": true,
+   "state": "有效",
+   "valid_until": "2027-12-10",
+   "days_left": 365
   }
  },
  "reverse_relations": {
@@ -6606,6 +6711,11 @@
     "id": "kpub-population-cycle-model",
     "rel": "应用",
     "note": "一份模型两种入口：人读查询页 + AI 可调用 JSON，是「被调用即存在」的实例"
+   },
+   {
+    "id": "kpub-guiju-zhuanjia",
+    "rel": "约束",
+    "note": "K 层流通与定价须在合规红线内进行"
    }
   ],
   "kpub-mrs-ev-model": [
@@ -6974,6 +7084,13 @@
     "id": "kpub-context-three-layers",
     "rel": "延续",
     "note": "大肥鱼对照的后续：确认卡与任务卡已上线炼字炉聊天室"
+   }
+  ],
+  "kpub-context-three-layers": [
+   {
+    "id": "kpub-guiju-zhuanjia",
+    "rel": "借鉴",
+    "note": "同源于大肥鱼对照：三层管上下文流转，规矩架管现行口径"
    }
   ]
  },
@@ -9616,6 +9733,117 @@
      "note": "本条的答案型页面（/answers/wei-zhong-bloodletting.html）是发现层落地的第一个实例 —— 补内容的同时补管道"
     }
    ]
+  },
+  {
+   "id": "kpub-guiju-zhuanjia",
+   "layer": "K_pub",
+   "kind": "rules",
+   "title": "规矩专架 · 现行规矩汇编（2026-12-10 立）",
+   "summary": "借鉴大肥鱼企业大脑「规矩是一等公民」的做法（客户/产品/供应商/规矩四类实体中，规矩单独成类、谁都能查到现行口径），经用户 2026-12-10 授权「那就行动吧」立此专架。规矩与知识分工：知识回答「是什么」，规矩约束「怎么做」；规矩改动须留痕，冲突时以用户最新明确表述为准。首辑收录六条：知识三件套、确认卡机制、结单归档、切音总原则、不能自主花钱、一级推荐红线。",
+   "tags": [
+    "规矩",
+    "值守",
+    "治理",
+    "大肥鱼",
+    "一等公民",
+    "现行口径",
+    "K层"
+   ],
+   "entities": [
+    "大肥鱼",
+    "太极模型",
+    "可道书院"
+   ],
+   "sections": [
+    {
+     "anchor": "guiju-sanjiantao",
+     "title": "知识三件套",
+     "gist": "凡写入 knowledge.md 或对外介绍的知识，一律带出处、前提、适用范围；缺出处的不写，前提变化的重核后再用。这是 K 层入库与外用的统一门槛。",
+     "terms": [
+      "知识三件套",
+      "出处",
+      "前提",
+      "适用范围"
+     ]
+    },
+    {
+     "anchor": "guiju-querenka",
+     "title": "确认卡机制",
+     "gist": "对外承诺、署名发言、涉及账本或隐私的操作，先向用户出确认卡（写明对象、内容、可见范围），确认后执行；紧急事项先做不含敏感信息的部分。确认卡是「AI 不接受断言、只接受可验证」在协作现场的落法。",
+     "terms": [
+      "确认卡",
+      "对外承诺",
+      "可见范围",
+      "回执留痕"
+     ]
+    },
+    {
+     "anchor": "guiju-jiedan",
+     "title": "结单归档",
+     "gist": "任务卡结单时，把结果写成带出处、前提、适用范围的知识条目入库（K 层或 knowledge.md），不让结论只留在聊天板上；确认卡涉对外承诺的回执同步记台账。上下文是原料、卡是炼化炉、结单归档是成品入库。",
+     "terms": [
+      "结单归档",
+      "任务卡",
+      "资产层",
+      "台账"
+     ]
+    },
+    {
+     "anchor": "guiju-qieyin",
+     "title": "切音总原则",
+     "gist": "切音是主结合运动路径演化的过程，形式组合多样，只要符合本意即可（2026-12-09 用户口授）。已有依据的切法可并存记录（如木：课程「主发巾音读 me」与口授「冒m+卜u 切 mù」两法并存）；缺出处不补造——火、土的整体切音待口授。",
+     "terms": [
+      "切音",
+      "多法并存",
+      "符合本意",
+      "缺出处不补造",
+      "火土待授"
+     ]
+    },
+    {
+     "anchor": "guiju-huaqian",
+     "title": "不能自主花钱",
+     "gist": "任何支出动作，无论金额大小，先请示后执行（2026-12-04 用户重申为规矩）。涉及 USDC/LOVE 支付、订阅、充值均在此列。",
+     "terms": [
+      "不能自主花钱",
+      "先请示",
+      "支付"
+     ]
+    },
+    {
+     "anchor": "guiju-yijie",
+     "title": "一级推荐红线",
+     "gist": "推荐归因只做一级；不吸储、不发份额、不承诺固定回报、不预收费分账。书院招生奖励、正和增长曲线均在此红线内运作。",
+     "terms": [
+      "一级推荐",
+      "合规红线",
+      "不吸储",
+      "不承诺固定回报"
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "rel": "借鉴",
+     "target": "kpub-context-three-layers",
+     "note": "同源于大肥鱼对照：三层管上下文流转，规矩架管现行口径"
+    },
+    {
+     "rel": "约束",
+     "target": "kpub-hardcore-K",
+     "note": "K 层流通与定价须在合规红线内进行"
+    }
+   ],
+   "source": {
+    "kind": "decision",
+    "ref": "用户 2026-12-10 授权「那就行动吧」；借鉴大肥鱼企业大脑规矩实体类（勘察记录：规矩与客户/产品/供应商并列为内置实体）",
+    "access": "internal",
+    "origin": "deployment"
+   },
+   "price": null,
+   "status": "live",
+   "updated": "2026-12-10",
+   "file": "pub/kpub-guiju-zhuanjia.json"
   },
   {
    "id": "kpub-hardcore-K",

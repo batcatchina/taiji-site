@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>当大学开始留人</title>
+<!--
+设计判断（general-editorial）：
+1. 视觉锚点：档案纪实——学籍册、招生名录与墨水蓝黑，全页只服务这一个锚点。
+2. 主色相：靛青墨水色，取自档案墨水与学籍册封皮；先定色相，再派生底色与强调色。
+3. 色系：--ink-deep / --ink / --ink-mid / --ink-pale 四个明度层级加纸面灰蓝，强调色用最深的 --ink-deep。
+4. 底色节奏：主底 --paper 用于全文；换底 --paper-deep 只用于尾声与来源，二者是同一色相的相邻明度。
+5. 封面：超尺度标题锁合——两行大标题，行内「留人」二字用深靛小色块反白，制造第一眼差异；开场句紧贴标题。
+6. 编辑标记：一枚方形小章（内嵌「留」字），取自学籍册上的骑缝章，封面与各章眉标复用同一符号。
+-->
+<style>
+  :root {
+    --ink-deep: #14243A;
+    --ink: #24405F;
+    --ink-mid: #4C637F;
+    --ink-pale: #D8E0EB;
+    --paper: #F2F4F7;
+    --paper-deep: #E6EBF2;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Songti SC", "Noto Serif CJK SC", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { padding-left: 22px; padding-right: 22px; }
+
+  /* ---------- 封面 ---------- */
+  .cover { padding-top: 56px; padding-bottom: 8px; }
+  .kicker {
+    margin: 0 0 26px;
+    font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    color: var(--ink-mid);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .kicker svg { flex: none; }
+  .cover h1 {
+    margin: 0 0 22px;
+    font-size: 56px;
+    line-height: 1.18;
+    font-weight: 700;
+    color: var(--ink-deep);
+    letter-spacing: 0.02em;
+  }
+  .cover h1 .accent {
+    background: var(--ink-deep);
+    color: var(--paper);
+    padding: 0 8px 4px;
+    display: inline-block;
+    line-height: 1.18;
+  }
+  .cover .lede {
+    margin: 0 0 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: var(--ink-mid);
+  }
+  .cover-rule { border: 0; border-top: 2px solid var(--ink-deep); margin: 0; }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
+  }
+  .cover .kicker { animation: rise 0.6s ease-out both; }
+  .cover h1 { animation: rise 0.7s ease-out 0.15s both; }
+  .cover .lede { animation: rise 0.7s ease-out 0.35s both; }
+  @media (prefers-reduced-motion: reduce) {
+    .cover .kicker, .cover h1, .cover .lede { animation: none; }
+  }
+
+  /* ---------- 正文 ---------- */
+  main { padding-bottom: 0; }
+  section { padding-top: 44px; padding-bottom: 8px; }
+  .eyebrow {
+    margin: 0 0 10px;
+    font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.26em;
+    color: var(--ink-mid);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section h2 {
+    margin: 0 0 20px;
+    font-size: 27px;
+    line-height: 1.35;
+    font-weight: 700;
+    color: var(--ink-deep);
+  }
+  p { margin: 0 0 16px; font-size: 17px; line-height: 1.85; }
+  p strong { color: var(--ink-deep); }
+  .mark-inline {
+    background: var(--ink-pale);
+    padding: 0 4px;
+    border-radius: 2px;
+  }
+
+  /* 细线对照表（韩国预测） */
+  .ledger { margin: 22px 0 6px; }
+  .ledger-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 12px 0;
+    border-top: 1px solid var(--ink-pale);
+  }
+  .ledger-row:last-child { border-bottom: 1px solid var(--ink-pale); }
+  .ledger-row .label { font-size: 16px; color: var(--ink); }
+  .ledger-row .value {
+    font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--ink-deep);
+    text-align: right;
+    white-space: nowrap;
+  }
+  .ledger-note { font-size: 14px; color: var(--ink-mid); margin-top: 8px; }
+
+  /* 图表卡片 */
+  .chart-card { margin: 26px 0 10px; }
+  .chart-card h3 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: var(--ink-deep);
+  }
+  .chart-card .sub {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: var(--ink-mid);
+  }
+  [data-echarts-chart] { height: 300px; }
+
+  /* 时间线 */
+  .rail {
+    list-style: none;
+    margin: 26px 0 8px;
+    padding: 0;
+    --title-size: 17px;
+    --title-lh: 1.35;
+    --dot: 12px;
+    --dot-top: calc((var(--title-size) * var(--title-lh) - var(--dot)) / 2);
+    --dot-center: calc(var(--dot-top) + var(--dot) / 2);
+  }
+  .rail-item {
+    display: grid;
+    grid-template-columns: 12px 1fr;
+    column-gap: 14px;
+    align-items: stretch;
+  }
+  .rail-mark { position: relative; width: 12px; }
+  .rail-mark::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: var(--dot-center);
+    bottom: calc(-1 * var(--dot-center));
+    width: 2px;
+    background: currentColor;
+    opacity: 0.45;
+    z-index: 0;
+  }
+  .rail-item:last-child .rail-mark::before { display: none; }
+  .rail-dot {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: var(--dot);
+    height: var(--dot);
+    margin-top: var(--dot-top);
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .rail-body { padding-bottom: 22px; }
+  .rail-item:last-child .rail-body { padding-bottom: 0; }
+  .rail-body h3 {
+    margin: 0 0 6px;
+    font-size: var(--title-size);
+    line-height: var(--title-lh);
+    color: var(--ink-deep);
+  }
+  .rail-body p { margin: 0; font-size: 16px; }
+
+  /* 浅底条目块 */
+  .entry {
+    background: var(--ink-pale);
+    border-radius: 4px;
+    padding: 16px 18px;
+    margin: 0 0 14px;
+  }
+  .entry h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    color: var(--ink-deep);
+  }
+  .entry p { margin: 0; font-size: 16px; line-height: 1.8; }
+
+  /* 尾声与来源（换底） */
+  .coda {
+    background: var(--paper-deep);
+    padding-top: 48px;
+    padding-bottom: 40px;
+    margin-top: 48px;
+  }
+  .coda h2 { margin-bottom: 16px; }
+  .sources { margin-top: 34px; }
+  .sources h3 {
+    margin: 0 0 12px;
+    font-family: "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.22em;
+    color: var(--ink-mid);
+    font-weight: 600;
+  }
+  .sources ul { list-style: none; margin: 0; padding: 0; }
+  .sources li {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink-mid);
+    padding: 8px 0;
+    border-top: 1px solid var(--ink-pale);
+  }
+  .sources li:last-child { border-bottom: 1px solid var(--ink-pale); }
+.share-fab{position:fixed;right:18px;bottom:26px;z-index:99;border:none;border-radius:999px;padding:10px 20px;font-size:14px;background:#1a1a1a;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer;font-family:inherit;letter-spacing:2px;}
+.share-fab:active{transform:scale(.95);}
+.share-toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:rgba(0,0,0,.82);color:#fff;padding:8px 18px;border-radius:8px;font-size:13px;z-index:99;opacity:0;transition:opacity .3s;pointer-events:none;white-space:nowrap;}
+.share-toast.show{opacity:1;}
+</style>
+</head>
+<body data-visualization-style="general-editorial">
+
+<header class="cover wrap">
+  <p class="kicker">
+    <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" fill="none" stroke="#24405F" stroke-width="1.6"/><text x="9" y="13" text-anchor="middle" font-size="9" font-family="Songti SC, serif" fill="#24405F">留</text></svg>
+    可道专栏 · 人口与教育
+  </p>
+  <h1>当大学<br>开始<span class="accent">留人</span></h1>
+  <p class="lede">筛选的时代正在结束。下一个十年的机会，藏在「留下来」这三个字里。</p>
+  <hr class="cover-rule">
+</header>
+
+<main>
+  <section class="wrap" style="padding-top: 30px;">
+    <p>每年约一千万年轻人走进大学，又约一千万年轻人走出校门。这套机器运转了二十多年，靠的是一个隐含前提：<span class="mark-inline">人足够多，学校可以挑</span>。这个前提正在失效。大学正在从「筛选人」转向「留住人」——不是姿态转变，是生存倒逼。</p>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">壹 · 拐点</p>
+    <h2>筛人的时代正在结束</h2>
+    <p>过去所有教育竞争的底层逻辑，都是「筛选」：学位有限，好学校有限，谁能在考试里杀出来，谁就拿到信号。学校是筛选方，家庭是被筛方，议价权在学校手里。</p>
+    <p>拐点出现在<strong>入学人数见顶、毕业人数见顶之后</strong>：生源开始断崖，学校第一次要担心的不是「没有人够好」，而是「没有人来」。议价权掉头，整个行业的姿态就得跟着掉头。</p>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">贰 · 先例</p>
+    <h2>日韩已经演完一遍</h2>
+    <p>日本18岁人口从1992年的205万，降到2024年的109万，几乎腰斩；2024年日本大学首次没有完成招生计划，超过一半的私立大学招不满。财务省给出的方案足够直白：到2040年，削减250所私立大学、砍掉14万个招生名额——相当于全国四成私立大学。</p>
+    <div class="chart-card">
+      <h3>日本18岁人口变化</h3>
+      <p class="sub">单位：万人；2040年为预测值</p>
+      <div data-echarts-chart="japan-18-population" role="img" aria-label="日本18岁人口变化折线图：1992年205万，2024年109万，2040年预测74万"></div>
+    </div>
+    <p>韩国走得更急。按国会未来研究院的测算，以2024年招生量为基准：</p>
+    <div class="ledger">
+      <div class="ledger-row"><span class="label">2036年大学新生数量</span><span class="value">降至59.1%</span></div>
+      <div class="ledger-row"><span class="label">2038年</span><span class="value">降至50.0%</span></div>
+      <div class="ledger-row"><span class="label">2043年</span><span class="value">降至39.4%</span></div>
+    </div>
+    <p class="ledger-note">地方大学为保住办学资质，已闹出「幽灵学生」——名义招生1480人、实际在校205人。</p>
+    <p>同一份报告给地方大学指了两条路：<strong>与地方产业深度融合的特色化教育</strong>，以及<strong>转型终身教育机构</strong>，把服务对象从学龄群体延伸到成人与职业从业者。这两条路，就是两张机会清单。</p>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">叁 · 时间表</p>
+    <h2>中国的挤压窗口：2034–2040</h2>
+    <ol class="rail">
+      <li class="rail-item">
+        <div class="rail-mark" aria-hidden="true"><span class="rail-dot"></span></div>
+        <div class="rail-body">
+          <h3>2016年 · 出生峰值</h3>
+          <p>这一年出生约1786万个孩子，是此后至少二十年的生源顶点。</p>
+        </div>
+      </li>
+      <li class="rail-item">
+        <div class="rail-mark" aria-hidden="true"><span class="rail-dot"></span></div>
+        <div class="rail-body">
+          <h3>2034年 · 生源到顶</h3>
+          <p>2016年出生的孩子参加高考，大学招生的「人山」见顶，随后掉头。</p>
+        </div>
+      </li>
+      <li class="rail-item">
+        <div class="rail-mark" aria-hidden="true"><span class="rail-dot"></span></div>
+        <div class="rail-body">
+          <h3>2036–2038年 · 毕业潮顶点</h3>
+          <p>文凭的信号价值开始加速稀释——不是文凭变多了，是拿着文凭的人变多了，而坑位没有变多。</p>
+        </div>
+      </li>
+      <li class="rail-item">
+        <div class="rail-mark" aria-hidden="true"><span class="rail-dot"></span></div>
+        <div class="rail-body">
+          <h3>2040年 · 挤压见底</h3>
+          <p>2022年出生（约956万）的一代进入大学，生源只有峰值的一半多。日本给私立大学定的大限，恰好也是这一年。</p>
+        </div>
+      </li>
+    </ol>
+    <p>要注意：<strong>市场会提前定价</strong>，不会等到2034年才动。学校、家庭和产业，都会抢在断崖之前调整姿势。</p>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">肆 · 产业</p>
+    <h2>留人生意的五个入口</h2>
+    <div class="entry">
+      <h3>一、留人链路</h3>
+      <p>学校第一次需要「让一个18岁的人愿意来、留得住、走得出去」。招生咨询、校园体验、就业绑定，会从边缘业务变成生死线。</p>
+    </div>
+    <div class="entry">
+      <h3>二、产教融合撮合</h3>
+      <p>韩国报告指的第一条路。学校缺产业资源，企业缺人才管道，中间的撮合就是生意。</p>
+    </div>
+    <div class="entry">
+      <h3>三、终身教育</h3>
+      <p>同一份报告的第二条路：把服务对象从学龄群体延伸到成人与职业从业者。中老年再培训，是未来二十年确定性的需求池。</p>
+    </div>
+    <div class="entry">
+      <h3>四、存量资产再利用</h3>
+      <p>日本要砍四成私立大学，校园、宿舍、师资会批量释放。养老、研学、实训基地，都是接盘方向。</p>
+    </div>
+    <div class="entry">
+      <h3>五、师承结构</h3>
+      <p>小而精的「被一个具体的人认真带着走」，正是大学将要失去的东西。师承制与社群绑定，本质就是一个小型留人模型——人口越少，它越值钱。</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <p class="eyebrow">伍 · 教育</p>
+    <h2>稀缺的东西换了</h2>
+    <p><strong>学位不再稀缺，「被认真教」稀缺。</strong>当大学开始求人来，教育的稀缺资源就从「进门资格」变成「出门质量」。小班、师承、真人带教，溢价只会往上走。</p>
+    <p><strong>学历信号贬值，可验证的能力升值。</strong>定价权来自能处理别人处理不了的情况——等到毕业潮顶点过去，市场付钱的是手艺和作品，不是文凭本身。</p>
+      <p>落到自家孩子身上：约2032年高考，正是留人逻辑全面展开的前夜。基础阶段别过度军备竞赛——那是在为贬值的信号付溢价。把力气花在「杀出基数」的关键能力上：<span class="mark-inline">表达、审美、解决真实问题</span>。现在铺的每一步，都来得及。</p>
+  </section>
+
+  <div class="coda">
+    <section class="wrap" style="padding-top: 0; padding-bottom: 0;">
+      <p class="eyebrow">尾声 · 可传承</p>
+      <h2>什么才值得传下去</h2>
+      <p>从筛人到留人，换一个问法就是「可传承」：人口结构变了，什么才值得传给下一代。</p>
+      <p>答案不是文凭。是手艺，是师承，是一群真正认识你的人。</p>
+      <div class="sources">
+        <h3>来源与口径</h3>
+        <ul>
+          <li>《日本四成私立大学陷入亏损》，日经新闻网（日经中文网编译），2026年12月</li>
+          <li>《招生持续不足，韩国部分地方大学面临经营困难》，人民日报，2026年3月</li>
+          <li>《少子化背景下日本高等教育的困境应对》，《日本问题研究》2026年第1期</li>
+          <li>日本财务省财政制度等审议会资料，2026年4月</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+
+<!-- visualization-page-echarts:v1:start -->
+<style data-visualization-runtime="echarts-layout">[data-echarts-chart]{display:block;width:100%;min-height:360px;height:360px;box-sizing:border-box;}[data-echarts-chart][data-echarts-touch-zoom]{touch-action:none;}</style>
+<script data-visualization-runtime="echarts-5.4.3-cdn" src="https://gw.alipayobjects.com/os/lib/echarts/5.4.3/dist/echarts.min.js"></script>
+<script type="application/json" id="visualization-page-chart-options">
+{"schema_version":"visualization-page-chart-spec/v1","charts":[{"id":"japan-18-population","title":"日本18岁人口变化","option":{"animationDuration":500,"aria":{"enabled":true,"decal":{"show":true}},"title":{"show":false},"tooltip":{"show":true,"trigger":"axis","axisPointer":{"type":"cross"}},"legend":{"show":false,"top":0,"left":0,"itemGap":16,"padding":[0,0,4,0],"itemWidth":12,"itemHeight":8,"textStyle":{"fontSize":12,"color":"#8F8E88"}},"grid":{"left":0,"right":0,"top":8,"bottom":10,"containLabel":true},"xAxis":{"type":"category","name":"","nameLocation":"middle","nameGap":0,"boundaryGap":false,"data":["1992年","2024年","2040年（预测）"],"axisLabel":{"color":"#475569","hideOverlap":true},"axisLine":{"lineStyle":{"color":"#CBD5E1"}}},"yAxis":[{"type":"value","name":"","axisLabel":{"color":"#64748B"},"splitLine":{"lineStyle":{"color":"#E2E8F0"}}}],"series":[{"name":"18岁人口","type":"line","data":[205,109,74],"yAxisIndex":0,"emphasis":{"focus":"series"},"itemStyle":{"color":"#24405F"},"smooth":true,"showSymbol":true,"lineStyle":{"width":3}}]}}]}
+</script>
+<script>
+(function () {
+  "use strict";
+  var FALLBACK_HEIGHT = 360;
+  var payloadNode = document.getElementById("visualization-page-chart-options");
+  var payload = JSON.parse(payloadNode.textContent);
+  var instances = [];
+  var containers = Array.prototype.slice.call(
+    document.querySelectorAll("[data-echarts-chart]")
+  );
+  var fail = function () {
+    containers.forEach(function (container) {
+      container.setAttribute("data-chart-state", "error");
+      container.textContent = "图表暂时无法显示，请检查网络后重试";
+    });
+    window.__visualizationPageEcharts = instances;
+  };
+  var ensureSize = function (container) {
+    if (container.clientHeight >= 8) {
+      return;
+    }
+    var parent = container.parentElement;
+    var parentHeight = parent ? parent.clientHeight : 0;
+    container.style.width = container.style.width || "100%";
+    var height = FALLBACK_HEIGHT;
+    if (parentHeight >= 120 && parentHeight <= 640) {
+      height = parentHeight;
+    }
+    container.style.height = height + "px";
+  };
+  var lockTouchScrollForZoom = function (container, option) {
+    if (!option || !option.dataZoom) {
+      return;
+    }
+    container.setAttribute("data-echarts-touch-zoom", "");
+    container.addEventListener("touchmove", function (event) {
+      event.preventDefault();
+    }, {passive: false});
+  };
+  if (!window.echarts) {
+    fail();
+    return;
+  }
+  payload.charts.forEach(function (chart) {
+    var selector = '[data-echarts-chart="' + chart.id + '"]';
+    var container = document.querySelector(selector);
+    if (!container) { return; }
+    try {
+      ensureSize(container);
+      var instance = echarts.init(container, null, {renderer: "canvas"});
+      instance.setOption(chart.option, {notMerge: true, lazyUpdate: false});
+      lockTouchScrollForZoom(container, chart.option);
+      container.setAttribute("data-chart-state", "ready");
+      if (!container.getAttribute("aria-label")) {
+        container.setAttribute("aria-label", chart.title);
+      }
+      instances.push(instance);
+    } catch (error) {
+      container.setAttribute("data-chart-state", "error");
+      container.textContent = "图表暂时无法显示";
+    }
+  });
+  var resize = function () {
+    instances.forEach(function (instance) { instance.resize(); });
+  };
+  if (typeof requestAnimationFrame === "function") {
+    requestAnimationFrame(function () {
+      resize();
+      requestAnimationFrame(resize);
+    });
+  }
+  window.addEventListener("load", resize);
+  if (typeof ResizeObserver === "function") {
+    var observer = new ResizeObserver(resize);
+    document.querySelectorAll("[data-echarts-chart]").forEach(function (node) {
+      observer.observe(node);
+    });
+  } else {
+    window.addEventListener("resize", resize, {passive: true});
+  }
+  window.__visualizationPageEcharts = instances;
+}());
+</script>
+<!-- visualization-page-echarts:v1:end -->
+<button class="share-fab" id="shareBtn" type="button" aria-label="分享本文">分享</button>
+<div class="share-toast" id="shareToast" role="status">链接已复制，去粘贴吧</div>
+<script>
+(function () {
+  var btn = document.getElementById("shareBtn");
+  var toast = document.getElementById("shareToast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 1800);
+  }
+  function copyFallback() {
+    var url = location.href;
+    var text = document.title + " " + url;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        showToast("链接已复制，去粘贴吧");
+      }, function () {
+        window.prompt("长按复制链接：", url);
+      });
+    } else {
+      window.prompt("长按复制链接：", url);
+    }
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: location.href }).catch(function () {});
+    } else {
+      copyFallback();
+    }
+  });
+}());
+</script>
+</body>
+</html>
