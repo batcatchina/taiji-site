@@ -154,6 +154,40 @@ footer{
   font-size:13.5px;color:var(--ink-soft);line-height:1.8;
 }
 footer a{color:var(--accent-2)}
+
+/* ── 入口动画：从峰值到断崖（逐点揭示） ── */
+.entry{margin:8px 0 4px;border:1px solid var(--line);border-radius:8px;background:var(--soft);overflow:hidden}
+.entry-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 14px 4px;flex-wrap:wrap}
+.entry-title{font-size:15px;font-weight:700;color:var(--ink)}
+.entry-title .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);vertical-align:1px;margin-right:7px;animation:epulse 1.8s ease-in-out infinite}
+@keyframes epulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+.entry-sub{font-size:12.5px;color:var(--ink-soft)}
+.entry-fig{background:#fffdf8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.entry-fig svg{display:block;width:100%;height:auto}
+.entry-bar{display:flex;align-items:center;gap:8px;padding:9px 12px;flex-wrap:wrap}
+.entry-bar button{
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  border-radius:999px;padding:5px 13px;font-size:13px;cursor:pointer;
+}
+.entry-bar button:active{background:var(--line)}
+.entry-bar .primary{border-color:var(--accent);color:var(--accent);font-weight:700}
+.entry-bar .status{font-size:12.5px;color:var(--ink-soft);margin-left:auto;font-variant-numeric:tabular-nums}
+.entry-bar .status b{color:var(--accent)}
+.entry-sum{
+  margin:0 12px 12px;padding:11px 13px;border-left:3px solid var(--accent);
+  background:var(--bg);border-radius:0 6px 6px 0;font-size:14px;line-height:1.65;
+  opacity:0;transform:translateY(7px);transition:opacity .7s,transform .7s;
+}
+.entry-sum.show{opacity:1;transform:none}
+.entry-sum b{color:var(--accent)}
+.entry-cta{
+  display:block;width:calc(100% - 24px);margin:0 12px 12px;padding:11px;
+  border:1.5px solid var(--accent-2);color:var(--accent-2);background:var(--bg);
+  border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;opacity:0;
+  transform:translateY(7px);transition:opacity .7s .15s,transform .7s .15s,background .15s;
+}
+.entry-cta.show{opacity:1;transform:none}
+.entry-cta:hover{background:var(--accent-2);color:#fff}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -161,6 +195,27 @@ footer a{color:var(--accent-2)}
 <div class="wrap">
   <div class="kicker">人口周期 · 升学竞争推演</div>
   <h1>你家孩子高考那年，同届有多少人？</h1>
+
+  <!-- 入口动画：从峰值到断崖，逐点揭示后再进入查询工具 -->
+  <div class="entry" id="entry">
+    <div class="entry-top">
+      <div class="entry-title"><span class="dot"></span>先看一眼：同届人数是怎么塌下来的</div>
+      <div class="entry-sub">2013—2026 · 出生人口逐点揭示</div>
+    </div>
+    <div class="entry-fig">
+      <svg id="entryChart" viewBox="0 0 620 400" role="img" aria-label="2013至2026年同届人数从1786万峰值跌至846万的逐点揭示动画"></svg>
+    </div>
+    <div class="entry-bar">
+      <button id="entryReplay" class="primary" type="button">↻ 重播</button>
+      <button id="entryToggle" type="button">暂停</button>
+      <div class="status" id="entryStatus">准备中…</div>
+    </div>
+    <div class="entry-sum" id="entrySum">
+      2016 年出生的 <b>1786 万</b>是最后一个高峰。到 2026 年，同届已降到 <b>846 万</b>——这批孩子 2044 年高考时，分母比峰值小了约 <b>53%</b>。
+      曲线说的是「竞争分母」在收缩，不是录取概率；真正决定难度的，是分母与名额的相对变化。
+    </div>
+    <button class="entry-cta" id="entryCta" type="button">↓ 查一下你家孩子那一届</button>
+  </div>
 
   <div class="tool">
     <div class="tool-label">
@@ -413,6 +468,145 @@ document.querySelectorAll('#quick button').forEach(b=>{
   b.addEventListener('click',()=>{ slider.value = b.dataset.y; update(); });
 });
 update();
+
+/* ── 入口动画：同届人数逐点揭示（独立作用域，不与主脚本抢全局） ── */
+(function(){
+  var svg = document.getElementById('entryChart');
+  if(!svg) return;
+  var st   = document.getElementById('entryStatus');
+  var sum  = document.getElementById('entrySum');
+  var cta  = document.getElementById('entryCta');
+  var btnT = document.getElementById('entryToggle');
+  var btnR = document.getElementById('entryReplay');
+
+  // 单一数据源：直接取主脚本的 birthsActual / birthsProj（2013–2022 实际，2023–2026 推算）
+  var YEARS = [], y;
+  for(y=2013; y<=2026; y++){
+    var actual = birthsActual[y];
+    var val = actual !== undefined ? actual : birthsProj[y];
+    if(val !== undefined && val !== null) YEARS.push([y, +val, actual===undefined ? 'p' : 'a']);
+  }
+  var N = YEARS.length;
+  var STEP = 620;                       // 每个数据点间隔 ms
+  var VW=620, VH=400, ML=54, MR=604, MT=118, MB=336, YMAX=1900;
+  var PEAK_I=3, CLIFF_I=9, NOW_I=N-1;   // 2016 / 2022 / 2026
+  var px = function(i){ return ML + i*(MR-ML)/(N-1); };
+  var py = function(v){ return MB - v/YMAX*(MB-MT); };
+
+  var start=null, pausedAt=null, raf=null, paused=false, done=false;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function lineTo(from, to, frac){
+    var d = 'M'+px(from).toFixed(1)+' '+py(YEARS[from][1]).toFixed(1)+' ';
+    for(var i=from+1;i<=to;i++) d += 'L'+px(i).toFixed(1)+' '+py(YEARS[i][1]).toFixed(1)+' ';
+    if(frac>0 && to<N-1){
+      var x1=px(to), y1=py(YEARS[to][1]), x2=px(to+1), y2=py(YEARS[to+1][1]);
+      d += 'L'+(x1+(x2-x1)*frac).toFixed(1)+' '+(y1+(y2-y1)*frac).toFixed(1)+' ';
+    }
+    return d;
+  }
+  // 顶部标注卡：卡片固定在绘图区上方，虚线从卡底连到数据点，不压曲线
+  function callout(x,y,title,rows,color,cardX,cardW){
+    var cardY=14, cardH=72, cx=cardX+cardW/2;
+    var s='<g>';
+    s+='<path d="M'+cx+' '+(cardY+cardH)+' L'+x.toFixed(1)+' '+(y-9).toFixed(1)+'" fill="none" stroke="#c9bda9" stroke-width="1.1" stroke-dasharray="3 3"/>';
+    s+='<circle cx="'+x.toFixed(1)+'" cy="'+(y-9).toFixed(1)+'" r="2.2" fill="#fffdf8" stroke="'+color+'" stroke-width="1.3"/>';
+    s+='<rect x="'+cardX+'" y="'+cardY+'" width="'+cardW+'" height="'+cardH+'" rx="6" fill="#fffdf8" stroke="'+color+'" stroke-width="1.3"/>';
+    s+='<text x="'+(cardX+11)+'" y="'+(cardY+21)+'" font-size="12.5" font-weight="700" fill="'+color+'">'+title+'</text>';
+    rows.forEach(function(r,k){ s+='<text x="'+(cardX+11)+'" y="'+(cardY+42+k*15)+'" font-size="11" fill="#22303f">'+r+'</text>'; });
+    s+='</g>';
+    return s;
+  }
+  function render(prog){
+    var seg=Math.min(Math.floor(prog),N-1), frac=prog-Math.floor(prog), s='';
+    s+='<rect x="0" y="0" width="'+VW+'" height="'+VH+'" fill="#fffdf8"/>';
+    // 横向网格与刻度
+    for(var v=0;v<=YMAX;v+=500){
+      var gy=py(v);
+      s+='<line x1="'+ML+'" y1="'+gy.toFixed(1)+'" x2="'+MR+'" y2="'+gy.toFixed(1)+'" stroke="#e9e1d2" stroke-width="1"/>';
+      s+='<text x="'+(ML-8)+'" y="'+(gy+4)+'" text-anchor="end" font-size="10.5" fill="#9aa3ae">'+v+'</text>';
+    }
+    s+='<line x1="'+ML+'" y1="'+MT+'" x2="'+ML+'" y2="'+MB+'" stroke="#c7bfae" stroke-width="1.2"/>';
+    s+='<line x1="'+ML+'" y1="'+MB+'" x2="'+MR+'" y2="'+MB+'" stroke="#c7bfae" stroke-width="1.2"/>';
+    // X 轴年份
+    YEARS.forEach(function(d,i){
+      var x=px(i);
+      s+='<line x1="'+x.toFixed(1)+'" y1="'+MB+'" x2="'+x.toFixed(1)+'" y2="'+(MB+5)+'" stroke="#c7bfae"/>';
+      s+='<text x="'+x.toFixed(1)+'" y="'+(MB+21)+'" text-anchor="middle" font-size="10.5" fill="'+(i===NOW_I?'#c2492e':'#6b7686')+'">'+d[0]+'</text>';
+    });
+    s+='<text x="'+px(NOW_I).toFixed(1)+'" y="'+(MB+37)+'" text-anchor="middle" font-size="10.5" fill="#c2492e">今年</text>';
+    // 实线（实际值）与虚线（推算）
+    var aTo=Math.min(seg,CLIFF_I), aFrac=(seg<=CLIFF_I)?frac:0;
+    s+='<path d="'+lineTo(0,aTo,aFrac)+'" fill="none" stroke="#2e5f8a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>';
+    if(seg>=CLIFF_I){
+      var pFrac=(seg>=N-1)?0:frac;
+      s+='<path d="'+lineTo(CLIFF_I,Math.min(seg,N-1),pFrac)+'" fill="none" stroke="#c2492e" stroke-width="2.4" stroke-dasharray="6 4" stroke-linejoin="round" stroke-linecap="round"/>';
+    }
+    // 数据点
+    for(var i=0;i<=seg;i++){
+      var x2=px(i), y2=py(YEARS[i][1]), key=(i===PEAK_I||i===CLIFF_I||i===NOW_I), proj=YEARS[i][2]==='p';
+      var appear=(i===seg)?Math.min(1,frac*2.2):1, r=key?6:4;
+      s+='<circle cx="'+x2.toFixed(1)+'" cy="'+y2.toFixed(1)+'" r="'+(r*appear).toFixed(1)+'" fill="'+(proj?'#fffdf8':'#fff')+'" stroke="'+(proj?'#c2492e':'#2e5f8a')+'" stroke-width="'+(key?2.4:1.7)+'" opacity="'+appear.toFixed(2)+'"/>';
+      if(appear>0.45) s+='<text x="'+x2.toFixed(1)+'" y="'+(y2-13).toFixed(1)+'" text-anchor="middle" font-size="11" font-weight="'+(key?700:500)+'" fill="'+(proj?'#c2492e':'#22303f')+'">'+YEARS[i][1]+'</text>';
+    }
+    // 关键节点标注（分段放顶部，互不重叠）
+    if(seg>PEAK_I||(seg===PEAK_I&&frac>0.6))
+      s+=callout(px(PEAK_I),py(YEARS[PEAK_I][1]),'2016 · 最后高峰',['出生 1786 万 → 2034 高考','此后一路下行'],'#c2492e',14,186);
+    if(seg>CLIFF_I||(seg===CLIFF_I&&frac>0.6))
+      s+=callout(px(CLIFF_I),py(YEARS[CLIFF_I][1]),'2022 · 断崖起点',['出生 956 万，进入推算段','较峰值 −46.5%'],'#2e5f8a',217,186);
+    if(seg>=NOW_I)
+      s+=callout(px(NOW_I),py(YEARS[NOW_I][1]),'2026 · 今年出生',['同届 846 万 → 2044 高考','比峰值少 52.6%'],'#c2492e',420,190);
+    s+='<text x="'+ML+'" y="105" font-size="11" fill="#6b7686">同届人数（万人）· 2013 — 2026</text>';
+    svg.innerHTML=s;
+    var cur=YEARS[Math.min(seg,N-1)];
+    st.innerHTML = done ? '完整曲线已呈现 · '+N+' 个数据点'
+      : '正在揭示 <b>'+cur[0]+' 年</b> · '+cur[1]+' 万人（'+Math.min(seg+1,N)+'/'+N+'）';
+  }
+  function finish(){
+    done=true; sum.classList.add('show'); cta.classList.add('show');
+    st.innerHTML='完整曲线已呈现 · '+N+' 个数据点';
+    try{ sessionStorage.setItem('popEntrySeen','1'); }catch(e){}
+  }
+  function tick(t){
+    if(paused) return;
+    if(start===null) start=t;
+    var prog=Math.min((t-start)/STEP, N-1);
+    render(prog);
+    if(prog>=N-1){ finish(); return; }
+    raf=requestAnimationFrame(tick);
+  }
+  function play(){
+    if(done) return;
+    paused=false; btnT.textContent='暂停';
+    if(pausedAt!==null){ start+=(performance.now()-pausedAt); pausedAt=null; }
+    raf=requestAnimationFrame(tick);
+  }
+  function pause(){
+    paused=true; pausedAt=performance.now(); btnT.textContent='继续';
+    if(raf) cancelAnimationFrame(raf);
+  }
+  function reset(){
+    if(raf) cancelAnimationFrame(raf);
+    start=null; pausedAt=null; paused=false; done=false;
+    sum.classList.remove('show'); cta.classList.remove('show'); btnT.textContent='暂停';
+    render(0); raf=requestAnimationFrame(tick);
+  }
+  function skip(){
+    if(raf) cancelAnimationFrame(raf);
+    paused=false; btnT.textContent='重播';
+    render(N-1); finish();
+  }
+  btnT.addEventListener('click', function(){ done?reset():(paused?play():pause()); });
+  btnR.addEventListener('click', reset);
+  cta.addEventListener('click', function(){
+    var tool=document.querySelector('.tool');
+    if(tool && tool.scrollIntoView) tool.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+  });
+  render(0);
+  // 看过一次（同会话）或用户要求减少动态，则直接给终态，不强迫重看
+  var seen=false; try{ seen=sessionStorage.getItem('popEntrySeen')==='1'; }catch(e){}
+  if(reduce||seen) skip(); else raf=requestAnimationFrame(tick);
+})();
 </script>
 </body>
 </html>
