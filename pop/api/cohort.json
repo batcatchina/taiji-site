@@ -1,8 +1,8 @@
 {
  "service": "人口周期模型 · 升学竞争推演（AI 可调用数据集）",
- "version": "2026-12-08",
+ "version": "2026-12-12",
  "base": "https://taiji.zheng-he.top/pop/",
- "usage": "输入出生年份 y：同届人数=birthsActual[y]（1944-2022，实际值）或 birthsProjected[y]（2023-2050，模型推算）。中考=y+15，高考=y+18，本科毕业=y+22。竞争分母即同届出生人数；与峰值比较用 birthsActual[2016]=1786。",
+ "usage": "输入出生年份 y：同届人数=birthsActual[y]（1944-2022，实际值）或 birthsProjected[y]（2023-2049，模型推算）。中考=y+15，高考=y+18，本科毕业=y+22。竞争分母即同届出生人数；比较峰值时注意：2016=1786 是二孩堆积的最后一个高峰，全序列最高为 1963=2934。",
  "assumptions": {
   "fertility": "2023 年起总和生育率按 1.0 推算（可调参数）",
   "life_expectancy": 78,
